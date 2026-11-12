@@ -24,9 +24,11 @@
   var ref = ''; try { var r = new URL(D.referrer); if (r.hostname !== L.hostname) ref = r.origin + r.pathname; } catch (e) {}
   var w = Math.min(screen.width || 0, W.innerWidth || 9999);
   var dev = /iPad|Tablet/i.test(ua) || (/Android/i.test(ua) && !/Mobile/i.test(ua)) ? 'tablet' : (/Mobi|iPhone|Android/i.test(ua) || w < 700 ? 'mobile' : 'desktop');
+  var br = /Edg\//.test(ua) ? 'Edge' : /OPR\/|Opera/.test(ua) ? 'Opera' : /SamsungBrowser/.test(ua) ? 'Samsung' : /UCBrowser/.test(ua) ? 'UC' : /FBAN|FBAV/.test(ua) ? 'Facebook app' : /Instagram/.test(ua) ? 'Instagram app' : /Line\//.test(ua) ? 'LINE app' : /CriOS|Chrome\//.test(ua) ? 'Chrome' : /FxiOS|Firefox/.test(ua) ? 'Firefox' : /Safari/.test(ua) ? 'Safari' : 'Other';
+  var os = /Android/.test(ua) ? 'Android' : /iPhone|iPad|iPod/.test(ua) ? 'iOS' : /Windows/.test(ua) ? 'Windows' : /Mac OS X/.test(ua) ? 'Mac' : /CrOS/.test(ua) ? 'ChromeOS' : /Linux/.test(ua) ? 'Linux' : 'Other';
   var base = {
     k: 't', h: L.hostname, r: ref, us: qs.get('utm_source') || '', um: qs.get('utm_medium') || '', uc: qs.get('utm_campaign') || '',
-    lg: (nav.language || '').slice(0, 12), tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || ''), dv: dev,
+    lg: (nav.language || '').slice(0, 12), tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || ''), dv: dev, br: br, os: os,
     nt: (nav.connection && nav.connection.effectiveType) || '', sid: sid, f: 0, n: 0
   };
   var q = [], timer = null;
