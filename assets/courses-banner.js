@@ -53,6 +53,18 @@
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
+  /* Free first, paid later (Tony 30 Nov 2026): on ilearnenglishhere.academy the Udemy
+     banner only shows once a visitor has viewed 4+ pages (they've used the free lessons first). */
+  var SLOW_MIN_PAGES = 4;
+  function readyForPaid() {
+    if (location.hostname.indexOf("ilearnenglishhere") < 0) return true;
+    try {
+      var n = parseInt(localStorage.getItem("ileh_pages") || "0", 10) + 1;
+      localStorage.setItem("ileh_pages", String(n));
+      return n >= SLOW_MIN_PAGES;
+    } catch (e) { return false; }
+  }
+
   function render(el) {
     if (el.getAttribute("data-done")) return;
     el.setAttribute("data-done", "1");
@@ -85,6 +97,7 @@
       document.head.appendChild(st);
     }
     var els = document.querySelectorAll(".tony-courses");
+    if (els.length && !readyForPaid()) return;
     for (var i = 0; i < els.length; i++) render(els[i]);
   }
 
