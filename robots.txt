@@ -3,3 +3,5 @@ Allow: /
 Disallow: /news/src/
 Disallow: /tools/
 Sitemap: https://ilearnenglishhere.academy/sitemap.xml
+
+Disallow: /assets/social/
