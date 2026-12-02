@@ -1,6 +1,6 @@
 <!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>relay</title><body>loading…<script>
 (async()=>{const p=new URLSearchParams(location.search);const f=p.get('f');
 try{const r=await fetch('/assets/social/'+f,{cache:'no-store'});const b=await r.blob();
-window.opener&&window.opener.postMessage({relay:f,blob:b},'*');document.body.textContent='sent '+b.size;}catch(e){document.body.textContent='err '+e}
+(window.opener||window.parent).postMessage({relay:f,blob:b},'*');document.body.textContent='sent '+b.size;}catch(e){document.body.textContent='err '+e}
 setTimeout(()=>window.close(),4000);})();
 </script></body>
