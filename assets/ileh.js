@@ -1,7 +1,7 @@
 /* I Learn English Here — site engine (every page)
    • Live "Learn something new" ticker   • "What do I do?" / "I don't know" help buttons with learner-chosen routes
    • Share button   • Mini-brain learner profile (age group, pace, help-style, mistakes per topic) stored only on this device
-   Free, no sign-up, no data leaves the device (except anonymous fetches of public Wikipedia "On this day" facts).
+   Free, no sign-up, no data leaves the device.
    © I Learn English Here · an Online Business Awareness project */
 (function () {
   "use strict";
@@ -472,11 +472,14 @@
   window.ILEH = { ready: true, base: BASE, page: page, guide: guide, profile: P, save: save, log: log, idk: idk, mastery: mastery, weak: weak, likeStyle: likeStyle, topStyle: topStyle,
     loadKB: loadKB, speak: speak, strip: strip, fill: fill, shuffle: shuffle, person: person, openShare: openShare, openIdk: openIdk, workSave: workSave, workApply: workApply, workRead: workRead, openWhat: openWhat, esc: esc };
 
-  function init() { ui(); workInit(); if (KIDS) return; buildTicker(); loadKB(function () { buildTicker(); onThisDay(); }); }
+  function init() { ui(); workInit(); if (KIDS) return; if (!/\/news(\/|$)/.test(location.pathname)) return; /* scrolling ticker: News pages only */ buildTicker(); loadKB(function () { buildTicker(); }); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 })();
 
-/* ---------- Donations (crypto) — shown on every page ----------
+/* ---------- Support / donations ----------
+   Every page: one quiet footer link "☕ Support this free site" -> support.html (no box, no pop-up).
+   support.html only: wallet details, folded behind a button. Not shown on Little Learners (kids) pages.
+   KOFI: put your Ko-fi page name here (e.g. "ilearnenglishhere") to show a card/PayPal button on support.html.
    EVM address: the same address works on Ethereum, BNB Smart Chain, Polygon, Arbitrum, Base, Optimism.
    To hide everywhere, set ADDR = "". */
 (function () {
@@ -535,29 +538,40 @@
   }
   function chips(list, cls) { return '<div class="ileh-don-chips ' + cls + '">' + list.map(function (t) { return "<span>" + t + "</span>"; }).join("") + "</div>"; }
 
+  var KOFI = "";
+  function footLink() {
+    if (document.querySelector(".ileh-support-link")) return;
+    var href = BASE + "support.html";
+    var nav = document.querySelector("footer nav");
+    if (nav) { var a = el("a", "ileh-support-link", "☕ Support this free site"); a.href = href; nav.appendChild(a); return; }
+    var p = el("p", "ileh-support-link", '<a href="' + href + '" style="color:#46625e">☕ Support this free site</a>');
+    p.style.cssText = "text-align:center;font:500 .85rem system-ui,Arial,sans-serif;margin:1.5rem 0 5.5rem";
+    var foot = document.querySelector("footer"); if (foot) foot.appendChild(p); else document.body.appendChild(p);
+  }
   function build() {
-    if (document.querySelector(".ileh-don") || document.body.hasAttribute("data-ileh-kids")) return;
+    if (document.body.hasAttribute("data-ileh-kids")) return;
+    footLink();
+    var slot = document.getElementById("ileh-support-crypto");
+    var kofi = document.getElementById("ileh-support-kofi");
+    if (kofi && KOFI) kofi.innerHTML = '<a class="btn btn-primary" href="https://ko-fi.com/' + KOFI + '" target="_blank" rel="noopener">☕ Give by card or PayPal (Ko-fi)</a>';
+    if (!slot || document.querySelector(".ileh-don")) return;
     var st = el("style"); st.textContent = css; document.head.appendChild(st);
     var inner =
       '<div class="ileh-don-row"><code class="ileh-don-addr" title="' + ADDR + '">' + ADDR + "</code>" +
       '<button type="button" class="ileh-don-btn" data-d="copy">📋 Copy</button><button type="button" class="ileh-don-btn alt" data-d="qr">▦ QR code</button></div>' +
-      '<p class="ileh-don-lbl">Accepted networks (same address on all):</p>' + chips(NETS, "net") +
-      '<p class="ileh-don-lbl">Popular coins:</p>' + chips(TOKS, "tok") +
-      "<details><summary>How to send a donation (4 quick steps)</summary><ol>" +
-      "<li><b>Open your wallet or exchange</b> — MetaMask, Trust Wallet, Coinbase Wallet, Binance, Bybit, OKX… (on an exchange use <i>Withdraw</i>, in a wallet use <i>Send</i>).</li>" +
-      "<li><b>Pick a coin</b> (USDT or USDC are easiest) and choose one of the networks above — <i>BNB Smart Chain (BEP-20)</i>, <i>Polygon</i> or <i>Arbitrum</i> have the lowest fees.</li>" +
-      '<li><b>Paste the address</b> (tap <i>Copy</i>) or scan the QR code. Double-check it starts <code class="s">' + A6 + '</code> and ends <code class="s">' + Z4 + "</code>.</li>" +
-      "<li><b>No memo or tag is needed.</b> Enter any amount, confirm, and you're done. Sending a lot? Send a small test amount first.</li></ol></details>" +
-      '<p class="ileh-don-warn">⚠️ <b>EVM networks only.</b> Do <b>not</b> send Bitcoin (BTC), Solana (SOL) or TRON / USDT-TRC20 to this address — those coins would be lost. Crypto payments can\'t be reversed, so please double-check before sending. Donations are voluntary gifts and don\'t buy any product or service.</p>';
-    var intro = "I Learn English Here is free — no sign-up, no paywall. If it's helped your English, a crypto tip of any size keeps new lessons coming. Thank you!";
-    var box = el("section", "ileh-don" + (inLesson ? " mini" : ""));
-    box.id = "donate"; box.setAttribute("aria-label", "Support I Learn English Here");
-    box.innerHTML = inLesson
-      ? '<div class="ileh-don-card"><details><summary>☕ Enjoyed this free lesson? Support I Learn English Here (crypto donation)</summary><p style="margin:.1rem 0 0;font-size:.9rem;line-height:1.45;color:#3f5a56">' + intro + "</p>" + inner + "</details></div>"
-      : '<div class="ileh-don-card"><div class="ileh-don-head"><span class="ileh-don-ico" aria-hidden="true">☕</span><div><h2>Support free English lessons</h2><p>' + intro + "</p></div></div>" + inner + "</div>";
+      '<p class="ileh-don-lbl">Works on these networks (same address on all):</p>' + chips(NETS, "net") +
+      '<p class="ileh-don-lbl">Coins:</p>' + chips(TOKS, "tok") +
+      "<details><summary>How to send (4 steps)</summary><ol>" +
+      "<li><b>Open your wallet or exchange</b> (MetaMask, Trust Wallet, Binance…). On an exchange use <i>Withdraw</i>, in a wallet use <i>Send</i>.</li>" +
+      "<li><b>Pick a coin</b> (USDT or USDC are easiest) and one of the networks above. BNB Smart Chain, Polygon and Arbitrum have the lowest fees.</li>" +
+      '<li><b>Paste the address</b> (tap <i>Copy</i>) or scan the QR code. Check it starts <code class="s">' + A6 + '</code> and ends <code class="s">' + Z4 + "</code>.</li>" +
+      "<li><b>No memo or tag is needed.</b> Send a small test amount first if you are sending a lot.</li></ol></details>" +
+      '<p class="ileh-don-warn">Please use only the networks listed above (not Bitcoin, Solana or TRON). Crypto payments can\'t be reversed, so check the address before you send. Donations are a gift and don\'t buy anything.</p>';
+    var box = el("section", "ileh-don mini");
+    box.id = "donate"; box.setAttribute("aria-label", "Crypto details");
+    box.innerHTML = '<div class="ileh-don-card"><details><summary>🔒 Show crypto wallet details</summary>' + inner + "</details></div>";
     box.addEventListener("click", function (e) { var b = e.target.closest("[data-d]"); if (!b) return; if (b.dataset.d === "copy") copy(); else qr(); });
-    var foot = document.querySelector("footer");
-    if (foot && foot.parentNode) foot.parentNode.insertBefore(box, foot); else document.body.appendChild(box);
+    slot.appendChild(box);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", build); else build();
 })();

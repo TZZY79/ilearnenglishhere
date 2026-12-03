@@ -330,7 +330,8 @@
       if (e.target.closest("[data-a=claim]") && !btn.disabled) { var certs = complete(feel); celebrate(certs, feel); }
     });
     var don = document.querySelector(".ileh-don");
-    if (don && don.parentNode) don.parentNode.insertBefore(wrapEl, don); else document.body.appendChild(wrapEl);
+    var ft = don || document.querySelector("footer");
+    if (ft && ft.parentNode) ft.parentNode.insertBefore(wrapEl, ft); else document.body.appendChild(wrapEl);
     setInterval(function () { if (document.visibilityState === "visible") { sec++; if (sec % 5 === 0) try { sessionStorage.setItem(tKey, sec); } catch (e) {} if (sec % 15 === 0 || sec === need) refresh(); } }, 1000);
     refresh();
     window.ILEH_RW._refresh = refresh;
