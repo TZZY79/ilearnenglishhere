@@ -32,6 +32,39 @@
     }
    ],
    "lesson": "real-england.html"
+  },
+  {
+   "id": "es-02-metro-train-english",
+   "num": 2,
+   "lang": "es",
+   "title": "Ep. 2 · Inglés para el metro y el tren: billetes, andenes y \"mind the gap\"",
+   "summary": "Las frases exactas para comprar un billete, encontrar el andén correcto y no perderte en el metro o el tren.",
+   "audio": "podcast/es-02-metro-train-english.mp3",
+   "length": "6 min",
+   "date": "2026-12-03",
+   "phrases": [
+    {
+     "en": "A single / a return, please",
+     "meaning": "billete de ida / de ida y vuelta"
+    },
+    {
+     "en": "Which platform for…?",
+     "meaning": "¿De qué andén sale…?"
+    },
+    {
+     "en": "Mind the gap",
+     "meaning": "cuidado con el hueco entre el tren y el andén"
+    },
+    {
+     "en": "The train's been cancelled",
+     "meaning": "han cancelado el tren"
+    },
+    {
+     "en": "Could you say that again, slowly?",
+     "meaning": "¿Puede repetirlo despacio?"
+    }
+   ],
+   "lesson": "real-england.html"
   }
  ]
 }
