@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel><title>I Learn English Here — Real British English</title><link>https://ilearnenglishhere.academy/podcast.html</link>
+<atom:link href="https://ilearnenglishhere.academy/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+<language>en</language><copyright>© 2026 Online Business Awareness</copyright>
+<description>Free English podcast by Tony, a British English teacher from Birmingham. Real British phrases explained in Spanish, Russian, Hindi, Chinese, Portuguese, Vietnamese, Thai, Indonesian and Japanese. Presenter voices are AI-generated (Google Gemini) from Tony's own lessons. Free lessons at https://ilearnenglishhere.academy</description>
+<itunes:author>Tony Roberts · I Learn English Here</itunes:author><itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://ilearnenglishhere.academy/podcast/cover.jpg"/><itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+<itunes:owner><itunes:name>Tony Roberts</itunes:name><itunes:email></itunes:email></itunes:owner>
+<item><title>Ep. 1 · El verdadero inglés británico de la calle: feliz, con hambre, cansado y &quot;what a faff&quot;</title><guid isPermaLink="false">ileh-es-01-happy-hungry-tired</guid>
+<link>https://ilearnenglishhere.academy/podcast.html#es-01-happy-hungry-tired</link><pubDate>Thu, 03 Dec 2026 07:00:00 +0700</pubDate>
+<description>Chuffed, peckish, knackered y faff: las palabras que los británicos usan de verdad, explicadas en español. Free lessons: https://ilearnenglishhere.academy</description>
+<enclosure url="https://ilearnenglishhere.academy/podcast/audio/es-01-happy-hungry-tired.mp3" length="12008453" type="audio/mpeg"/>
+<itunes:duration>1500</itunes:duration><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>

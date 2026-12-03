@@ -1,0 +1,37 @@
+{
+ "episodes": [
+  {
+   "id": "es-01-happy-hungry-tired",
+   "num": 1,
+   "lang": "es",
+   "title": "Ep. 1 · El verdadero inglés británico de la calle: feliz, con hambre, cansado y \"what a faff\"",
+   "summary": "Chuffed, peckish, knackered y faff: las palabras que los británicos usan de verdad, explicadas en español.",
+   "audio": "podcast/audio/es-01-happy-hungry-tired.mp3",
+   "length": "25 min",
+   "date": "2026-12-03",
+   "phrases": [
+    {
+     "en": "chuffed to bits",
+     "meaning": "muy contento"
+    },
+    {
+     "en": "over the moon",
+     "meaning": "felicísimo"
+    },
+    {
+     "en": "peckish",
+     "meaning": "con un poco de hambre"
+    },
+    {
+     "en": "knackered",
+     "meaning": "agotado"
+    },
+    {
+     "en": "what a faff!",
+     "meaning": "¡qué lío / qué pérdida de tiempo!"
+    }
+   ],
+   "lesson": "real-england.html"
+  }
+ ]
+}
