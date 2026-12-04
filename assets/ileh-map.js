@@ -5,7 +5,7 @@
    - A student's pin glows when they are online now, and stays as a "visited" pin when they're away.
    Map: Leaflet + OpenStreetMap tiles (free). Loads only when the map scrolls into view (light on phones). */
 (function () {
-  var EP = ''; // ← Apps Script web app URL (…/exec). Empty = preview mode: only your own pin, saved on this device.
+  var EP = 'https://script.google.com/macros/s/AKfycbxBML0DpmUNRfGFTmIeBZNBbuNO03ovkRX06n8HDSMB91P9yEpZ8yZQvn6jqr0IAham5w/exec'; // ← Apps Script web app URL (…/exec). Empty = preview mode: only your own pin, saved on this device.
   var BEAT_MS = 60000;
   var COLOURS = ['#1f7a6c', '#e0a548', '#d9534f', '#3a7bd5', '#8e44ad', '#e67e22', '#2ecc71', '#e84393'];
   var COLOUR_NAMES = ['Teal', 'Gold', 'Red', 'Blue', 'Purple', 'Orange', 'Green', 'Pink'];
