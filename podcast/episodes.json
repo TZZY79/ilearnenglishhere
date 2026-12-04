@@ -34,7 +34,8 @@
    "lesson": "real-england.html",
    "feed": "es",
    "series": "english",
-   "cover": null
+   "cover": "podcast/covers/es-01-happy-hungry-tired.svg",
+   "cover_jpg": "podcast/covers/es-01-happy-hungry-tired-3000.jpg"
   },
   {
    "id": "es-02-metro-train-english",
@@ -70,7 +71,8 @@
    "lesson": "real-england.html",
    "feed": "es",
    "series": "english",
-   "cover": null
+   "cover": "podcast/covers/es-02-metro-train-english.svg",
+   "cover_jpg": "podcast/covers/es-02-metro-train-english-3000.jpg"
   },
   {
    "id": "es-03-time-connectors-kids",
@@ -106,7 +108,8 @@
    "lesson": "real-england.html",
    "feed": "es",
    "series": "english",
-   "cover": null
+   "cover": "podcast/covers/es-03-time-connectors-kids.svg",
+   "cover_jpg": "podcast/covers/es-03-time-connectors-kids-3000.jpg"
   },
   {
    "id": "guide-barcelona-living-teaching",
@@ -121,24 +124,33 @@
    "lesson": null,
    "feed": "travel",
    "series": "GUIDE",
-   "cover": "podcast/cover-guide-barcelona-living-teaching.jpg"
+   "cover": "podcast/covers/guide-barcelona-living-teaching.svg",
+   "cover_jpg": "podcast/covers/guide-barcelona-living-teaching-3000.jpg"
   }
  ],
  "feeds": {
   "es": {
    "title": "I Learn English Here — Real British English",
    "url": "https://ilearnenglishhere.academy/podcast/feed.xml",
-   "spotify": "https://open.spotify.com/show/5kwGgyyR6rnmDzdIB4OM9u"
+   "spotify": "https://open.spotify.com/show/5kwGgyyR6rnmDzdIB4OM9u",
+   "cover": "podcast/covers/show-learn-english.svg"
   },
   "travel": {
    "title": "Backpacker TT — Travel Stories, Guides & Debates",
    "url": "https://ilearnenglishhere.academy/podcast/backpacker-tt.xml",
-   "spotify": null
+   "spotify": null,
+   "cover": "podcast/covers/show-backpacker-tt.svg"
   },
   "books": {
    "title": "Talking Books with T Roberts",
    "url": "https://ilearnenglishhere.academy/podcast/books.xml",
    "spotify": null
   }
+ },
+ "series_covers": {
+  "english": "podcast/covers/show-learn-english.svg",
+  "GUIDE": "podcast/covers/show-backpacker-tt.svg",
+  "walk": "podcast/covers/series-walk-and-talk.svg",
+  "teaching": "podcast/covers/series-teaching-abroad-vietnam.svg"
  }
 }
