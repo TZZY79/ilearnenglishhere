@@ -31,7 +31,10 @@
      "meaning": "¡qué lío / qué pérdida de tiempo!"
     }
    ],
-   "lesson": "real-england.html"
+   "lesson": "real-england.html",
+   "feed": "es",
+   "series": "english",
+   "cover": null
   },
   {
    "id": "es-02-metro-train-english",
@@ -64,7 +67,78 @@
      "meaning": "¿Puede repetirlo despacio?"
     }
    ],
-   "lesson": "real-england.html"
+   "lesson": "real-england.html",
+   "feed": "es",
+   "series": "english",
+   "cover": null
+  },
+  {
+   "id": "es-03-time-connectors-kids",
+   "num": 3,
+   "lang": "es",
+   "title": "Ep. 3 · Ayuda a tu hijo con el inglés: first, then, after that, finally",
+   "summary": "Para madres y padres: cómo enseñar a los niños a contar los pasos en orden en inglés sin repetir 'and then' todo el rato.",
+   "audio": "podcast/es-03-time-connectors-kids.mp3",
+   "length": "6 min",
+   "date": "2026-12-05",
+   "phrases": [
+    {
+     "en": "First, ...",
+     "meaning": "primero"
+    },
+    {
+     "en": "Then / Next, ...",
+     "meaning": "luego / después"
+    },
+    {
+     "en": "After that, ...",
+     "meaning": "después de eso"
+    },
+    {
+     "en": "As soon as ...",
+     "meaning": "en cuanto..."
+    },
+    {
+     "en": "Finally, ...",
+     "meaning": "por último"
+    }
+   ],
+   "lesson": "real-england.html",
+   "feed": "es",
+   "series": "english",
+   "cover": null
+  },
+  {
+   "id": "guide-barcelona-living-teaching",
+   "num": 1,
+   "lang": "en",
+   "title": "Barcelona Know Before You Go: Metro Tickets, Sants vs Nord & Pickpocket Survival",
+   "summary": "Tony's honest Barcelona basics from his own videos: buying metro and bus tickets, Sants station vs Nord bus station, and how to spot and survive pickpockets.",
+   "audio": "podcast/guide-barcelona-living-teaching.mp3",
+   "length": "5 min",
+   "date": "2026-12-05",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "GUIDE",
+   "cover": "podcast/cover-guide-barcelona-living-teaching.jpg"
   }
- ]
+ ],
+ "feeds": {
+  "es": {
+   "title": "I Learn English Here — Real British English",
+   "url": "https://ilearnenglishhere.academy/podcast/feed.xml",
+   "spotify": "https://open.spotify.com/show/5kwGgyyR6rnmDzdIB4OM9u"
+  },
+  "travel": {
+   "title": "Backpacker TT — Travel Stories, Guides & Debates",
+   "url": "https://ilearnenglishhere.academy/podcast/backpacker-tt.xml",
+   "spotify": null
+  },
+  "books": {
+   "title": "Talking Books with T Roberts",
+   "url": "https://ilearnenglishhere.academy/podcast/books.xml",
+   "spotify": null
+  }
+ }
 }

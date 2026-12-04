@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel><title>Backpacker TT — Travel Stories, Guides &amp; Debates</title><link>https://ilearnenglishhere.academy/podcast.html</link>
+<atom:link href="https://ilearnenglishhere.academy/podcast/backpacker-tt.xml" rel="self" type="application/rss+xml"/>
+<language>en</language><copyright>© 2026 Online Business Awareness</copyright>
+<description>A normal guy from Birmingham having an amazing journey: honest Southeast Asia and Barcelona travel stories, know-before-you-go guides (prices, transport, scams, visas) and backpacker debates, built from Tony&#x27;s 870+ Backpacker TT videos. Presenter voices are AI-generated (Google Gemini) from Tony&#x27;s own videos. Watch the videos: YouTube Backpacker TT. Travel directory: https://backpackerdirectory.com</description>
+<itunes:author>Tony Roberts</itunes:author><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<itunes:image href="https://ilearnenglishhere.academy/podcast/cover-backpacker-tt.jpg"/><itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
+<itunes:owner><itunes:name>Tony Roberts</itunes:name><itunes:email>tkz.roberts@gmail.com</itunes:email></itunes:owner>
+<item><title>Barcelona Know Before You Go: Metro Tickets, Sants vs Nord &amp; Pickpocket Survival</title><guid isPermaLink="false">ileh-guide-barcelona-living-teaching</guid>
+<link>https://ilearnenglishhere.academy/podcast.html#guide-barcelona-living-teaching</link><pubDate>Sat, 05 Dec 2026 07:00:00 +0700</pubDate>
+<description>Tony&#x27;s honest Barcelona basics from his own videos: buying metro and bus tickets, Sants station vs Nord bus station, and how to spot and survive pickpockets. Watch the videos on YouTube: Backpacker TT · https://backpackerdirectory.com · Free English lessons: https://ilearnenglishhere.academy</description>
+<enclosure url="https://ilearnenglishhere.academy/podcast/guide-barcelona-living-teaching.mp3" length="2636746" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/cover-guide-barcelona-living-teaching.jpg"/>
+<itunes:duration>329</itunes:duration><itunes:episode>1</itunes:episode><itunes:season>2</itunes:season><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>
