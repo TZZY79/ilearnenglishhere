@@ -238,6 +238,48 @@
      "url": "https://youtu.be/EHdWjCtijCE"
     }
    ]
+  },
+  {
+   "id": "guide-barcelona-costs-money",
+   "num": 5,
+   "lang": "en",
+   "title": "Barcelona: Nord Station Traps, Metro Tickets & Walking Hacks",
+   "summary": "Know-before-you-go Barcelona from Tony's own videos: the traps at Barcelona Nord bus station, how to buy a metro ticket, what restaurant menus really cost, and walking from Sagrada Família to Park Güell. Original videos: Full review of Barcelona Nord bus station and where & how to stay safe - Top tips & Advice: https://youtu.be/sOmfjRGDhas · Is using the metro transport easy? - How to purchase a ticket for the metro in Barcelona: https://youtu.be/ok0hCtd27Vo · Looking for family friendly restaurants barcelona - Looking at the menus walking tour pt3: https://youtu.be/XPiwe738H5M · Walking from Sagrada Familia to Park Güell: Full Directions and Tips!: https://youtu.be/Zv82Ju990v0 · This is what I imagine Shambhala in your heart to be like #festivalvibes: https://youtu.be/k4ZxzO_1lWI",
+   "audio": "podcast/guide-barcelona-costs-money.mp3",
+   "length": "5 min",
+   "date": "2026-12-06",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "GUIDE",
+   "cover": "podcast/covers/guide-barcelona-costs-money.svg",
+   "sources": [
+    {
+     "id": "sOmfjRGDhas",
+     "title": "Full review of Barcelona Nord bus station and where & how to stay safe - Top tips & Advice",
+     "url": "https://youtu.be/sOmfjRGDhas"
+    },
+    {
+     "id": "ok0hCtd27Vo",
+     "title": "Is using the metro transport easy? - How to purchase a ticket for the metro in Barcelona",
+     "url": "https://youtu.be/ok0hCtd27Vo"
+    },
+    {
+     "id": "XPiwe738H5M",
+     "title": "Looking for family friendly restaurants barcelona - Looking at the menus walking tour pt3",
+     "url": "https://youtu.be/XPiwe738H5M"
+    },
+    {
+     "id": "Zv82Ju990v0",
+     "title": "Walking from Sagrada Familia to Park Güell: Full Directions and Tips!",
+     "url": "https://youtu.be/Zv82Ju990v0"
+    },
+    {
+     "id": "k4ZxzO_1lWI",
+     "title": "This is what I imagine Shambhala in your heart to be like #festivalvibes",
+     "url": "https://youtu.be/k4ZxzO_1lWI"
+    }
+   ]
   }
  ],
  "feeds": {
