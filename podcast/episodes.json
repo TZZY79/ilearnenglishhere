@@ -37,7 +37,7 @@
      "meaning": "¡qué lío / qué pérdida de tiempo!"
     }
    ],
-   "lesson": "real-england.html",
+   "lesson": "podcast-lesson.html?ep=es-01-happy-hungry-tired",
    "feed": "es",
    "series": "english",
    "cover": "podcast/covers/es-01-happy-hungry-tired.svg",
@@ -74,7 +74,7 @@
      "meaning": "¿Puede repetirlo despacio?"
     }
    ],
-   "lesson": "real-england.html",
+   "lesson": "podcast-lesson.html?ep=es-02-metro-train-english",
    "feed": "es",
    "series": "english",
    "cover": "podcast/covers/es-02-metro-train-english.svg",
@@ -111,7 +111,7 @@
      "meaning": "por último"
     }
    ],
-   "lesson": "real-england.html",
+   "lesson": "podcast-lesson.html?ep=es-03-time-connectors-kids",
    "feed": "es",
    "series": "english",
    "cover": "podcast/covers/es-03-time-connectors-kids.svg",
@@ -127,7 +127,7 @@
    "length": "5 min",
    "date": "2026-12-05",
    "phrases": null,
-   "lesson": null,
+   "lesson": "podcast-lesson.html?ep=guide-barcelona-living-teaching",
    "feed": "travel",
    "series": "GUIDE",
    "cover": "podcast/covers/guide-barcelona-living-teaching.svg",
@@ -143,7 +143,7 @@
    "length": "6 min",
    "date": "2026-12-05",
    "phrases": null,
-   "lesson": null,
+   "lesson": "podcast-lesson.html?ep=ta-01-first-days-saigon",
    "feed": "travel",
    "series": "teaching",
    "cover": "podcast/covers/ta-01-first-days-saigon.svg",
@@ -180,7 +180,7 @@
    "length": "6 min",
    "date": "2026-12-05",
    "phrases": null,
-   "lesson": null,
+   "lesson": "podcast-lesson.html?ep=ta-02-first-week-review",
    "feed": "travel",
    "series": "teaching",
    "cover": "podcast/covers/ta-02-first-week-review.svg",
@@ -217,7 +217,7 @@
    "length": "5 min",
    "date": "2026-12-05",
    "phrases": null,
-   "lesson": null,
+   "lesson": "podcast-lesson.html?ep=wt-01-hanoi-walking-talking",
    "feed": "travel",
    "series": "walk",
    "cover": "podcast/covers/wt-01-hanoi-walking-talking.svg",

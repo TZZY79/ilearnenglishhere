@@ -1,0 +1,1485 @@
+{
+ "note": "Lesson content for podcast-lesson.html. Key = episode id in episodes.json. t = seconds or m:ss in the episode. a = index of the right option.",
+ "lessons": {
+  "ta-01-first-days-saigon": {
+   "short": "First Days Teaching in Saigon",
+   "series": "Teaching Abroad: My Vietnam Story",
+   "level": "B1 Intermediate",
+   "levelD": 3,
+   "skills": "LVSWG",
+   "minutes": 35,
+   "about": "Tony's first four days as an English teacher in Ho Chi Minh City: the wrong training room, a surprise maths test, a two-hour bank visit and a rainy motorbike commute. Learn the British English for starting a new job — and the past simple for telling your own story.",
+   "context": "Ho Chi Minh City (also called Saigon) is Vietnam's biggest city. Many people get around by Grab — an app like Uber, often for motorbike taxis. The money is the Vietnamese dong: 20,000 dong is less than one US dollar.",
+   "predict": {
+    "q": "On his first day, Tony was given a test. What kind of test?",
+    "o": [
+     "An English test",
+     "A maths test",
+     "A driving test",
+     "A cooking test"
+    ]
+   },
+   "words": [
+    {
+     "w": "in the deep end",
+     "m": "in a hard situation with no practice first",
+     "ex": "Tony really landed right in the deep end on day one.",
+     "t": "0:19"
+    },
+    {
+     "w": "bloke",
+     "m": "a man (informal British English)",
+     "ex": "We follow Tony, a normal bloke from Birmingham.",
+     "t": "0:14"
+    },
+    {
+     "w": "half-heartedly",
+     "m": "without really trying",
+     "ex": "So he just did it half-heartedly.",
+     "t": "1:09"
+    },
+    {
+     "w": "keep your cool",
+     "m": "stay calm when things go wrong",
+     "ex": "You have to admire how he kept his cool.",
+     "t": "1:15"
+    },
+    {
+     "w": "proper",
+     "m": "really, very (informal British English)",
+     "ex": "He was proper tested, wasn't he?",
+     "t": "1:51"
+    },
+    {
+     "w": "wind down",
+     "m": "relax after a busy or stressful time",
+     "ex": "Walking back through Saigon is a genius way to wind down.",
+     "t": "2:56"
+    },
+    {
+     "w": "spot on",
+     "m": "exactly right",
+     "ex": "Spot on advice, really.",
+     "t": "3:13"
+    },
+    {
+     "w": "light bulb moment",
+     "m": "the moment you suddenly understand something",
+     "ex": "This was a huge light bulb moment for him.",
+     "t": "3:31"
+    },
+    {
+     "w": "gutted",
+     "m": "very disappointed (British English)",
+     "ex": "He was a bit gutted about missing out on Thailand.",
+     "t": "5:18"
+    },
+    {
+     "w": "in his stride",
+     "m": "calmly, without letting problems stop him",
+     "ex": "Tony is taking every challenge in his stride.",
+     "t": "5:28"
+    }
+   ],
+   "gist": [
+    {
+     "q": "What is the episode mainly about?",
+     "o": [
+      "Tony's holiday in Thailand",
+      "Tony's first days in a new teaching job",
+      "How to cook Vietnamese food",
+      "Buying a scooter in Vietnam"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How does Tony feel by the end of the week?",
+     "o": [
+      "Angry and ready to go home",
+      "Bored",
+      "Positive and confident",
+      "Sick and tired"
+     ],
+     "a": 2,
+     "why": "The presenters call it “pure, honest optimism”."
+    }
+   ],
+   "detail": [
+    {
+     "s": "Tony was late on day one because he forgot to brush his teeth.",
+     "a": true,
+     "t": "0:23",
+     "why": "He was three minutes late."
+    },
+    {
+     "s": "Tony decided to fail the maths test on purpose.",
+     "a": false,
+     "t": "1:03",
+     "why": "He thought about it, but he did it half-heartedly instead."
+    },
+    {
+     "s": "Setting up his bank account took about two hours.",
+     "a": true,
+     "t": "1:34"
+    },
+    {
+     "s": "Tony takes a Grab bike home every evening.",
+     "a": false,
+     "t": "2:39",
+     "why": "He walks home to tire his body out so he can sleep."
+    },
+    {
+     "s": "His managers told him not to try new food during the work week.",
+     "a": true,
+     "t": "3:07"
+    },
+    {
+     "s": "Tony needs to be an expert in science to teach it in English.",
+     "a": false,
+     "t": "3:34",
+     "why": "The topics are just a vehicle to get the kids speaking English."
+    },
+    {
+     "s": "The school uses a virtual world where students see Tony as an avatar.",
+     "a": true,
+     "t": "4:38"
+    }
+   ],
+   "gaps": [
+    {
+     "s": "Tony spent two ___ hours sitting in a bank.",
+     "o": [
+      "solid",
+      "hard",
+      "heavy"
+     ],
+     "a": 0,
+     "t": "1:34"
+    },
+    {
+     "s": "Tony was watching the braking in turns like a ___.",
+     "o": [
+      "dog",
+      "hawk",
+      "cat"
+     ],
+     "a": 1,
+     "t": "2:26"
+    },
+    {
+     "s": "The topics are just a ___ to get the kids speaking English.",
+     "o": [
+      "vehicle",
+      "reason",
+      "game"
+     ],
+     "a": 0,
+     "t": "3:42"
+    },
+    {
+     "s": "He's only doing about three hours of teaching a ___.",
+     "o": [
+      "week",
+      "month",
+      "day"
+     ],
+     "a": 2,
+     "t": "4:09"
+    }
+   ],
+   "brit": [
+    {
+     "say": "Classic Tony.",
+     "mean": "That is very typical of him."
+    },
+    {
+     "say": "Absolute nightmare.",
+     "mean": "A really bad situation."
+    },
+    {
+     "say": "He was proper tested, wasn't he?",
+     "mean": "It was very difficult for him, don't you agree?"
+    },
+    {
+     "say": "Hang on, I'm here for English.",
+     "mean": "Wait a moment — this is wrong."
+    }
+   ],
+   "grammar": {
+    "topic": "past-simple",
+    "title": "Past simple for telling a story",
+    "formula": "subject + verb-ed (or irregular past) …   walk → walked · go → went · spend → spent",
+    "explain": "We use the past simple for finished actions, one after another, in a story. Many common verbs are irregular — learn them in groups.",
+    "examples": [
+     "He forgot to brush his teeth.",
+     "Tony spent two hours in a bank.",
+     "He had an Indian curry one night.",
+     "He decided to get his own scooter."
+    ],
+    "practice": [
+     {
+      "q": "Tony ___ a maths test on his first day.",
+      "o": [
+       "gets",
+       "got",
+       "getted"
+      ],
+      "a": 1,
+      "why": "get → got (irregular)."
+     },
+     {
+      "q": "His driver ___ a crazy route to avoid a turn.",
+      "o": [
+       "taked",
+       "took",
+       "takes"
+      ],
+      "a": 1,
+      "why": "take → took."
+     },
+     {
+      "q": "Yesterday he ___ home through the city.",
+      "o": [
+       "walked",
+       "walk",
+       "walks"
+      ],
+      "a": 0,
+      "why": "Regular verb: walk + ed."
+     },
+     {
+      "q": "Which sentence is correct?",
+      "o": [
+       "He didn't went to the party.",
+       "He didn't go to the party.",
+       "He not went to the party."
+      ],
+      "a": 1,
+      "why": "After didn't, use the base verb: didn't go."
+     }
+    ]
+   },
+   "speak": [
+    "Tell a partner about your first day at a new job or school. What went wrong?",
+    "Tony walks home to wind down. What do you do to relax after a busy day?",
+    "Would you like to teach in another country? Which one, and why?",
+    "Tony kept his cool in the bank. Tell a story about a time you kept your cool — or didn't!"
+   ],
+   "write": {
+    "task": "Write about your first day at a new job, school or place. What happened? How did you feel? Use the past simple and at least 3 key words.",
+    "min": 80,
+    "frame": [
+     "On my first day, …",
+     "First, … Then, …",
+     "I was a bit gutted when …",
+     "In the end, …"
+    ]
+   },
+   "shadow": [
+    "0:14",
+    "1:15",
+    "2:50",
+    "3:13",
+    "4:25",
+    "5:28"
+   ]
+  },
+  "ta-02-first-week-review": {
+   "short": "Surviving Week One in Vietnam",
+   "series": "Teaching Abroad: My Vietnam Story",
+   "level": "B1 Intermediate",
+   "levelD": 3,
+   "skills": "LVSWG",
+   "minutes": 35,
+   "about": "Wrong homework, whistling traffic police, a 24-hour bug, a wage advance and Tony's big classroom breakthrough. Learn how to talk about problems at work — and the present perfect for experiences.",
+   "context": "In Vietnam, foreigners must be registered with the local police where they live — usually the landlord or hotel does it. Many new teachers get an “advance”: part of their wages paid early before the first full payday.",
+   "predict": {
+    "q": "Tony did four pages of homework on day four. What do you think went wrong?",
+    "o": [
+     "He lost it",
+     "It was the wrong assignment",
+     "His laptop broke",
+     "He did it in Vietnamese"
+    ]
+   },
+   "words": [
+    {
+     "w": "under the pump",
+     "m": "under pressure, with too much to do",
+     "ex": "He was proper under the pump on Thursday morning.",
+     "t": "0:36"
+    },
+    {
+     "w": "crack on",
+     "m": "continue working, get on with it (British English)",
+     "ex": "He got back on track and just cracked on.",
+     "t": "0:48"
+    },
+    {
+     "w": "comedy gold",
+     "m": "very funny",
+     "ex": "His morning commutes have been absolute comedy gold.",
+     "t": "1:04"
+    },
+    {
+     "w": "detour",
+     "m": "a longer way round to avoid something",
+     "ex": "It was quicker to take a massive detour around the back streets.",
+     "t": "1:28"
+    },
+    {
+     "w": "a bug",
+     "m": "a small, short illness (informal)",
+     "ex": "He had been battling a 24-hour bug.",
+     "t": "2:36"
+    },
+    {
+     "w": "do your head in",
+     "m": "annoy you a lot (British English)",
+     "ex": "When they're doing your head in, we'll see.",
+     "t": "3:22"
+    },
+    {
+     "w": "an advance",
+     "m": "money paid to you before the usual day",
+     "ex": "He got an advance on his wages.",
+     "t": "3:30"
+    },
+    {
+     "w": "cliques",
+     "m": "small groups of people who stay together",
+     "ex": "People are starting to form little cliques and groups.",
+     "t": "3:56"
+    },
+    {
+     "w": "find your feet",
+     "m": "become comfortable in a new place",
+     "ex": "That's just how it goes when everyone's finding their feet.",
+     "t": "4:05"
+    },
+    {
+     "w": "Eureka moment",
+     "m": "the moment you discover the answer",
+     "ex": "He had this absolute Eureka moment during the week one review.",
+     "t": "4:39"
+    }
+   ],
+   "gist": [
+    {
+     "q": "What was Tony's biggest discovery this week?",
+     "o": [
+      "A cheaper apartment",
+      "His job is to ask questions that get students talking",
+      "The metro is faster than Grab",
+      "Lectures are the best way to learn"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the overall mood of the episode?",
+     "o": [
+      "Worried",
+      "Hopeful and positive",
+      "Angry",
+      "Sad"
+     ],
+     "a": 1
+    }
+   ],
+   "detail": [
+    {
+     "s": "Tony did four pages of the wrong work.",
+     "a": true,
+     "t": "0:30"
+    },
+    {
+     "s": "Everyone in Ho Chi Minh City listens to the traffic police.",
+     "a": false,
+     "t": "1:17",
+     "why": "They blow their whistles, but no one really listens."
+    },
+    {
+     "s": "Police registration costs 20,000 dong.",
+     "a": false,
+     "t": "1:38",
+     "why": "It costs 200,000 dong, not 20,000."
+    },
+    {
+     "s": "Tony went on the metro tour with his workmates.",
+     "a": false,
+     "t": "2:02",
+     "why": "He hadn't budgeted for it, so he stayed in and made videos."
+    },
+    {
+     "s": "On Friday he walked to work for about 15 minutes.",
+     "a": true,
+     "t": "2:28"
+    },
+    {
+     "s": "Tony really wanted to go on the pub crawl.",
+     "a": false,
+     "t": "3:40",
+     "why": "He didn't really want to go — he went to film content."
+    },
+    {
+     "s": "Long lectures make Tony feel sleepy.",
+     "a": true,
+     "t": "4:13"
+    }
+   ],
+   "gaps": [
+    {
+     "s": "Getting good food and proper ___ is his top priority.",
+     "o": [
+      "sleep",
+      "rest",
+      "money"
+     ],
+     "a": 1,
+     "t": "0:52"
+    },
+    {
+     "s": "You can't function on low ___ when you're adapting to a new country.",
+     "o": [
+      "battery",
+      "energy",
+      "power"
+     ],
+     "a": 0,
+     "t": "0:58"
+    },
+    {
+     "s": "His job is to show the children how ___ they already are.",
+     "o": [
+      "clever",
+      "quiet",
+      "happy"
+     ],
+     "a": 0,
+     "t": "5:18"
+    }
+   ],
+   "brit": [
+    {
+     "say": "Oh, brutal!",
+     "mean": "That's really bad / unlucky."
+    },
+    {
+     "say": "That is proper stomach drop material.",
+     "mean": "That would make you feel sick with shock."
+    },
+    {
+     "say": "The things you do for the channel.",
+     "mean": "You do strange or difficult things for your work (said with a smile)."
+    },
+    {
+     "say": "Cheers!",
+     "mean": "Thanks / goodbye (friendly British English)."
+    }
+   ],
+   "grammar": {
+    "topic": "present-perfect",
+    "title": "Present perfect for experiences and news",
+    "formula": "have / has + past participle   →   He has got an advance. · I've never taught online.",
+    "explain": "Use the present perfect for life experiences (no exact time) and for recent news that matters now. When you say WHEN it happened (yesterday, on Friday), use the past simple.",
+    "examples": [
+     "His morning commutes have been comedy gold.",
+     "He has had a hard first week.",
+     "Have you ever worked abroad?",
+     "On Friday he got an advance. (past simple — we know when)"
+    ],
+    "practice": [
+     {
+      "q": "___ you ever taught a class online?",
+      "o": [
+       "Did",
+       "Have",
+       "Are"
+      ],
+      "a": 1,
+      "why": "Experience with ever → Have you ever + past participle."
+     },
+     {
+      "q": "Tony ___ an advance on his wages last Friday.",
+      "o": [
+       "has got",
+       "got",
+       "have got"
+      ],
+      "a": 1,
+      "why": "“Last Friday” is a finished time → past simple."
+     },
+     {
+      "q": "I ___ never been to Vietnam.",
+      "o": [
+       "have",
+       "has",
+       "did"
+      ],
+      "a": 0,
+      "why": "I / you / we / they + have."
+     },
+     {
+      "q": "She ___ just found a new apartment!",
+      "o": [
+       "have",
+       "has",
+       "is"
+      ],
+      "a": 1,
+      "why": "He / she / it + has."
+     }
+    ]
+   },
+   "speak": [
+    "Have you ever done a lot of work and then found out it was wrong? What happened?",
+    "Tony skipped the metro tour to save money. Would you go or stay in? Why?",
+    "What kind of teacher did you like at school? Why?",
+    "What helps you find your feet in a new place?"
+   ],
+   "write": {
+    "task": "Write a short “Week One review” of something new in your life (a job, a course, a city). What has gone well? What has been hard? What have you learned?",
+    "min": 80,
+    "frame": [
+     "This week has been …",
+     "The hardest thing was …",
+     "I've learned that …",
+     "Next week I'm going to …"
+    ]
+   },
+   "shadow": [
+    "0:48",
+    "0:58",
+    "3:22",
+    "4:05",
+    "5:18"
+   ]
+  },
+  "wt-01-hanoi-walking-talking": {
+   "short": "Hanoi Walk & Talk: Hostels, Money & Street Rules",
+   "series": "Walk & Talk with Backpacker TT",
+   "level": "B1+ Intermediate",
+   "levelD": 3,
+   "skills": "LVSWR",
+   "minutes": 35,
+   "about": "A locked hostel gate, a smelly room, laundry prices and a smart idea for Hanoi's parking. Learn the English for standing your ground politely — and giving travel advice with should and if.",
+   "context": "Hanoi is the capital of Vietnam, in the north. Pavements are often full of parked motorbikes, so people walk in the road. Backpackers usually book hostels online; some hosts then ask for more money in cash — which is against the booking rules.",
+   "predict": {
+    "q": "Tony came back to his hostel at 10:30 p.m. What problem do you think he had?",
+    "o": [
+     "The gate was locked",
+     "His bed was gone",
+     "There was a party",
+     "He lost his key"
+    ]
+   },
+   "words": [
+    {
+     "w": "squeeze through",
+     "m": "get through a very small space",
+     "ex": "He had to squeeze and climb through a tiny gap.",
+     "t": "0:09"
+    },
+    {
+     "w": "put your foot down",
+     "m": "say no firmly and refuse to change",
+     "ex": "After travelling for a few months, he put his foot down.",
+     "t": "0:52"
+    },
+    {
+     "w": "hard-earned cash",
+     "m": "money you worked hard for",
+     "ex": "If you're handing over your hard-earned cash, you should get what you want.",
+     "t": "1:06"
+    },
+    {
+     "w": "makeshift",
+     "m": "temporary, made quickly from what you have",
+     "ex": "He set up a little makeshift office.",
+     "t": "1:15"
+    },
+    {
+     "w": "cheek",
+     "m": "rude or unfair behaviour (British English)",
+     "ex": "He did notice some right proper cheek when it came to laundry.",
+     "t": "1:22"
+    },
+    {
+     "w": "pocket",
+     "m": "keep money for yourself (verb)",
+     "ex": "The owner could pay 12,000 and pocket double the money.",
+     "t": "1:32"
+    },
+    {
+     "w": "crammed",
+     "m": "too full",
+     "ex": "The pavement is completely crammed with parked cars and motorbikes.",
+     "t": "2:21"
+    },
+    {
+     "w": "indebted",
+     "m": "feeling you owe someone something",
+     "ex": "Tony hates feeling indebted to people.",
+     "t": "3:10"
+    },
+    {
+     "w": "flabbergasted",
+     "m": "extremely surprised",
+     "ex": "Tony was flabbergasted.",
+     "t": "3:52"
+    },
+    {
+     "w": "pull the wool over someone's eyes",
+     "m": "trick or cheat someone",
+     "ex": "He doesn't let anyone pull the wool over his eyes.",
+     "t": "5:12"
+    }
+   ],
+   "gist": [
+    {
+     "q": "What is the main message of the episode?",
+     "o": [
+      "Hostels in Hanoi are dangerous",
+      "Be confident and don't let people overcharge you",
+      "Never travel in a group",
+      "Always use motorbike taxis"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which city does Tony prefer in this episode?",
+     "o": [
+      "Ho Chi Minh City",
+      "Hanoi",
+      "Bangkok",
+      "Newcastle"
+     ],
+     "a": 1,
+     "why": "He found Hanoi cleaner and the people friendlier."
+    }
+   ],
+   "detail": [
+    {
+     "s": "The hostel gate was locked at 10:30 at night.",
+     "a": true,
+     "t": "0:00"
+    },
+    {
+     "s": "The host happily changed Tony's smelly room.",
+     "a": false,
+     "t": "0:48",
+     "why": "The host flatly refused, so Tony asked for his money back."
+    },
+    {
+     "s": "The hostel charged 30,000 dong for laundry; a shop nearby charged 12,000.",
+     "a": true,
+     "t": "1:22"
+    },
+    {
+     "s": "Tony accepted his housemate's help with a SIM card.",
+     "a": false,
+     "t": "3:00",
+     "why": "It was Eid, and he didn't want the man to go out of his way on a holiday."
+    },
+    {
+     "s": "Tony thinks 10 pounds a night for a dorm bed is cheap.",
+     "a": false,
+     "t": "3:52",
+     "why": "For that price you could get a private room."
+    },
+    {
+     "s": "His advice: let the person with the highest standards choose the hostel.",
+     "a": true,
+     "t": "4:09"
+    },
+    {
+     "s": "Tony says you should ask street sellers the price even if you won't buy.",
+     "a": false,
+     "t": "4:33",
+     "why": "Don't ask “how much?” if you don't want to buy — just say no and move on."
+    }
+   ],
+   "gaps": [
+    {
+     "s": "If you're handing over your hard-earned cash, you should get what you want or you ___.",
+     "o": [
+      "walk",
+      "run",
+      "pay"
+     ],
+     "a": 0,
+     "t": "1:06"
+    },
+    {
+     "s": "Keep the agreed price, or refund him ___.",
+     "o": [
+      "tomorrow",
+      "immediately",
+      "later"
+     ],
+     "a": 1,
+     "t": "2:00"
+    },
+    {
+     "s": "It's completely safe as long as you keep to ___.",
+     "o": [
+      "yourself",
+      "the road",
+      "the left"
+     ],
+     "a": 0,
+     "t": "4:28"
+    },
+    {
+     "s": "Walking slow so he doesn't start sweating ___.",
+     "o": [
+      "buckets",
+      "rivers",
+      "bottles"
+     ],
+     "a": 0,
+     "t": "4:49"
+    }
+   ],
+   "brit": [
+    {
+     "say": "Oh, it's all right, isn't it?",
+     "mean": "Often a polite way of saying it's NOT good."
+    },
+    {
+     "say": "Right proper cheek.",
+     "mean": "Very rude and unfair."
+    },
+    {
+     "say": "Give me back my money, man. I'm gone.",
+     "mean": "I'm leaving — refund me now."
+    },
+    {
+     "say": "Don't entertain the nonsense.",
+     "mean": "Ignore people who try to bother or trick you."
+    }
+   ],
+   "grammar": {
+    "topic": "advice-should",
+    "title": "Giving advice: should / shouldn't + if",
+    "formula": "You should + verb · You shouldn't + verb · If + present, (you should) + verb",
+    "explain": "Use should to give advice and shouldn't to warn. Add an if-clause to say when the advice is true.",
+    "examples": [
+     "You shouldn't let owners pressure you into paying.",
+     "If you're booking together, let the person with the highest standards choose.",
+     "If a seller asks, just say no and move on."
+    ],
+    "practice": [
+     {
+      "q": "You ___ pay extra cash if you booked online.",
+      "o": [
+       "shouldn't",
+       "should",
+       "shoulds"
+      ],
+      "a": 0,
+      "why": "A warning → shouldn't."
+     },
+     {
+      "q": "If the room smells bad, you ___ ask for another one.",
+      "o": [
+       "should",
+       "shouldn't",
+       "should to"
+      ],
+      "a": 0,
+      "why": "should + base verb (no “to”)."
+     },
+     {
+      "q": "Which is correct?",
+      "o": [
+       "She should to walk.",
+       "She should walks.",
+       "She should walk."
+      ],
+      "a": 2,
+      "why": "should + base verb, for every person."
+     }
+    ]
+   },
+   "speak": [
+    "Have you ever been charged too much? What did you do?",
+    "Tony's tip: let the person with the highest standards choose the hotel. Do you agree?",
+    "Compare two cities you know. Which is cleaner, friendlier, cheaper?",
+    "Give a visitor three pieces of advice for walking safely in your city."
+   ],
+   "write": {
+    "task": "Write a short travel tip post for backpackers coming to your city: where to stay, how not to be overcharged and how to stay safe. Use should, shouldn't and if.",
+    "min": 90,
+    "frame": [
+     "If you come to …, you should …",
+     "You shouldn't …",
+     "Don't let anyone pull the wool over your eyes: …"
+    ]
+   },
+   "shadow": [
+    "0:59",
+    "1:06",
+    "4:09",
+    "4:33"
+   ]
+  },
+  "guide-barcelona-living-teaching": {
+   "short": "Barcelona Know Before You Go",
+   "series": "Backpacker TT Travel Guides",
+   "level": "B2 Upper-intermediate",
+   "levelD": 4,
+   "skills": "LVSR",
+   "minutes": 30,
+   "about": "Train and bus stations, ticket machines, pickpockets and what to do if your wallet is stolen in Barcelona. Learn travel-safety English and how to follow fast, natural conversation between two speakers.",
+   "context": "Barcelona has two big transport hubs: Sants (the main train station) and Barcelona Nord (the main bus station). Pickpocketing is common in busy tourist areas. If something is stolen, you need a police report to claim on your travel insurance.",
+   "predict": {
+    "q": "Where do you think pickpockets work most?",
+    "o": [
+     "Quiet streets",
+     "Busy stations and ticket machines",
+     "Beaches at night",
+     "Hotels"
+    ]
+   },
+   "words": [
+    {
+     "w": "reality check",
+     "m": "something that shows you the true situation",
+     "ex": "It's a pretty quick reality check.",
+     "t": "0:11"
+    },
+    {
+     "w": "bargain basement prices",
+     "m": "very cheap prices",
+     "ex": "The whole country doesn't run on bargain basement prices.",
+     "t": "0:14"
+    },
+    {
+     "w": "hub",
+     "m": "a central place where many routes meet",
+     "ex": "It's the main train hub.",
+     "t": "1:02"
+    },
+    {
+     "w": "maze",
+     "m": "a confusing place where it's easy to get lost",
+     "ex": "The construction basically makes it a maze.",
+     "t": "1:05"
+    },
+    {
+     "w": "plastered with",
+     "m": "completely covered with",
+     "ex": "The machines are plastered with the branding of a bus company.",
+     "t": "1:47"
+    },
+    {
+     "w": "kiosk",
+     "m": "a small machine or stand that sells tickets or things",
+     "ex": "They're third-party vendor kiosks.",
+     "t": "2:06"
+    },
+    {
+     "w": "blend in",
+     "m": "look the same as the people around you",
+     "ex": "They blend right into the international crowd.",
+     "t": "2:55"
+    },
+    {
+     "w": "bottleneck",
+     "m": "a narrow place where crowds get stuck",
+     "ex": "The Ramblas station is a notorious bottleneck.",
+     "t": "3:32"
+    },
+    {
+     "w": "claim on your insurance",
+     "m": "ask your insurance company to pay for a loss",
+     "ex": "You get the official police report you need to claim your holiday insurance.",
+     "t": "3:52"
+    },
+    {
+     "w": "situational awareness",
+     "m": "knowing what is happening around you",
+     "ex": "You have to maintain a really aggressive level of situational awareness.",
+     "t": "4:02"
+    }
+   ],
+   "gist": [
+    {
+     "q": "What is the episode mainly about?",
+     "o": [
+      "The best beaches in Spain",
+      "Practical survival tips for Barcelona's transport and safety",
+      "Learning Spanish",
+      "Cheap hotels in Barcelona"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What big question do the presenters ask at the end?",
+     "o": [
+      "Is Barcelona too expensive?",
+      "Do our phones make us less aware of the real world?",
+      "Should tourists stop visiting?",
+      "Is the bus better than the train?"
+     ],
+     "a": 1
+    }
+   ],
+   "detail": [
+    {
+     "s": "A last-minute one-way bus ticket cost 25 euros.",
+     "a": true,
+     "t": "0:04"
+    },
+    {
+     "s": "At Sants, every exit takes you to the same street.",
+     "a": false,
+     "t": "1:10",
+     "why": "One side goes to quiet Poble-sec, the other to busy Plaça de Catalunya."
+    },
+    {
+     "s": "At Nord, Tony's system is: one person buys tickets while the bags stay downstairs.",
+     "a": true,
+     "t": "1:33"
+    },
+    {
+     "s": "You can only buy ELSA tickets from the ELSA machines.",
+     "a": false,
+     "t": "2:02",
+     "why": "The branded kiosks sell tickets for other companies too, like FlixBus."
+    },
+    {
+     "s": "Pickpockets usually look like normal tourists.",
+     "a": true,
+     "t": "2:49"
+    },
+    {
+     "s": "Tony recommends the main police station on the Ramblas.",
+     "a": false,
+     "t": "3:19",
+     "why": "You might wait six hours there — he suggests a calmer alternative station."
+    }
+   ],
+   "gaps": [
+    {
+     "s": "Those hubs look like high-stakes ___ rooms.",
+     "o": [
+      "escape",
+      "waiting",
+      "living"
+     ],
+     "a": 0,
+     "t": "0:49"
+    },
+    {
+     "s": "Keep strangers out of your physical ___.",
+     "o": [
+      "space",
+      "bag",
+      "room"
+     ],
+     "a": 0,
+     "t": "3:02"
+    },
+    {
+     "s": "Keep your pockets ___, and keep exploring.",
+     "o": [
+      "closed",
+      "checked",
+      "empty"
+     ],
+     "a": 1,
+     "t": "5:24"
+    }
+   ],
+   "brit": [
+    {
+     "say": "Boom, you are out 25 euros.",
+     "mean": "Suddenly you've lost / spent 25 euros."
+    },
+    {
+     "say": "Oh, 100%.",
+     "mean": "I completely agree."
+    },
+    {
+     "say": "That sounds miserable.",
+     "mean": "That sounds really unpleasant."
+    }
+   ],
+   "speak": [
+    "What's the most confusing station or airport you've been to? What happened?",
+    "Give three tips to stop pickpockets in your city.",
+    "Do you agree that phones make us less aware of what's around us? Why?",
+    "Explain to a visitor how to buy a ticket for public transport in your town."
+   ],
+   "write": {
+    "task": "Write a “Know before you go” guide for one station, airport or market in your city: how to find your way, how to buy tickets and how to stay safe.",
+    "min": 90,
+    "frame": [
+     "When you arrive, …",
+     "Watch out for …",
+     "If something is stolen, …"
+    ]
+   },
+   "shadow": [
+    "0:11",
+    "1:10",
+    "2:55",
+    "5:24"
+   ]
+  },
+  "es-01-happy-hungry-tired": {
+   "short": "Real British Street English (Spanish help)",
+   "series": "Real British English · Español",
+   "level": "A2–B1",
+   "levelD": 2,
+   "skills": "LVS",
+   "minutes": 25,
+   "about": "Chuffed, peckish, knackered and “what a faff”: words Brits really use for happy, hungry and tired — explained in Spanish.",
+   "context": "Este episodio está en español con frases en inglés británico. Escucha cómo suena cada frase y repítela.",
+   "predict": {
+    "q": "In British English, “knackered” means…",
+    "o": [
+     "very happy",
+     "very tired",
+     "very hungry",
+     "very angry"
+    ]
+   },
+   "words": [
+    {
+     "w": "chuffed to bits",
+     "m": "very pleased · muy contento",
+     "ex": "I passed my test — I'm chuffed to bits!",
+     "t": "3:18"
+    },
+    {
+     "w": "over the moon",
+     "m": "extremely happy · felicísimo",
+     "ex": "She was over the moon with her new job.",
+     "t": "3:46"
+    },
+    {
+     "w": "peckish",
+     "m": "a little hungry · con un poco de hambre",
+     "ex": "I'm a bit peckish — shall we get a snack?",
+     "t": "9:24"
+    },
+    {
+     "w": "starving",
+     "m": "very hungry · muerto de hambre",
+     "ex": "I haven't eaten all day. I'm starving!",
+     "t": "10:24"
+    },
+    {
+     "w": "knackered",
+     "m": "very tired · agotado",
+     "ex": "I'm knackered after that long day."
+    },
+    {
+     "w": "what a faff!",
+     "m": "what a lot of trouble for nothing · ¡qué lío!",
+     "ex": "Three forms just to get a library card — what a faff!",
+     "t": "17:06"
+    }
+   ],
+   "gist": [
+    {
+     "q": "What is this episode about?",
+     "o": [
+      "British words for happy, hungry and tired",
+      "Spanish grammar",
+      "Travel in Spain",
+      "Cooking"
+     ],
+     "a": 0
+    }
+   ],
+   "detail": [
+    {
+     "s": "“Peckish” means a little hungry.",
+     "a": true
+    },
+    {
+     "s": "“Over the moon” means very sad.",
+     "a": false,
+     "why": "It means extremely happy."
+    },
+    {
+     "s": "“What a faff!” is about something that wastes time and effort.",
+     "a": true
+    }
+   ],
+   "gaps": [
+    {
+     "s": "I passed my driving test — I'm chuffed to ___!",
+     "o": [
+      "bits",
+      "pieces",
+      "parts"
+     ],
+     "a": 0
+    },
+    {
+     "s": "After a 12-hour shift I'm absolutely ___.",
+     "o": [
+      "peckish",
+      "knackered",
+      "chuffed"
+     ],
+     "a": 1
+    },
+    {
+     "s": "It's only 11 o'clock but I'm a bit ___. Biscuit?",
+     "o": [
+      "peckish",
+      "over the moon",
+      "faff"
+     ],
+     "a": 0
+    }
+   ],
+   "speak": [
+    "Di 3 frases sobre tu día usando chuffed, peckish y knackered.",
+    "What makes you chuffed to bits?",
+    "What is a real faff in your country? (paperwork, queues, transport…)"
+   ],
+   "write": {
+    "task": "Escribe un mensaje corto a un amigo británico sobre tu fin de semana usando al menos 3 frases del episodio.",
+    "min": 40
+   },
+   "shadow": [
+    "0:24",
+    "3:18",
+    "10:06",
+    "10:46"
+   ]
+  },
+  "es-02-metro-train-english": {
+   "short": "English for the Metro and Train (Spanish help)",
+   "series": "Real British English · Español",
+   "level": "A2 Elementary",
+   "levelD": 2,
+   "skills": "LVS",
+   "minutes": 25,
+   "about": "Buy a ticket, find the platform, understand “mind the gap” and survive delays — the exact phrases, explained in Spanish.",
+   "context": "En el Reino Unido se dice “return” (ida y vuelta), no “round trip”. Un billete “off-peak” (fuera de hora punta, normalmente después de las 9:30) suele ser más barato.",
+   "predict": {
+    "q": "A ticket to go and come back is called…",
+    "o": [
+     "a single",
+     "a return",
+     "a double",
+     "a twice"
+    ]
+   },
+   "words": [
+    {
+     "w": "Sorry, could you say that again slowly?",
+     "m": "¿Puede repetirlo despacio?",
+     "ex": "Sorry, could you say that again slowly?",
+     "t": "0:00"
+    },
+    {
+     "w": "a single",
+     "m": "billete de ida",
+     "ex": "A single to the city centre, please.",
+     "t": "1:18"
+    },
+    {
+     "w": "a return",
+     "m": "billete de ida y vuelta",
+     "ex": "A return to Manchester, please.",
+     "t": "1:36"
+    },
+    {
+     "w": "off-peak",
+     "m": "fuera de hora punta (más barato)",
+     "ex": "Is there an off-peak ticket?",
+     "t": "2:26"
+    },
+    {
+     "w": "Which platform for…?",
+     "m": "¿De qué andén sale…?",
+     "ex": "Which platform for Birmingham?",
+     "t": "2:52"
+    },
+    {
+     "w": "Mind the gap",
+     "m": "cuidado con el hueco",
+     "ex": "Mind the gap between the train and the platform.",
+     "t": "3:11"
+    },
+    {
+     "w": "The train's been cancelled",
+     "m": "han cancelado el tren",
+     "ex": "Sorry, the train's been cancelled.",
+     "t": "3:29"
+    },
+    {
+     "w": "Is this seat taken?",
+     "m": "¿Está ocupado este asiento?",
+     "ex": "Excuse me, is this seat taken?",
+     "t": "4:05"
+    },
+    {
+     "w": "Cheers, mate",
+     "m": "gracias, amigo (informal)",
+     "ex": "Cheers, mate!",
+     "t": "5:40"
+    }
+   ],
+   "gist": [
+    {
+     "q": "What is the episode about?",
+     "o": [
+      "Phrases for trains and the metro",
+      "Phrases for restaurants",
+      "British food",
+      "Booking hotels"
+     ],
+     "a": 0
+    }
+   ],
+   "detail": [
+    {
+     "s": "In the UK people usually say “round trip”.",
+     "a": false,
+     "t": "1:47",
+     "why": "In the UK it's “return”; “round trip” is American."
+    },
+    {
+     "s": "A return can be cheaper than two singles.",
+     "a": true,
+     "t": "1:58"
+    },
+    {
+     "s": "“Off-peak” usually means after about 9:30 in the morning.",
+     "a": true,
+     "t": "2:32"
+    },
+    {
+     "s": "British people only say sorry when they bump into someone.",
+     "a": false,
+     "t": "4:42",
+     "why": "They often say sorry even when someone else bumps into them!"
+    }
+   ],
+   "gaps": [
+    {
+     "s": "A ___ to Manchester, please. (ida y vuelta)",
+     "o": [
+      "single",
+      "return",
+      "round"
+     ],
+     "a": 1,
+     "t": "1:36"
+    },
+    {
+     "s": "There's a ___ of 20 minutes.",
+     "o": [
+      "delay",
+      "late",
+      "wait"
+     ],
+     "a": 0,
+     "t": "3:44"
+    },
+    {
+     "s": "Keep an ___ on your bag.",
+     "o": [
+      "eye",
+      "hand",
+      "look"
+     ],
+     "a": 0,
+     "t": "5:23"
+    }
+   ],
+   "speak": [
+    "Role play: buy a return ticket to London at the ticket office.",
+    "Ask which platform your train leaves from.",
+    "Your train is cancelled. Ask a station worker what to do."
+   ],
+   "write": {
+    "task": "Write a short dialogue at a train station ticket office (6–8 lines). Use: a single / a return, Which platform…?, Is this seat taken?",
+    "min": 50
+   },
+   "shadow": [
+    "0:00",
+    "1:18",
+    "1:36",
+    "2:52",
+    "3:44",
+    "4:05"
+   ]
+  },
+  "es-03-time-connectors-kids": {
+   "short": "Help Your Child: First, Then, Finally (Spanish help)",
+   "series": "Real British English · Español",
+   "level": "Parents & kids · A1–A2",
+   "levelD": 1,
+   "skills": "LVGW",
+   "minutes": 20,
+   "about": "For parents: teach children to tell steps in order in English without “and then, and then…”. Includes the comma rule and two traps for Spanish speakers: at last and eventually.",
+   "context": "Para madres y padres: el episodio está en español. Practicad juntos con algo físico, como hacer la maleta, y decid cada paso en inglés.",
+   "predict": {
+    "q": "What word do children repeat too much when telling a story?",
+    "o": [
+     "but",
+     "and then",
+     "because",
+     "so"
+    ]
+   },
+   "words": [
+    {
+     "w": "First, …",
+     "m": "primero (¡con coma!)",
+     "ex": "First, I pack my shirts.",
+     "t": "1:30"
+    },
+    {
+     "w": "To begin with, …",
+     "m": "para empezar",
+     "ex": "To begin with, I open my suitcase.",
+     "t": "1:44"
+    },
+    {
+     "w": "Then / Next, …",
+     "m": "luego / después",
+     "ex": "Then, I pack my shoes.",
+     "t": "2:31"
+    },
+    {
+     "w": "After that, …",
+     "m": "después de eso",
+     "ex": "After that, I check my passport.",
+     "t": "2:31"
+    },
+    {
+     "w": "As soon as …",
+     "m": "en cuanto (justo después)",
+     "ex": "As soon as I pack my jacket, I close the bag.",
+     "t": "3:14"
+    },
+    {
+     "w": "Finally, …",
+     "m": "por último",
+     "ex": "Finally, I close the suitcase.",
+     "t": "3:56"
+    },
+    {
+     "w": "At last",
+     "m": "¡por fin! (tras una larga espera)",
+     "ex": "At last, the zip closed!",
+     "t": "4:14"
+    },
+    {
+     "w": "eventually",
+     "m": "al final, tras mucho tiempo (¡no “eventualmente”!)",
+     "ex": "Eventually, after two hours, we found a taxi.",
+     "t": "4:50"
+    }
+   ],
+   "gist": [
+    {
+     "q": "What is the main tip for parents?",
+     "o": [
+      "Use different time connectors, not only “and then”",
+      "Make children write long essays",
+      "Only speak Spanish at home",
+      "Learn grammar from a textbook"
+     ],
+     "a": 0
+    }
+   ],
+   "detail": [
+    {
+     "s": "When First starts a sentence, it is followed by a comma.",
+     "a": true,
+     "t": "2:00"
+    },
+    {
+     "s": "Then, next and as soon as all mean exactly the same.",
+     "a": false,
+     "t": "2:44",
+     "why": "As soon as means one thing happens immediately after another."
+    },
+    {
+     "s": "“At last” is for something that took a long, hard wait.",
+     "a": true,
+     "t": "4:14"
+    },
+    {
+     "s": "“Eventually” means the same as Spanish “eventualmente”.",
+     "a": false,
+     "t": "4:50",
+     "why": "It's a false friend: it means in the end, after a long time."
+    }
+   ],
+   "grammar": {
+    "topic": "punctuation",
+    "title": "Time connectors + the comma",
+    "formula": "First, … → Then, … → After that, … → Finally, …",
+    "explain": "Put a comma after a time connector at the start of a sentence. Use finally for the last step of a normal list; use at last only after a long, difficult wait.",
+    "examples": [
+     "First, I pack my shirts.",
+     "Next, I pack my shoes.",
+     "As soon as I pack my jacket, I close the bag.",
+     "Finally, I put the suitcase by the door."
+    ],
+    "practice": [
+     {
+      "q": "Choose the correct sentence.",
+      "o": [
+       "First I wash my hands.",
+       "First, I wash my hands.",
+       "First; I wash my hands."
+      ],
+      "a": 1,
+      "why": "Time connector at the start + comma."
+     },
+     {
+      "q": "The last step of a normal list: ___, I go to bed.",
+      "o": [
+       "At last",
+       "Finally",
+       "Eventually"
+      ],
+      "a": 1,
+      "why": "Finally = the last step, no emotion."
+     },
+     {
+      "q": "We waited three hours for the bus. ___, it came!",
+      "o": [
+       "At last",
+       "First",
+       "Then"
+      ],
+      "a": 0,
+      "why": "After a long, hard wait → At last."
+     }
+    ]
+   },
+   "speak": [
+    "Pack a bag with your child and say every step in English: First, … Then, … Finally, …",
+    "Ask your child to explain how to make a sandwich in 5 steps.",
+    "Tell a story about a long wait. Use “at last”."
+   ],
+   "write": {
+    "task": "Write 5 steps for a daily routine (getting ready for school, making breakfast…). Use First, Then, After that, As soon as and Finally — with commas.",
+    "min": 40,
+    "frame": [
+     "First, …",
+     "Then, …",
+     "After that, …",
+     "As soon as …, …",
+     "Finally, …"
+    ]
+   }
+  }
+ }
+}
