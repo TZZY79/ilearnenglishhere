@@ -135,7 +135,7 @@
       if(navigator.share){navigator.share({title:'Free English podcast',url:url}).catch(function(){});}
       else if(navigator.clipboard){navigator.clipboard.writeText(url);s.textContent='✅ Link copied';}}
   });
-  fetch('podcast/episodes.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){SC=d.series_covers||{};eps=(d.episodes||[]).sort(function(a,b){return (b.date||'').localeCompare(a.date||'');});draw();})
+  fetch('podcast/episodes.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){SC=d.series_covers||{};eps=(d.episodes||[]).sort(function(a,b){return (b.date||'').localeCompare(a.date||'');});draw();var h=location.hash&&document.getElementById(location.hash.slice(1));if(h){h.scrollIntoView({block:'start'});h.style.boxShadow='0 0 0 3px #f4b942';}})
     .catch(function(){draw();});
 })();
 </script>
