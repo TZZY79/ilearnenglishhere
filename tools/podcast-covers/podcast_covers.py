@@ -22,7 +22,7 @@ Examples
 Needs: python3, fonttools (pip install fonttools), rsvg-convert (sudo apt install librsvg2-bin).
 JPG export also needs Pillow (pip install pillow).
 """
-import argparse, os, subprocess, sys, tempfile
+import argparse, os, shutil, subprocess, sys, tempfile
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
@@ -242,7 +242,11 @@ def render(series, title, no, tag, out, formats):
         with tempfile.NamedTemporaryFile("w", suffix=".svg", delete=False) as t:
             t.write(doc)
         png = stem + ".png"
-        subprocess.run(["rsvg-convert", "-w", str(SIZES[fmt]), "-b", "white", t.name, "-o", png], check=True)
+        if shutil.which("rsvg-convert"):
+            subprocess.run(["rsvg-convert", "-w", str(SIZES[fmt]), "-b", "white", t.name, "-o", png], check=True)
+        else:  # fallback: pip install cairosvg
+            import cairosvg
+            cairosvg.svg2png(url=t.name, write_to=png, output_width=SIZES[fmt], background_color="white")
         os.unlink(t.name)
         try:
             from PIL import Image
