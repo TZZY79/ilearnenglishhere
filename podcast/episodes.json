@@ -169,6 +169,43 @@
      "url": "https://youtu.be/koFPX_kEaqE"
     }
    ]
+  },
+  {
+   "id": "ta-02-first-week-review",
+   "num": 3,
+   "lang": "en",
+   "title": "Surviving Week One: Wrong Work, Traffic Lights, and Classroom Lightbulbs",
+   "summary": "Sophie and James breakdown Tony's first full week teaching in Vietnam. From accidental homework blunders to discovering the secret of classroom management, Tony shares the honest ups and downs of settling into Ho Chi Minh City. Original videos: Teaching in Vietnam for the First Time: Day 4 Morning Commute to School: https://youtu.be/BnUSuvvjzQM · Teaching in Vietnam for the First Time: Day 5 Morning Commute to School: https://youtu.be/Po0SJ3L-a4E · Teaching in Vietnam for the First Time: Last Day of My First Week: https://youtu.be/C_xtN5xH184 · Teaching in Vietnam for the First Time: My Honest Week 1 Review: https://youtu.be/ByNXfGXhehM",
+   "audio": "podcast/ta-02-first-week-review.mp3",
+   "length": "6 min",
+   "date": "2026-12-05",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "teaching",
+   "cover": "podcast/covers/ta-02-first-week-review.svg",
+   "sources": [
+    {
+     "id": "BnUSuvvjzQM",
+     "title": "Teaching in Vietnam for the First Time: Day 4 Morning Commute to School",
+     "url": "https://youtu.be/BnUSuvvjzQM"
+    },
+    {
+     "id": "Po0SJ3L-a4E",
+     "title": "Teaching in Vietnam for the First Time: Day 5 Morning Commute to School",
+     "url": "https://youtu.be/Po0SJ3L-a4E"
+    },
+    {
+     "id": "C_xtN5xH184",
+     "title": "Teaching in Vietnam for the First Time: Last Day of My First Week",
+     "url": "https://youtu.be/C_xtN5xH184"
+    },
+    {
+     "id": "ByNXfGXhehM",
+     "title": "Teaching in Vietnam for the First Time: My Honest Week 1 Review",
+     "url": "https://youtu.be/ByNXfGXhehM"
+    }
+   ]
   }
  ],
  "feeds": {
