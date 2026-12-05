@@ -280,6 +280,33 @@
      "url": "https://youtu.be/k4ZxzO_1lWI"
     }
    ]
+  },
+  {
+   "id": "surv-food-street-food-es",
+   "num": 4,
+   "lang": "es",
+   "title": "Inglés para viajar: cómo pedir comida callejera en inglés",
+   "summary": "Sophie y James te enseñan 8 frases de inglés británico para pedir comida y street food, siguiendo los viajes reales de Tony por Barcelona y Chiang Mai. Aprende a pedir con educación, preguntar el precio, qué lleva un plato y pagar. Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA",
+   "audio": "podcast/surv-food-street-food-es.mp3",
+   "length": "4 min",
+   "date": "2026-12-06",
+   "phrases": null,
+   "lesson": null,
+   "feed": "es",
+   "series": "english",
+   "cover": "podcast/covers/surv-food-street-food-es.svg",
+   "sources": [
+    {
+     "id": "Li-HhuTgVzQ",
+     "title": "Li-HhuTgVzQ",
+     "url": "https://youtu.be/Li-HhuTgVzQ"
+    },
+    {
+     "id": "RIvwiFgvwpA",
+     "title": "Checking out the local area around where I will be staying",
+     "url": "https://youtu.be/RIvwiFgvwpA"
+    }
+   ]
   }
  ],
  "feeds": {
