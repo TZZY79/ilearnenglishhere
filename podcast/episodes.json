@@ -206,6 +206,38 @@
      "url": "https://youtu.be/ByNXfGXhehM"
     }
    ]
+  },
+  {
+   "id": "wt-01-hanoi-walking-talking",
+   "num": 4,
+   "lang": "en",
+   "title": "Hanoi Street Walking: Hostels, Money Realities & Hanoi Street Rules",
+   "summary": "Sophie and James dissect Tony's walking tours through Hanoi as he tackles locked hostel gates, SIM card struggles, and street bargaining. From squeezing through a locked gate to standing his ground on money, Tony shares raw lessons from life on the road. Original videos: I'm walking around Hanoi blabbering on #walkingtour : https://youtu.be/s-GQge_k6HI · Walking to look for atm while talking about what's happening while I'm in Hanoi #walkingtalking: https://youtu.be/jlPNW_p4NMQ · Walking talking in Vietnam #walkingtour: https://youtu.be/EHdWjCtijCE",
+   "audio": "podcast/wt-01-hanoi-walking-talking.mp3",
+   "length": "5 min",
+   "date": "2026-12-05",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "walk",
+   "cover": "podcast/covers/wt-01-hanoi-walking-talking.svg",
+   "sources": [
+    {
+     "id": "s-GQge_k6HI",
+     "title": "I'm walking around Hanoi blabbering on #walkingtour ",
+     "url": "https://youtu.be/s-GQge_k6HI"
+    },
+    {
+     "id": "jlPNW_p4NMQ",
+     "title": "Walking to look for atm while talking about what's happening while I'm in Hanoi #walkingtalking",
+     "url": "https://youtu.be/jlPNW_p4NMQ"
+    },
+    {
+     "id": "EHdWjCtijCE",
+     "title": "Walking talking in Vietnam #walkingtour",
+     "url": "https://youtu.be/EHdWjCtijCE"
+    }
+   ]
   }
  ],
  "feeds": {
