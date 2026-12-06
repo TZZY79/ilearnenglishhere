@@ -1,17 +1,59 @@
 {
- "updated": "2026-12-06T15:40:50Z",
- "count": 41,
+ "updated": "2026-12-06T20:40:27Z",
+ "count": 43,
  "filtered_for_family_safety": 2,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
  "log": [
-  "previous library: 37",
+  "previous library: 41",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 10"
+  "site shorts (released): 12"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-07_zh_proper.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-07_zh_proper.mp4",
+   "file": "assets/social/2026-12-07_zh_proper.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-07_zh_proper.mp4",
+   "title": "“Proper” — British English in 30 seconds",
+   "word": "Proper",
+   "date": "2026-12-07",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "slang"
+   ],
+   "added": "2026-12-07"
+  },
+  {
+   "uid": "file:assets/social/2026-12-07_es_proper.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-07_es_proper.mp4",
+   "file": "assets/social/2026-12-07_es_proper.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-07_es_proper.mp4",
+   "title": "“Proper” — British English in 30 seconds",
+   "word": "Proper",
+   "desc": "🇬🇧 Inglés británico en 30 segundos: Proper = muy, de verdad. \"That was a proper good meal.\" = ¡Esa comida estuvo buenísima de verdad! ¿Lo sabías? Escríbelo en los comentarios 👇 ❤️ Like 🔁 comparte ⭐ guarda. Aprender inglés gratis con profe británico, clases gratis en el perfil 🎬 Más vídeos gratis en tu idioma: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-07",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "slang",
+    "vocabulary"
+   ],
+   "added": "2026-12-07"
+  },
   {
    "uid": "youtube:bcBu04xped8",
    "src": "youtube",
@@ -64,6 +106,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -281,6 +324,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -619,6 +663,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -794,7 +839,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
