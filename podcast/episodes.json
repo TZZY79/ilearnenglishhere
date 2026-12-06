@@ -307,6 +307,43 @@
      "url": "https://youtu.be/RIvwiFgvwpA"
     }
    ]
+  },
+  {
+   "id": "guide-barcelona-food-street-food",
+   "num": 6,
+   "lang": "en",
+   "title": "Barcelona Food Tips: Eating Near Sagrada Família & in Gràcia",
+   "summary": "Sophie and James unpack Tony's real-world Barcelona food experiences, from navigating packed restaurants near Sagrada Família to finding quiet spots in Gràcia. Get practical advice on eating out, avoiding tourist crowds, and staying fed on a budget. Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · XPiwe738H5M: https://youtu.be/XPiwe738H5M · Top Family-Friendly Restaurants Near Sagrada Familia: A Walking Tour with delicious Menus: https://youtu.be/KLwZZWzAy1Q · ct_8PLmcexc: https://youtu.be/ct_8PLmcexc",
+   "audio": "podcast/guide-barcelona-food-street-food.mp3",
+   "length": "5 min",
+   "date": "2026-12-07",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "guide",
+   "cover": "podcast/covers/guide-barcelona-food-street-food.svg",
+   "sources": [
+    {
+     "id": "Li-HhuTgVzQ",
+     "title": "Li-HhuTgVzQ",
+     "url": "https://youtu.be/Li-HhuTgVzQ"
+    },
+    {
+     "id": "XPiwe738H5M",
+     "title": "XPiwe738H5M",
+     "url": "https://youtu.be/XPiwe738H5M"
+    },
+    {
+     "id": "KLwZZWzAy1Q",
+     "title": "Top Family-Friendly Restaurants Near Sagrada Familia: A Walking Tour with delicious Menus",
+     "url": "https://youtu.be/KLwZZWzAy1Q"
+    },
+    {
+     "id": "ct_8PLmcexc",
+     "title": "ct_8PLmcexc",
+     "url": "https://youtu.be/ct_8PLmcexc"
+    }
+   ]
   }
  ],
  "feeds": {
