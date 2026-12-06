@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="769" viewBox="0 0 1280 769">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="-10%" r="120%"><stop offset="0" stop-color="#4a1a26"/><stop offset=".55" stop-color="#1a0d12"/><stop offset="1" stop-color="#0d0709"/></radialGradient>
+    <linearGradient id="cur" x1="0" x2="1"><stop offset="0" stop-color="#3d0710"/><stop offset=".35" stop-color="#a51d35"/><stop offset=".6" stop-color="#6e0f20"/><stop offset="1" stop-color="#3d0710"/></linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f7a6c"/><stop offset="1" stop-color="#0f3d38"/></linearGradient>
+    <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#f4c46a"/><stop offset="1" stop-color="#e0a548"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="sh"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".5"/></filter>
+  </defs>
+  <rect width="1280" height="769" fill="url(#bg)"/>
+  <!-- marquee bulbs -->
+  <g fill="#ffe7a8">
+    <circle cx="40" cy="26" r="6"/><circle cx="84" cy="26" r="6"/><circle cx="128" cy="26" r="6"/><circle cx="172" cy="26" r="6"/><circle cx="216" cy="26" r="6"/><circle cx="260" cy="26" r="6"/><circle cx="304" cy="26" r="6"/><circle cx="348" cy="26" r="6"/><circle cx="392" cy="26" r="6"/><circle cx="436" cy="26" r="6"/><circle cx="480" cy="26" r="6"/><circle cx="524" cy="26" r="6"/><circle cx="568" cy="26" r="6"/><circle cx="612" cy="26" r="6"/><circle cx="656" cy="26" r="6"/><circle cx="700" cy="26" r="6"/><circle cx="744" cy="26" r="6"/><circle cx="788" cy="26" r="6"/><circle cx="832" cy="26" r="6"/><circle cx="876" cy="26" r="6"/><circle cx="920" cy="26" r="6"/><circle cx="964" cy="26" r="6"/><circle cx="1008" cy="26" r="6"/><circle cx="1052" cy="26" r="6"/><circle cx="1096" cy="26" r="6"/><circle cx="1140" cy="26" r="6"/><circle cx="1184" cy="26" r="6"/><circle cx="1228" cy="26" r="6"/>
+  </g>
+  <!-- curtains -->
+  <path d="M0 50 H110 C95 250 140 500 70 769 H0Z" fill="url(#cur)"/>
+  <path d="M1280 50 H1170 C1185 250 1140 500 1210 769 H1280Z" fill="url(#cur)"/>
+  <path d="M0 50 H1280 V92 C1180 118 1060 92 960 118 C860 92 740 118 640 92 C540 118 420 92 320 118 C220 92 100 118 0 92Z" fill="#8e1830"/>
+  <!-- headline -->
+  <text x="150" y="190" font-family="Georgia,serif" font-weight="700" font-size="62" fill="#fff">Promote your English lessons</text>
+  <text x="150" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="30" fill="#f4c46a">Your lesson in the I Learn English Here Cinema</text>
+  <!-- screen -->
+  <ellipse cx="900" cy="470" rx="300" ry="170" fill="#f4c46a" opacity=".18" filter="url(#glow)"/>
+  <g filter="url(#sh)">
+    <rect x="660" y="300" width="480" height="290" rx="14" fill="#2b1a1f"/>
+    <rect x="676" y="316" width="448" height="258" rx="8" fill="url(#scr)"/>
+    <circle cx="900" cy="430" r="58" fill="#fff" opacity=".95"/>
+    <path d="M884 398 L934 430 L884 462Z" fill="#1f7a6c"/>
+    <rect x="700" y="530" width="400" height="8" rx="4" fill="#ffffff" opacity=".35"/>
+    <rect x="700" y="530" width="150" height="8" rx="4" fill="#f4c46a"/>
+  </g>
+  <!-- teacher card -->
+  <g filter="url(#sh)">
+    <rect x="590" y="520" width="250" height="120" rx="16" fill="#fff6e5"/>
+    <circle cx="642" cy="580" r="32" fill="#1f7a6c"/>
+    <circle cx="642" cy="569" r="12" fill="#fff6e5"/>
+    <path d="M620 600 C624 584 660 584 664 600Z" fill="#fff6e5"/>
+    <rect x="690" y="555" width="120" height="14" rx="7" fill="#132a2e"/>
+    <rect x="690" y="580" width="90" height="10" rx="5" fill="#46625e"/>
+    <rect x="690" y="602" width="110" height="20" rx="10" fill="#1f7a6c"/>
+    <text x="745" y="617" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="12" fill="#fff">Book a lesson</text>
+  </g>
+  <!-- seats -->
+  <g fill="#2d1a20">
+    <path d="M640 700 a30 22 0 0 1 60 0Z"/><path d="M710 700 a30 22 0 0 1 60 0Z"/><path d="M780 700 a30 22 0 0 1 60 0Z"/><path d="M850 700 a30 22 0 0 1 60 0Z"/><path d="M920 700 a30 22 0 0 1 60 0Z"/><path d="M990 700 a30 22 0 0 1 60 0Z"/><path d="M1060 700 a30 22 0 0 1 60 0Z"/>
+  </g>
+  <!-- bullets -->
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="28" fill="#fff6e5">
+    <circle cx="164" cy="330" r="9" fill="#f4c46a"/><text x="186" y="340">Plays on a free learning site</text>
+    <circle cx="164" cy="390" r="9" fill="#f4c46a"/><text x="186" y="400">Your name + teaching link</text>
+    <circle cx="164" cy="450" r="9" fill="#f4c46a"/><text x="186" y="460">Right playlist, right students</text>
+  </g>
+  <!-- price badge -->
+  <g filter="url(#sh)">
+    <rect x="150" y="510" width="330" height="96" rx="48" fill="url(#gold)"/>
+    <text x="315" y="573" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="44" fill="#2a1406">$5 per lesson</text>
+  </g>
+  <text x="150" y="700" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#e6d3b8">ilearnenglishhere.academy · by Tony, British English teacher</text>
+</svg>
