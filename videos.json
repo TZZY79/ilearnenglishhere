@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-06T00:39:24Z",
+ "updated": "2026-12-06T00:40:38Z",
  "count": 37,
  "filtered_for_family_safety": 2,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
  "log": [
-  "previous library: 38",
+  "previous library: 37",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 10",
-  "age-restricted / not embeddable, left out: youtube:ruer7jiednk"
+  "site shorts (released): 10"
  ],
  "videos": [
   {
@@ -65,7 +64,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -105,7 +103,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -302,6 +299,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -421,6 +419,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -460,6 +459,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -620,7 +620,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -641,7 +640,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -699,6 +697,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "food"
