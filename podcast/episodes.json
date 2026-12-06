@@ -344,6 +344,22 @@
      "url": "https://youtu.be/ct_8PLmcexc"
     }
    ]
+  },
+  {
+   "id": "es-05-diary-kids",
+   "num": 5,
+   "lang": "es",
+   "title": "Ayuda a tu hijo con el inglés: Cómo escribir un diario personal",
+   "summary": "En este episodio enseñamos a los padres cómo ayudar a sus hijos de 9 y 10 años a escribir un diario en inglés. Descubre la estructura básica, el vocabulario clave y un juego divertido para practicar en casa.",
+   "audio": "podcast/es-05-diary-kids.mp3",
+   "length": "4 min",
+   "date": "2026-12-07",
+   "phrases": null,
+   "lesson": null,
+   "feed": "es",
+   "series": "english",
+   "cover": "podcast/covers/es-05-diary-kids.svg",
+   "sources": []
   }
  ],
  "feeds": {
