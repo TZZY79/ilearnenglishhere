@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-06T00:20:18Z",
- "count": 38,
+ "updated": "2026-12-06T00:39:24Z",
+ "count": 37,
  "filtered_for_family_safety": 2,
+ "excluded": {
+  "youtube:ruer7jiednk": "I love Ai art #modernart"
+ },
  "log": [
+  "previous library: 38",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 10"
+  "site shorts (released): 10",
+  "age-restricted / not embeddable, left out: youtube:ruer7jiednk"
  ],
  "videos": [
   {
@@ -60,6 +65,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -99,6 +105,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -613,6 +620,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -633,28 +641,11 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
     "slang"
-   ],
-   "added": "2026-12-06"
-  },
-  {
-   "uid": "youtube:ruer7jiednk",
-   "src": "youtube",
-   "vid": "ruer7jiednk",
-   "url": "https://www.youtube.com/watch?v=ruer7jiednk",
-   "title": "I love Ai art #modernart",
-   "desc": "I have been collecting and creating Ai art. This is one of my hobbies know one knows me for. I still don't understand how there created so I'm not confident saying there mine, but I created the prompt that brought this art into my vision. Ai is fun to play around with, as long as it's not personal information it can be great fun. So I created these art works and have a folder with them saved, and ",
-   "date": "2026-06-29",
-   "thumb": "https://i3.ytimg.com/vi/ruer7jiednk/hqdefault.jpg",
-   "channel": "I Learn English Here",
-   "kind": "learn",
-   "short": true,
-   "lang": "en",
-   "tags": [
-    "food"
    ],
    "added": "2026-12-06"
   },
