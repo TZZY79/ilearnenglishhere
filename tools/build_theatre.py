@@ -74,6 +74,18 @@ def topics(text):
     return [name for name, rx in TOPICS if re.search(rx, low)]
 
 
+def yt_family_safe(vid):
+    """False if YouTube marks the video age-restricted / not family-safe, or it can't be embedded. None if unknown."""
+    try:
+        html = get("https://www.youtube.com/watch?v=%s&hl=en&gl=GB&has_verified=0" % vid)
+    except Exception:
+        return None
+    if '"isFamilySafe":false' in html or "Sign in to confirm your age" in html or '"ytRating":"ytAgeRestricted"' in html: return False
+    if '"playableInEmbed":false' in html: return False
+    if '"isFamilySafe":true' in html: return True
+    return None
+
+
 def safe(text, words):
     low = " " + (text or "").lower() + " "
     return not any(w in low for w in words)
@@ -197,11 +209,12 @@ def main():
     a = ap.parse_args()
     cfg = json.load(open(os.path.join(ROOT, "theatre", "sources.json"), encoding="utf-8"))
     words = cfg.get("safe_filter_words", [])
-    lib, prev = {}, {}
+    lib, prev, excluded = {}, {}, {}
     if a.prev and os.path.exists(a.prev):
         try:
             prev = json.load(open(a.prev, encoding="utf-8"))
             for v in prev.get("videos", []): lib[v["uid"]] = v
+            excluded = prev.get("excluded", {})
             log("previous library:", len(lib))
         except Exception as e: log("could not read previous library:", e)
     # drop entries from sources that have since been switched off
@@ -255,14 +268,21 @@ def main():
         text = v.get("title", "") + " " + v.get("desc", "")
         if s.get("safe_filter") and not safe(text, words):
             filtered += 1; lib.pop(v["uid"], None); continue
+        if v["uid"] in excluded:
+            lib.pop(v["uid"], None); continue
+        old = lib.get(v["uid"], {})
+        if v.get("src") == "youtube" and not old.get("family_safe") and not a.offline:
+            fs = yt_family_safe(v["vid"])
+            if fs is False:
+                excluded[v["uid"]] = v.get("title", "")[:80]; lib.pop(v["uid"], None); log("age-restricted / not embeddable, left out:", v["uid"]); continue
+            if fs: v["family_safe"] = True
         v["lang"] = v.get("lang") or detect_lang(v.get("title", "") + " " + v.get("desc", "")[:200], s.get("lang", "en"))
         v["tags"] = sorted(set((v.get("tags") or []) + topics(text)))
-        old = lib.get(v["uid"], {})
         v["added"] = old.get("added") or TODAY
         lib[v["uid"]] = {k: val for k, val in v.items() if val not in (None, "", [])}
     vids = sorted(lib.values(), key=lambda x: (x.get("date", ""), x.get("uid")), reverse=True)
     same = prev.get("videos") == vids
-    out = {"updated": prev.get("updated") if same else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(vids), "filtered_for_family_safety": filtered, "log": prev.get("log", []) if same else LOG[-30:], "videos": vids}
+    out = {"updated": prev.get("updated") if same else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(vids), "filtered_for_family_safety": filtered, "excluded": excluded, "log": prev.get("log", []) if same else LOG[-30:], "videos": vids}
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     json.dump(out, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     log("wrote", a.out, len(vids), "videos;", filtered, "left out by the family-safety filter")
