@@ -38,6 +38,33 @@
   var TR = function (q) { return "https://translate.google.com/?sl=en&op=translate&text=" + encodeURIComponent(q); };
   var AI = function (q) { return "https://chatgpt.com/?q=" + encodeURIComponent(q); };
 
+  /* ---------- Study Browser: research links open INSIDE the lesson (assets/ileh-browser.js) ---------- */
+  (function () {
+    if (window.ILEHBrowser || document.getElementById("ileh-browser-js")) return;
+    var me = document.currentScript, base = me && me.src ? me.src.replace(/assets\/mission-kit\.js.*$/, "") : "../";
+    var sc = document.createElement("script"); sc.id = "ileh-browser-js"; sc.src = base + "assets/ileh-browser.js"; document.head.appendChild(sc);
+  })();
+  function toolsFor(st) {
+    var src = (st.sources || []).map(function (x) { return x[1]; }).join(" "), txt = strip((st.task || "") + " " + (st.title || "")).toLowerCase();
+    var t = ["search", "gov", "map", "videos"];
+    if (st.tools) return st.tools.concat(t.filter(function (x) { return st.tools.indexOf(x) < 0; }));
+    if (/stamp duty|sdlt/.test(txt) || /tax\.service\.gov\.uk/.test(src)) t.unshift("sdlt");
+    if (/rightmove|zoopla|onthemarket/.test(src) || /property website|house price|homes? (she|he|they) could buy/.test(txt)) t.unshift("prices");
+    return t;
+  }
+  function ctx(st) {
+    var qi = document.getElementById("mk-q");
+    return { query: (qi && qi.value) || (st.queries && st.queries[0]) || st.search || st.title || "", tools: toolsFor(st), town: st.town, maxPrice: st.maxPrice,
+      onNote: function (line) {
+        var cur = S.notes[S.i] || ""; S.notes[S.i] = (cur && !/\n$/.test(cur) ? cur + "\n" : cur) + "• " + line; save();
+        var nt = document.getElementById("mk-notes"); if (nt) { nt.value = S.notes[S.i]; var d = nt.closest("details"); if (d) d.open = true; }
+        addXP(1);
+      } };
+  }
+  function browse(url, st) { if (window.ILEHBrowser) window.ILEHBrowser.open(url, ctx(st || steps[S.i])); else open(url); }
+  function btool(name, st, arg) { if (window.ILEHBrowser) { var c = ctx(st || steps[S.i]); if (arg) c.arg = arg; window.ILEHBrowser.tool(name, c); return true; } return false; }
+  function bside(url) { if (window.ILEHBrowser) window.ILEHBrowser.side(url); else open(url); }
+
   /* ---------- layout ---------- */
   var root = document.getElementById("mk") || document.body.appendChild(Object.assign(document.createElement("div"), { id: "mk" }));
   root.innerHTML =
@@ -52,7 +79,7 @@
   var box = $("#mk-step");
 
   function drawer(html) { $("#mk-drb").innerHTML = html; $("#mk-dr").classList.add("on"); }
-  $("#mk-dr").addEventListener("click", function (e) { if (e.target.id === "mk-dr" || e.target.closest(".x")) $("#mk-dr").classList.remove("on"); var b = e.target.closest("[data-say]"); if (b) say(b.getAttribute("data-say")); var o = e.target.closest("[data-open]"); if (o) open(o.getAttribute("data-open")); });
+  $("#mk-dr").addEventListener("click", function (e) { if (e.target.id === "mk-dr" || e.target.closest(".x")) $("#mk-dr").classList.remove("on"); var b = e.target.closest("[data-say]"); if (b) say(b.getAttribute("data-say")); var o = e.target.closest("[data-open]"); if (o) bside(o.getAttribute("data-open")); });
 
   /* ---------- toolbar ---------- */
   root.querySelector(".mk-tools").addEventListener("click", function (e) {
@@ -158,7 +185,7 @@
   };
   R.video = function (st) {
     return '<div class="mk-card">' + head(st, st.kicker || "Watch & learn") + (st.html || "") + '<div class="mk-task">' + st.task + '</div>' +
-      '<div class="mk-tb"><button class="mk-btn pri" data-open="' + esc(YT(st.search)) + '">▶ Find videos on YouTube</button><button class="mk-btn" data-open="' + esc(YT(st.search + " explained simply")) + '">▶ Simpler videos</button></div>' +
+      '<div class="mk-tb"><button class="mk-btn pri" data-vids="' + esc(st.search) + '">🎬 Watch our videos here</button><button class="mk-btn" data-open="' + esc(YT(st.search)) + '">▶ Find videos on YouTube</button><button class="mk-btn" data-open="' + esc(YT(st.search + " explained simply")) + '">▶ Simpler videos</button></div>' +
       '<div class="mk-tip">💡 Tip: on YouTube tap <b>⋯ → Captions</b> to turn on English subtitles, and <b>⋯ → Playback speed → 0.75</b> to slow it down.</div>' + writer(st) + '</div>';
   };
   R.research = function (st) {
@@ -193,13 +220,20 @@
       '<li><b>Find the key words</b> in the task (names, places, numbers, dates).</li><li><b>Search</b> — tap a suggested search below, or type your own short search (2–5 words).</li>' +
       '<li><b>Read smart</b> — you don\'t need every word. Read the title, the first paragraph and look for numbers and names.</li><li><b>Write in your own words</b> — use a sentence starter. Never copy and paste whole sentences.</li></ol></details>' +
       (st.steps ? '<div class="mk-goals"><b>Your research plan:</b><ol>' + st.steps.map(function (s) { return "<li>" + s + "</li>"; }).join("") + '</ol></div>' : "") +
+      studyTools(st) +
       (st.queries ? '<div style="font-size:.85rem;font-weight:700">Suggested searches (tap one):</div><div class="mk-chips" data-q="1">' + st.queries.map(function (q) { return '<button>' + esc(q) + '</button>'; }).join("") + '</div>' : "") +
       '<div class="mk-search"><input class="mk-in" id="mk-q" value="' + esc(q0) + '" placeholder="Type a short search"><button class="mk-btn pri" id="mk-go">Search</button></div>' +
       '<label style="font-size:.82rem"><input type="checkbox" id="mk-simple" checked> Simple English results (easier to read)</label>' +
       '<div class="mk-res" id="mk-res"></div>' +
       '<div class="mk-tb"><button class="mk-btn" data-web="1">🌍 Search the whole web</button><button class="mk-btn" data-yt="1">▶ Search YouTube</button><button class="mk-btn" data-tr="1">🌐 Translate my search</button><button class="mk-btn" data-ai="1">🤖 Ask an AI to explain</button></div>' +
-      (st.sources ? '<details class="mk-d" open><summary>⭐ Trusted sources for this task</summary><div class="mk-src">' + st.sources.map(function (s) { return '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener"><b>' + esc(s[0]) + ' ↗</b><span>' + esc(s[2] || "") + '</span></a>'; }).join("") + '</div></details>' : "") +
+      (st.sources ? '<details class="mk-d" open><summary>⭐ Trusted sources for this task</summary><div class="mk-src">' + st.sources.map(function (s) { return '<a href="' + esc(s[1]) + '" data-inlab="1"><b>' + esc(s[0]) + ' →</b><span>' + esc(s[2] || "") + '</span></a>'; }).join("") + '</div></details>' : "") +
       '<details class="mk-d"><summary>📝 My research notes (saved)</summary><textarea class="mk-in" id="mk-notes" placeholder="Write facts, numbers and links you find here…" style="min-height:90px">' + esc(S.notes[S.i] || "") + '</textarea></details></div>';
+  }
+  function studyTools(st) {
+    var L = { prices: "🏠 House Price Explorer", sdlt: "🧮 Stamp Duty calculator", gov: "🏛 Read GOV.UK here", map: "🗺 Map", search: "🔎 Search", videos: "🎬 Our videos" };
+    var t = toolsFor(st).filter(function (x) { return x !== "search"; });
+    return '<div class="mk-goals" style="background:#132a2e;color:#fff"><b>🧭 Study Browser</b> — research <u>without leaving this lesson</u>. Websites and tools open in a panel beside your work:<div class="mk-tb" data-tools="1" style="margin-top:.4rem">' +
+      t.map(function (x, k) { return '<button class="mk-btn' + (k === 0 && (x === "prices" || x === "sdlt") ? " gold" : "") + '" data-tool="' + x + '">' + L[x] + '</button>'; }).join("") + '</div></div>';
   }
   function wiki(q, simple, out) {
     out.innerHTML = '<div class="r">Searching…</div>';
@@ -210,7 +244,7 @@
         if (!res.length && simple) return wiki(q, false, out);
         if (!res.length) { out.innerHTML = '<div class="r">No encyclopedia results. Try fewer words, or tap <b>Search the whole web</b>.</div>'; return; }
         out.innerHTML = '<div style="font-size:.8rem;color:#46625e">Results from ' + (lang === "simple" ? "Simple English " : "") + 'Wikipedia — a good starting point. Check important facts on an official site too.</div>' +
-          res.map(function (x) { var url = "https://" + lang + ".wikipedia.org/wiki/" + encodeURIComponent(x.title.replace(/ /g, "_")); return '<div class="r" data-lang="' + lang + '" data-title="' + esc(x.title) + '"><b>' + esc(x.title) + '</b>' + esc(strip(x.snippet)) + '…<div class="acts"><button data-sum="1">📄 Quick summary</button><a href="' + url + '" target="_blank" rel="noopener">Open article ↗</a></div></div>'; }).join("");
+          res.map(function (x) { var url = "https://" + lang + ".wikipedia.org/wiki/" + encodeURIComponent(x.title.replace(/ /g, "_")); return '<div class="r" data-lang="' + lang + '" data-title="' + esc(x.title) + '"><b>' + esc(x.title) + '</b>' + esc(strip(x.snippet)) + '…<div class="acts"><button data-sum="1">📄 Quick summary</button><a href="' + url + '" data-inlab="1">📖 Read the article here</a></div></div>'; }).join("");
       }).catch(function () { out.innerHTML = '<div class="r">The in-page search is not available right now. Use <b>Search the whole web</b> below.</div>'; });
   }
 
@@ -321,7 +355,8 @@
   function bind(st) {
     $$("[data-say]", box).forEach(function (b) { b.addEventListener("click", function () { say(b.getAttribute("data-say")); }); });
     $$("[data-sayslow]", box).forEach(function (b) { b.addEventListener("click", function () { say(b.getAttribute("data-sayslow"), 0.65); }); });
-    $$("[data-open]", box).forEach(function (b) { b.addEventListener("click", function () { open(b.getAttribute("data-open")); }); });
+    $$("[data-open]", box).forEach(function (b) { b.addEventListener("click", function () { bside(b.getAttribute("data-open")); }); });
+    $$("[data-vids]", box).forEach(function (b) { b.addEventListener("click", function () { var q = b.getAttribute("data-vids"); if (!btool("videos", st, { q: q, yt: YT(q) })) open(YT(q)); }); });
     $$(".mk-reveal button", box).forEach(function (b, k) { if (((S.rvk || {})[S.i] || {})[k]) b.classList.add("on"); b.addEventListener("click", function () { if (!b.classList.contains("on")) { b.classList.add("on"); addXP(1); S.rvk = S.rvk || {}; S.rvk[S.i] = S.rvk[S.i] || {}; S.rvk[S.i][k] = 1; S.rv = S.rv || {}; S.rv[S.i] = Object.keys(S.rvk[S.i]).length; if (stepDone(st)) S.done[S.i] = 1; save(); upd(); } }); });
     if (st.t === "text") { var rd = $("#mk-rd"), mark = function () { S.done[S.i] = 1; if (rd) rd.checked = true; save(); upd(); }; if (rd) rd.addEventListener("change", function () { if (rd.checked) { addXP(3); mark(); } }); $$("[data-say],[data-sayslow]", box).forEach(function (b) { b.addEventListener("click", mark); }); }
     if (st.t === "mcq") {
@@ -369,11 +404,15 @@
           .then(function (x) { return x.json(); }).then(function (j) { d.innerHTML = esc(j.extract || "No summary.") + ' <button class="mk-say" title="Listen">🔊</button>'; d.querySelector("button").addEventListener("click", function () { say(j.extract || ""); }); addXP(2); })
           .catch(function () { d.textContent = "Summary not available — open the article instead."; });
       });
-      box.querySelector("[data-web]").addEventListener("click", function () { open(WEB(qi.value)); addXP(1); });
-      box.querySelector("[data-yt]").addEventListener("click", function () { open(YT(qi.value)); });
-      box.querySelector("[data-tr]").addEventListener("click", function () { open(TR(qi.value)); });
-      box.querySelector("[data-ai]").addEventListener("click", function () { open(AI("I am learning English (around B1 level) and doing a research task. Please explain the topic in very simple English with 3–5 short facts and tell me 2 trustworthy websites where I can check them. Do NOT write my answer for me. Task: " + strip(st.task).slice(0, 900))); });
+      box.querySelector("[data-web]").addEventListener("click", function () { if (!btool("search", st, { q: qi.value })) open(WEB(qi.value)); addXP(1); });
+      box.querySelector("[data-yt]").addEventListener("click", function () { if (!btool("videos", st, { q: qi.value, yt: YT(qi.value) })) open(YT(qi.value)); });
+      box.querySelector("[data-tr]").addEventListener("click", function () { bside(TR(qi.value)); });
+      box.querySelector("[data-ai]").addEventListener("click", function () { bside(AI("I am learning English (around B1 level) and doing a research task. Please explain the topic in very simple English with 3–5 short facts and tell me 2 trustworthy websites where I can check them. Do NOT write my answer for me. Task: " + strip(st.task).slice(0, 900))); });
       var nt = $("#mk-notes"); nt.addEventListener("input", function () { S.notes[S.i] = nt.value; save(); });
+      box.querySelector(".mk-card").addEventListener("click", function (e) {
+        var a = e.target.closest("a[data-inlab]"); if (a && !e.ctrlKey && !e.metaKey) { e.preventDefault(); browse(a.href, st); addXP(1); return; }
+        var t = e.target.closest("[data-tool]"); if (t) { if (!btool(t.getAttribute("data-tool"), st, { q: qi.value, town: st.town, max: st.maxPrice })) alert("The Study Browser is still loading — try again in a second."); }
+      });
     }
     if (st.t === "speak") {
       var rb2 = $("#mk-rec"), rt = $("#mk-rt"), au = $("#mk-au"), mr = null, chunks = [], timer = null, t0 = 0;

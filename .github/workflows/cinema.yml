@@ -1,0 +1,52 @@
+name: Cinema library (auto-pull videos)
+
+# Rebuilds the I Learn English Here Cinema library from Tony's channels.
+# Writes ONLY to the separate "theatre-data" branch, so it never clashes with pushes to main.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "theatre/sources.json"
+      - "theatre/manual.json"
+      - "tools/build_theatre.py"
+      - "assets/social/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cinema-library
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the current library
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$REMOTE" theatre-data >/dev/null 2>&1; then
+            git clone --depth 1 -b theatre-data "$REMOTE" data
+          else
+            mkdir data && cd data && git init -q -b theatre-data && git remote add origin "$REMOTE"
+          fi
+      - name: Build videos.json
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python3 tools/build_theatre.py --prev data/videos.json --out data/videos.json
+      - name: Publish to the theatre-data branch
+        run: |
+          cd data
+          printf '# Cinema library data\nAuto-built by .github/workflows/cinema.yml on main. Read by cinema.html. Do not edit by hand.\n' > README.md
+          git config user.name "ILEH Cinema bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add videos.json README.md
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -q -m "Cinema library update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q origin theatre-data

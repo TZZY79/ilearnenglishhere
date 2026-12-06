@@ -587,7 +587,7 @@
   if (window.__ilehNav) return; window.__ilehNav = 1;
   var me = document.currentScript || Array.prototype.filter.call(document.scripts, function (s) { return /assets\/ileh\.js/.test(s.src); })[0];
   var B = me ? me.src.replace(/assets\/ileh\.js.*$/, "") : "/";
-  var LINKS = [["🏠 Home", "index.html"], ["🚀 Start Here", "start-here.html"], ["🌱 First Steps", "foundation.html"], ["🧪 Skills Lab", "skills.html"], ["🇬🇧 Real England", "real-england.html"], ["🧸 Little Learners", "kids.html"], ["📚 Lessons", "lessons.html"], ["🗺️ Missions", "mission.html"], ["🤖 Coach", "coach.html"], ["🎙 Speak", "speak.html"], ["📖 Story", "english-story.html"], ["💡 Our Story", "about.html"], ["❓ FAQ", "faq.html"], ["📕 Books", "books.html"]];
+  var LINKS = [["🏠 Home", "index.html"], ["🚀 Start Here", "start-here.html"], ["🌱 First Steps", "foundation.html"], ["🧪 Skills Lab", "skills.html"], ["🇬🇧 Real England", "real-england.html"], ["🧸 Little Learners", "kids.html"], ["📚 Lessons", "lessons.html"], ["🎬 Cinema", "cinema.html"], ["🗺️ Missions", "mission.html"], ["🤖 Coach", "coach.html"], ["🎙 Speak", "speak.html"], ["📖 Story", "english-story.html"], ["💡 Our Story", "about.html"], ["❓ FAQ", "faq.html"], ["📕 Books", "books.html"]];
   var inCourse = /\/(lessons|mission)\//.test(location.pathname) || !!window.MISSION;
   function css() {
     var s = document.createElement("style");

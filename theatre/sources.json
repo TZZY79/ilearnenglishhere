@@ -1,0 +1,16 @@
+{
+  "_help": "Where the Cinema (cinema.html) gets its videos. A GitHub Action (.github/workflows/cinema.yml) reads this file every 6 hours and rebuilds the library on the 'theatre-data' branch. New videos on these channels appear automatically. Set \"enabled\": false to hide a source. Hand-picked videos (Rumble, TikTok, Facebook, single YouTube/Vimeo/Dailymotion links) go in theatre/manual.json.",
+  "youtube": [
+    { "handle": "learningisfreehere", "label": "I Learn English Here", "kind": "learn", "lang": "en", "enabled": true },
+    { "handle": "TTTT-BCN", "channel_id": "UCu3Y7c7WpyZQW-47TolihZQ", "label": "Backpacker TT", "kind": "travel", "lang": "en", "safe_filter": true, "enabled": true }
+  ],
+  "youtube_playlists": [],
+  "vimeo_users": [
+    { "user": "backpackertt", "label": "Backpacker TT on Vimeo", "kind": "travel", "safe_filter": true, "enabled": false, "_note": "Off by default: Vimeo mirrors the YouTube channel, so it would show the same videos twice." }
+  ],
+  "dailymotion_users": [
+    { "user": "", "label": "Dailymotion", "kind": "learn", "enabled": false, "_note": "Put the Dailymotion username here and set enabled to true." }
+  ],
+  "site_shorts": { "glob": "assets/social/batch_*.json", "label": "I Learn English Here Shorts", "kind": "learn", "enabled": true },
+  "safe_filter_words": ["party", "nightlife", "night life", "drunk", "beer", "booze", "pub crawl", "bar crawl", "club", "sex", "sexy", "hot women", "hot girls", "girls", "ladyboy", "weed", "cannabis", "ganja", "drug", "topless", "nude", "nudist", "naked", "red light", "hooker", "massage", "casino", "gambl", "bikini", "strip", "hangover", "go-go", "gogo", "fight", "scam", "ufo"]
+}

@@ -1,0 +1,208 @@
+{
+ "updated": "2026-12-06T00:17:07Z",
+ "count": 10,
+ "filtered_for_family_safety": 0,
+ "log": [
+  "site shorts (released): 10"
+ ],
+ "videos": [
+  {
+   "uid": "file:assets/social/2026-12-06_zh_lovely.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-06_zh_lovely.mp4",
+   "file": "assets/social/2026-12-06_zh_lovely.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-06_zh_lovely.mp4",
+   "title": "“Lovely” — British English in 30 seconds",
+   "word": "Lovely",
+   "date": "2026-12-06",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "slang"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "uid": "file:assets/social/2026-12-06_es_lovely.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-06_es_lovely.mp4",
+   "file": "assets/social/2026-12-06_es_lovely.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-06_es_lovely.mp4",
+   "title": "“Lovely” — British English in 30 seconds",
+   "word": "Lovely",
+   "date": "2026-12-06",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "slang"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "uid": "file:assets/social/2026-12-05_zh_ta.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-05_zh_ta.mp4",
+   "file": "assets/social/2026-12-05_zh_ta.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-05_zh_ta.mp4",
+   "title": "“Ta” — British English in 30 seconds",
+   "word": "Ta",
+   "date": "2026-12-05",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "uid": "file:assets/social/2026-12-05_es_ta.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-05_es_ta.mp4",
+   "file": "assets/social/2026-12-05_es_ta.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-05_es_ta.mp4",
+   "title": "“Ta” — British English in 30 seconds",
+   "word": "Ta",
+   "date": "2026-12-05",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "uid": "file:assets/social/2026-12-04_zh_cheerio.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-04_zh_cheerio.mp4",
+   "file": "assets/social/2026-12-04_zh_cheerio.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-04_zh_cheerio.mp4",
+   "title": "“Cheerio” — British English in 30 seconds",
+   "word": "Cheerio",
+   "date": "2026-12-04",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "slang"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "uid": "file:assets/social/2026-12-04_ru_cheerio.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-04_ru_cheerio.mp4",
+   "file": "assets/social/2026-12-04_ru_cheerio.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-04_ru_cheerio.mp4",
+   "title": "“Cheerio” — British English in 30 seconds",
+   "word": "Cheerio",
+   "date": "2026-12-04",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "ru",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "slang"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "uid": "file:assets/social/2026-12-04_es_cheerio.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-04_es_cheerio.mp4",
+   "file": "assets/social/2026-12-04_es_cheerio.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-04_es_cheerio.mp4",
+   "title": "“Cheerio” — British English in 30 seconds",
+   "word": "Cheerio",
+   "date": "2026-12-04",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "slang"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "uid": "file:assets/social/2026-12-02_zh_fiver-tenner.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-02_zh_fiver-tenner.mp4",
+   "file": "assets/social/2026-12-02_zh_fiver-tenner.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-02_zh_fiver-tenner.mp4",
+   "title": "“Fiver tenner” — British English in 30 seconds",
+   "word": "Fiver tenner",
+   "date": "2026-12-02",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "slang"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "uid": "file:assets/social/2026-12-02_ru_fiver-tenner.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-02_ru_fiver-tenner.mp4",
+   "file": "assets/social/2026-12-02_ru_fiver-tenner.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-02_ru_fiver-tenner.mp4",
+   "title": "“Fiver tenner” — British English in 30 seconds",
+   "word": "Fiver tenner",
+   "date": "2026-12-02",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "ru",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "slang"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "uid": "file:assets/social/2026-12-02_es_fiver-tenner.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-02_es_fiver-tenner.mp4",
+   "file": "assets/social/2026-12-02_es_fiver-tenner.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-02_es_fiver-tenner.mp4",
+   "title": "“Fiver tenner” — British English in 30 seconds",
+   "word": "Fiver tenner",
+   "date": "2026-12-02",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "slang"
+   ],
+   "added": "2026-12-06"
+  }
+ ]
+}
