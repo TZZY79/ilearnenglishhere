@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
 <channel><title>I Learn English Here — Real British English</title><link>https://ilearnenglishhere.academy/podcast.html</link>
 <atom:link href="https://ilearnenglishhere.academy/podcast/feed.xml" rel="self" type="application/rss+xml"/>
 <language>es</language><copyright>© 2026 Online Business Awareness</copyright>
@@ -11,30 +11,36 @@
 <link>https://ilearnenglishhere.academy/podcast.html#es-06-dinosaurs-fossils-kids</link><pubDate>Tue, 08 Dec 2026 07:00:00 +0700</pubDate>
 <description>Descubre cómo enseñar a tu hijo de 9 o 10 años a diferenciar la idea principal de los detalles secundarios al leer en inglés. Incluye un divertido juego familiar para poner en práctica en casa. Free lessons: https://ilearnenglishhere.academy</description>
 <enclosure url="https://ilearnenglishhere.academy/podcast/es-06-dinosaurs-fossils-kids.mp3" length="1755080" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/es-06-dinosaurs-fossils-kids-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/es-06-dinosaurs-fossils-kids.vtt" type="text/vtt" language="es" rel="captions"/>
 <itunes:duration>219</itunes:duration><itunes:episode>6</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Ayuda a tu hijo con el inglés: Cómo escribir un diario personal</title><guid isPermaLink="false">ileh-es-05-diary-kids</guid>
 <link>https://ilearnenglishhere.academy/podcast.html#es-05-diary-kids</link><pubDate>Mon, 07 Dec 2026 07:00:00 +0700</pubDate>
 <description>En este episodio enseñamos a los padres cómo ayudar a sus hijos de 9 y 10 años a escribir un diario en inglés. Descubre la estructura básica, el vocabulario clave y un juego divertido para practicar en casa. Free lessons: https://ilearnenglishhere.academy</description>
 <enclosure url="https://ilearnenglishhere.academy/podcast/es-05-diary-kids.mp3" length="2242370" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/es-05-diary-kids-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/es-05-diary-kids.vtt" type="text/vtt" language="es" rel="captions"/>
 <itunes:duration>280</itunes:duration><itunes:episode>5</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Inglés para viajar: cómo pedir comida callejera en inglés</title><guid isPermaLink="false">ileh-surv-food-street-food-es</guid>
 <link>https://ilearnenglishhere.academy/podcast.html#surv-food-street-food-es</link><pubDate>Sun, 06 Dec 2026 07:00:00 +0700</pubDate>
 <description>Sophie y James te enseñan 8 frases de inglés británico para pedir comida y street food, siguiendo los viajes reales de Tony por Barcelona y Chiang Mai. Aprende a pedir con educación, preguntar el precio, qué lleva un plato y pagar. Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA Free lessons: https://ilearnenglishhere.academy</description>
 <enclosure url="https://ilearnenglishhere.academy/podcast/surv-food-street-food-es.mp3" length="2211645" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/surv-food-street-food-es-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/surv-food-street-food-es.vtt" type="text/vtt" language="es" rel="captions"/>
 <itunes:duration>276</itunes:duration><itunes:episode>4</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Ep. 3 · Ayuda a tu hijo con el inglés: first, then, after that, finally</title><guid isPermaLink="false">ileh-es-03-time-connectors-kids</guid>
 <link>https://ilearnenglishhere.academy/podcast.html#es-03-time-connectors-kids</link><pubDate>Sat, 05 Dec 2026 07:00:00 +0700</pubDate>
 <description>Para madres y padres: cómo enseñar a los niños a contar los pasos en orden en inglés sin repetir &#x27;and then&#x27; todo el rato. Free lessons: https://ilearnenglishhere.academy</description>
 <enclosure url="https://ilearnenglishhere.academy/podcast/es-03-time-connectors-kids.mp3" length="3021701" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/es-03-time-connectors-kids-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/es-03-time-connectors-kids.vtt" type="text/vtt" language="es" rel="captions"/>
 <itunes:duration>377</itunes:duration><itunes:episode>3</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Ep. 1 · El verdadero inglés británico de la calle: feliz, con hambre, cansado y &quot;what a faff&quot;</title><guid isPermaLink="false">ileh-es-01-happy-hungry-tired</guid>
 <link>https://ilearnenglishhere.academy/podcast.html#es-01-happy-hungry-tired</link><pubDate>Thu, 03 Dec 2026 07:00:00 +0700</pubDate>
 <description>Chuffed, peckish, knackered y faff: las palabras que los británicos usan de verdad, explicadas en español. Free lessons: https://ilearnenglishhere.academy</description>
 <enclosure url="https://ilearnenglishhere.academy/podcast/es-01-happy-hungry-tired.mp3" length="12008453" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/es-01-happy-hungry-tired-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/es-01-happy-hungry-tired.vtt" type="text/vtt" language="es" rel="captions"/>
 <itunes:duration>1500</itunes:duration><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Ep. 2 · Inglés para el metro y el tren: billetes, andenes y &quot;mind the gap&quot;</title><guid isPermaLink="false">ileh-es-02-metro-train-english</guid>
 <link>https://ilearnenglishhere.academy/podcast.html#es-02-metro-train-english</link><pubDate>Thu, 03 Dec 2026 07:00:00 +0700</pubDate>
 <description>Las frases exactas para comprar un billete, encontrar el andén correcto y no perderte en el metro o el tren. Free lessons: https://ilearnenglishhere.academy</description>
 <enclosure url="https://ilearnenglishhere.academy/podcast/es-02-metro-train-english.mp3" length="3179679" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/es-02-metro-train-english-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/es-02-metro-train-english.vtt" type="text/vtt" language="es" rel="captions"/>
 <itunes:duration>397</itunes:duration><itunes:episode>2</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 </channel></rss>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
 <channel><title>Talking Books with T Roberts</title><link>https://ilearnenglishhere.academy/podcast.html</link>
 <atom:link href="https://ilearnenglishhere.academy/podcast/books.xml" rel="self" type="application/rss+xml"/>
 <language>en</language><copyright>© 2026 Online Business Awareness</copyright>
@@ -11,5 +11,6 @@
 <link>https://ilearnenglishhere.academy/podcast.html#book-2</link><pubDate>Tue, 08 Dec 2026 07:00:00 +0700</pubDate>
 <description>Sophie and James explore the core discipline habits in T Roberts&#x27; book, Men&#x27;s Health Vol. 1. Discover how inner discipline shapes energy, style, and true independence. Original videos: Book on Amazon: Men&#x27;s Health Vol. 1: The Foundation of Independent Manhood: https://www.amazon.com/dp/B0G1JP2GYG Get the book on Amazon (T Roberts): https://www.amazon.com/stores/T-Roberts/author/B0CTG9VHWF · Free English lessons: https://ilearnenglishhere.academy</description>
 <enclosure url="https://ilearnenglishhere.academy/podcast/book-2.mp3" length="2543414" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/book-2-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/book-2.vtt" type="text/vtt" language="en" rel="captions"/>
 <itunes:duration>317</itunes:duration><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 </channel></rss>
