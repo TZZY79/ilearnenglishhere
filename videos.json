@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T08:22:21Z",
- "count": 43,
- "filtered_for_family_safety": 3,
+ "updated": "2026-12-07T20:41:39Z",
+ "count": 48,
+ "filtered_for_family_safety": 4,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
@@ -9,9 +9,107 @@
   "previous library: 43",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 12"
+  "site shorts (released): 15"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-08_zh_sound.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-08_zh_sound.mp4",
+   "file": "assets/social/2026-12-08_zh_sound.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-08_zh_sound.mp4",
+   "title": "“Sound” — British English in 30 seconds",
+   "word": "Sound",
+   "date": "2026-12-08",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "uid": "file:assets/social/2026-12-08_ru_sound.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-08_ru_sound.mp4",
+   "file": "assets/social/2026-12-08_ru_sound.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-08_ru_sound.mp4",
+   "title": "“Sound” — British English in 30 seconds",
+   "word": "Sound",
+   "desc": "🇬🇧 Британский английский за 30 секунд: Sound = надёжный, классный. \"Your brother is sound.\" = Твой брат — классный парень. Знали? Напишите в комментариях 👇 ❤️ лайк 🔁 поделись ⭐ сохрани. Учить английский бесплатно с британским учителем, бесплатные уроки в профиле 🎬 Больше бесплатных видео на вашем языке: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-08",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "ru",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "uid": "file:assets/social/2026-12-08_es_sound.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-08_es_sound.mp4",
+   "file": "assets/social/2026-12-08_es_sound.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-08_es_sound.mp4",
+   "title": "“Sound” — British English in 30 seconds",
+   "word": "Sound",
+   "date": "2026-12-08",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "uid": "youtube:zWcBGXtIgCU",
+   "src": "youtube",
+   "vid": "zWcBGXtIgCU",
+   "url": "https://www.youtube.com/watch?v=zWcBGXtIgCU",
+   "title": "How to Rent a Scooter in English: 5 Useful Phrases",
+   "desc": "Renting a scooter abroad? 5 useful English phrases:\n\n1. \"How much is it per day?\" - ask the price first.\n2. \"Is a helmet included?\" - and always wear one.\n3. \"Do I need a licence?\" - in many countries you do, and your travel insurance may depend on it.\n4. \"Is there petrol in it?\" - British English. In American English people say \"gas\".\n5. \"What time do I need to bring it back?\" - \"bring it back\" m",
+   "date": "2026-12-07",
+   "thumb": "https://i3.ytimg.com/vi/zWcBGXtIgCU/hqdefault.jpg",
+   "channel": "I Learn English Here",
+   "kind": "learn",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "british culture",
+    "money",
+    "travel",
+    "vocabulary"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "uid": "youtube:GYrfTX4jW9w",
+   "src": "youtube",
+   "vid": "GYrfTX4jW9w",
+   "url": "https://www.youtube.com/watch?v=GYrfTX4jW9w",
+   "title": "Not Angkor Wat: Inside a Real Working Pagoda in Cambodia",
+   "desc": "Full video: https://youtu.be/nhK3R4aB3Y0\n\nEveryone goes to Angkor Wat - but Cambodia's local pagodas are living temples. A walk through a working wat: golden walls around the grounds, the vihara (main prayer hall), stupas that often hold the ashes of local families, and a gate decorated with Buddhist flags. A wat is also a monastery, where monks live and study.\n\nAngkor Wat or a quiet local pagoda?",
+   "date": "2026-12-07",
+   "thumb": "https://i4.ytimg.com/vi/GYrfTX4jW9w/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "british culture",
+    "travel"
+   ],
+   "added": "2026-12-08"
+  },
   {
    "uid": "file:assets/social/2026-12-07_zh_proper.mp4",
    "src": "file",
@@ -66,6 +164,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -106,7 +205,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -662,7 +760,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -782,7 +879,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
