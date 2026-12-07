@@ -63,7 +63,7 @@ def head(title, desc, url, img, img_alt, kind, extra_ld, keywords="", published=
         f'<meta name="twitter:image:alt" content="{e(img_alt)}">',
         '<meta name="author" content="Online Business Awareness">',
         '<meta name="theme-color" content="#1f7a6c">',
-        f'<link rel="icon" href="{FAVICON}">',
+        '<link rel="icon" type="image/svg+xml" href="/assets/ileh-logo.svg">',
         '<link rel="stylesheet" href="../assets/site.css">',
         '<link rel="stylesheet" href="../assets/news.css">',
         '<link rel="alternate" type="application/rss+xml" title="English from the news" href="feed.xml">',
@@ -72,20 +72,43 @@ def head(title, desc, url, img, img_alt, kind, extra_ld, keywords="", published=
     ]
     return "\n".join(t)
 
+FOOTER_BOXES = '''<footer class="site">
+  <a class="oba" href="../index.html"><span>An Online Business Awareness project</span><img src="../assets/oba-logo.svg" alt="Online Business Awareness logo" width="216" height="48"></a>
+  <div class="foot-boxes">
+    <nav class="foot-box" aria-label="Learn"><h3>Learn</h3><a href="../start-here.html">Start Here</a><a href="../foundation.html">First Steps</a><a href="../kids.html">Little Learners</a><a href="../lessons.html">Lessons</a><a href="../skills.html">Skills Lab</a><a href="../real-england.html">Real England</a><a href="../mission.html">Missions</a><a href="../coach.html">Coach</a><a href="../speak.html">Speech Lab</a></nav>
+    <nav class="foot-box" aria-label="Watch and listen"><h3>Watch &amp; listen</h3><a href="../podcast.html">🎧 Podcast</a><a href="https://ilearnenglishhere.academy/podcast/feed.xml">📡 Podcast RSS feed</a><a href="https://open.spotify.com/show/5kwGgyyR6rnmDzdIB4OM9u" target="_blank" rel="noopener">Podcast on Spotify</a><a href="../cinema.html">🎬 Cinema</a><a href="../news/">News lessons</a><a href="../books.html">Books</a></nav>
+    <nav class="foot-box" aria-label="About this site"><h3>About</h3><a href="../about.html">Our Story</a><a href="../english-story.html">The Story of English</a><a href="../faq.html">FAQ</a><a href="../achievements.html">🏆 My Awards</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy Policy</a><a href="../support.html">☕ Support this free site</a></nav>
+    <nav class="foot-box" aria-label="More from Tony"><h3>More from Tony</h3><a href="https://cryptoizfuture.blogspot.com" target="_blank" rel="noopener">The Learning Centre — free lesson blog</a><a href="https://www.youtube.com/@learningisfreehere" target="_blank" rel="noopener">YouTube: Learn English</a><a href="https://www.youtube.com/@TTTT-BCN" target="_blank" rel="noopener">YouTube: Backpacker TT (travel)</a><a href="https://www.snapchat.com/add/learnenglishton" target="_blank" rel="noopener">👻 Snapchat</a><a href="https://www.udemy.com/course/learn-english-like-a-local-uk-culture-accents-real-life/?referralCode=3CB23BDB35F22F4058F0" target="_blank" rel="noopener">Speak Like a Local — full course (Udemy, paid)</a></nav>
+  </div>
+  &copy; 2026 I Learn English Here
+</footer>'''
+
+NEWS_HUB_BANNERS = '''
+<!-- Backpacker TT channel banner -->
+<a class="bt-banner" href="https://www.youtube.com/@TTTT-BCN?sub_confirmation=1" target="_blank" rel="noopener" style="display:block;max-width:1100px;margin:28px auto;padding:0 16px;text-decoration:none">
+  <img src="../assets/backpacker-tt-banner.jpg" alt="Backpacker TT on YouTube: Travel, Earn, Explore. Click to subscribe." width="1600" height="400" loading="lazy" style="width:100%;height:auto;border-radius:14px;display:block">
+  <span style="display:block;text-align:center;margin-top:8px;font-weight:600">&#9654; Watch the journey on YouTube &mdash; subscribe to Backpacker TT</span>
+</a>
+
+<!-- Books by T Roberts — shown on the News/blog page only -->
+<div class="tony-books" data-site="english"></div>
+<script src="../assets/books-banner.js" defer></script>
+'''
+
 def header():
     links = [("start-here.html", "Start Here"), ("foundation.html", "First Steps"), ("skills.html", "Skills Lab"),
              ("real-england.html", "Real England"), ("news/", "News"), ("lessons.html", "Lessons"),
-             ("mission.html", "Missions"), ("coach.html", "Coach"), ("speak.html", "Speak"), ("faq.html", "FAQ")]
+             ("mission.html", "Missions"), ("coach.html", "Coach"), ("speak.html", "Speech Lab"), ("faq.html", "FAQ")]
     nav = "\n".join(f'    <a href="../{h}"' + (' aria-current="page"' if h == "news/" else "") + f'>{n}</a>' for h, n in links)
     return f'''
 <header class="site">
   <a class="brand" href="../index.html" aria-label="I Learn English Here — home">
-    <span class="logo"><span class="mark">E</span> I Learn English Here</span>
-    <span class="by">by <img src="../assets/oba-logo.svg" alt="Online Business Awareness"></span>
+    <span class="logo"><img class="mark" src="../assets/ileh-logo.svg" alt="" width="34" height="34"> I Learn English Here</span>
+    <span class="by">by <img src="../assets/oba-logo.svg" alt="Online Business Awareness logo" width="135" height="30"></span>
   </a>
   <nav class="main" aria-label="Main">
 {nav}
-    <a class="nav-cta" href="{UDEMY}" target="_blank" rel="noopener">Full Course</a>
+    <a class="nav-cta" href="../start-here.html">Start Free</a>
   </nav>
 </header>
 '''
@@ -101,14 +124,7 @@ def footer():
 <script src="../assets/courses-banner.js" defer></script>
 </main>
 
-<footer class="site">
-  <a class="oba" href="../index.html"><span>An Online Business Awareness project</span><img src="../assets/oba-logo.svg" alt="Online Business Awareness"></a>
-  <nav aria-label="Footer">
-    {links}
-    <a href="{UDEMY}" target="_blank" rel="noopener">Full Course</a> <a href="https://www.snapchat.com/add/learnenglishton" target="_blank" rel="noopener">👻 Snapchat</a>
-  <a href="../contact.html">Contact</a><a href="../privacy.html">Privacy Policy</a></nav>
-  &copy; 2026 I Learn English Here
-</footer>
+{FOOTER_BOXES}
 
 <script src="../assets/ileh.js" defer></script>
 <script src="../assets/news.js" defer></script>
@@ -171,7 +187,7 @@ def build():
 {cards}
   </div>
 </section>
-''' + footer()
+''' + NEWS_HUB_BANNERS + footer()
     (ROOT / "news/index.html").write_text(hub)
 
     # RSS feed

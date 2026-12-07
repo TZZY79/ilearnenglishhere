@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f7a6c"/>
+      <stop offset="1" stop-color="#0f3d35"/>
+    </linearGradient>
+    <linearGradient id="ig" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2aa08d"/>
+      <stop offset="1" stop-color="#145247"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="90" r="210" fill="#ffffff" opacity=".05"/>
+  <circle cx="1010" cy="560" r="150" fill="#f2a33a" opacity=".10"/>
+  <g transform="translate(820 150) scale(5)">
+    <rect x="0" y="0" width="64" height="64" rx="16" fill="url(#ig)" stroke="#ffffff" stroke-opacity=".25" stroke-width=".6"/>
+    <path d="M14 15h30a8 8 0 0 1 8 8v13a8 8 0 0 1-8 8H29l-9 8v-8h-6a8 8 0 0 1-8-8V23a8 8 0 0 1 8-8z" fill="#fff"/>
+    <path d="M20.5 21.5h14v4.2h-9v3.1h8v4h-8v3.3h9.3v4.2H20.5z" fill="#1f7a6c"/>
+    <path d="M40.5 25.5c2 1.6 2 7.4 0 9" fill="none" stroke="#f2a33a" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M45 22.5c3.6 3 3.6 12 0 15" fill="none" stroke="#f2a33a" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <g font-family="Ubuntu, 'DejaVu Sans', Arial, sans-serif" fill="#ffffff">
+    <text x="80" y="120" font-size="26" font-weight="700" letter-spacing="5" fill="#f2c27a">FREE ENGLISH LESSONS</text>
+    <text x="80" y="215" font-size="78" font-weight="700">I Learn English</text>
+    <text x="80" y="300" font-size="78" font-weight="700">Here</text>
+    <text x="80" y="365" font-size="31" opacity=".92">Real British English for beginners —</text>
+    <text x="80" y="407" font-size="31" opacity=".92">lessons, games, podcast &amp; videos.</text>
+  </g>
+  <g font-family="Ubuntu, 'DejaVu Sans', Arial, sans-serif" font-size="23" font-weight="700" fill="#0f3d35">
+    <rect x="80" y="450" width="190" height="50" rx="25" fill="#ffffff"/>
+    <text x="175" y="483" text-anchor="middle">✓ No sign-up</text>
+    <rect x="285" y="450" width="200" height="50" rx="25" fill="#ffffff"/>
+    <text x="385" y="483" text-anchor="middle">✓ No payment</text>
+    <rect x="500" y="450" width="230" height="50" rx="25" fill="#f2a33a"/>
+    <text x="615" y="483" text-anchor="middle">🎧 Free podcast</text>
+  </g>
+  <text x="80" y="570" font-family="Ubuntu, 'DejaVu Sans', Arial, sans-serif" font-size="25" fill="#ffffff" opacity=".8">ilearnenglishhere.academy  ·  by Online Business Awareness</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
+  <title id="t">I Learn English Here</title>
+  <defs>
+    <linearGradient id="ig" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26907f"/>
+      <stop offset="1" stop-color="#145247"/>
+    </linearGradient>
+  </defs>
+  <!-- tile -->
+  <rect x="0" y="0" width="64" height="64" rx="16" fill="url(#ig)"/>
+  <!-- speech bubble: "speak English" -->
+  <path d="M14 15h30a8 8 0 0 1 8 8v13a8 8 0 0 1-8 8H29l-9 8v-8h-6a8 8 0 0 1-8-8V23a8 8 0 0 1 8-8z" fill="#fff"/>
+  <!-- the E -->
+  <path d="M20.5 21.5h14v4.2h-9v3.1h8v4h-8v3.3h9.3v4.2H20.5z" fill="#1f7a6c"/>
+  <!-- sound waves -->
+  <path d="M40.5 25.5c2 1.6 2 7.4 0 9" fill="none" stroke="#f2a33a" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M45 22.5c3.6 3 3.6 12 0 15" fill="none" stroke="#f2a33a" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
