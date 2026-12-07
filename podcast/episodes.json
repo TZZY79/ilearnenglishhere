@@ -414,6 +414,54 @@
      "url": "https://youtu.be/YXgFRYXKOzU"
     }
    ]
+  },
+  {
+   "id": "es-06-dinosaurs-fossils-kids",
+   "num": 6,
+   "lang": "es",
+   "title": "Ayuda a tu hijo con el inglés: Encontrar la idea principal de un texto",
+   "summary": "Descubre cómo enseñar a tu hijo de 9 o 10 años a diferenciar la idea principal de los detalles secundarios al leer en inglés. Incluye un divertido juego familiar para poner en práctica en casa.",
+   "audio": "podcast/es-06-dinosaurs-fossils-kids.mp3",
+   "length": "3 min",
+   "date": "2026-12-08",
+   "phrases": null,
+   "lesson": null,
+   "feed": "es",
+   "series": "english",
+   "cover": "podcast/covers/es-06-dinosaurs-fossils-kids.svg",
+   "sources": []
+  },
+  {
+   "id": "surv-food-street-food-hi",
+   "num": 1,
+   "lang": "hi",
+   "title": "विदेश में खाना ऑर्डर करने के 8 जरूरी इंग्लिश फ्रेजेस | I Learn English Here",
+   "summary": "विदेश यात्रा के दौरान रेस्टोरेंट या स्ट्रीट फूड पर सही और विनम्र इंग्लिश में खाना कैसे ऑर्डर करें, इस एपिसोड में जानें। टोनी के अनुभवों के साथ सीखें 8 आवश्यक ब्रिटिश इंग्लिश फ्रेजेस। Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU",
+   "audio": "podcast/surv-food-street-food-hi.mp3",
+   "length": "3 min",
+   "date": "2026-12-08",
+   "phrases": null,
+   "lesson": null,
+   "feed": "hi",
+   "series": "english",
+   "cover": "podcast/covers/surv-food-street-food-hi.svg",
+   "sources": [
+    {
+     "id": "Li-HhuTgVzQ",
+     "title": "Li-HhuTgVzQ",
+     "url": "https://youtu.be/Li-HhuTgVzQ"
+    },
+    {
+     "id": "RIvwiFgvwpA",
+     "title": "Checking out the local area around where I will be staying",
+     "url": "https://youtu.be/RIvwiFgvwpA"
+    },
+    {
+     "id": "YXgFRYXKOzU",
+     "title": "YXgFRYXKOzU",
+     "url": "https://youtu.be/YXgFRYXKOzU"
+    }
+   ]
   }
  ],
  "feeds": {
@@ -435,6 +483,11 @@
   "ru": {
    "title": "I Learn English Here — Британский английский по-русски",
    "url": "https://ilearnenglishhere.academy/podcast/feed-ru.xml",
+   "spotify": null
+  },
+  "hi": {
+   "title": "I Learn English Here — ब्रिटिश इंग्लिश हिंदी में",
+   "url": "https://ilearnenglishhere.academy/podcast/feed-hi.xml",
    "spotify": null
   }
  }
