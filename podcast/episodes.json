@@ -360,6 +360,60 @@
    "series": "english",
    "cover": "podcast/covers/es-05-diary-kids.svg",
    "sources": []
+  },
+  {
+   "id": "book-2",
+   "num": 1,
+   "lang": "en",
+   "title": "Mastering One Discipline Habit with T Roberts",
+   "summary": "Sophie and James explore the core discipline habits in T Roberts' book, Men's Health Vol. 1. Discover how inner discipline shapes energy, style, and true independence. Original videos: Book on Amazon: Men's Health Vol. 1: The Foundation of Independent Manhood: https://www.amazon.com/dp/B0G1JP2GYG",
+   "audio": "podcast/book-2.mp3",
+   "length": "5 min",
+   "date": "2026-12-08",
+   "phrases": null,
+   "lesson": null,
+   "feed": "books",
+   "series": "books",
+   "cover": "podcast/covers/book-2.svg",
+   "sources": [
+    {
+     "id": "B0G1JP2GYG",
+     "title": "Book on Amazon: Men's Health Vol. 1: The Foundation of Independent Manhood",
+     "url": "https://www.amazon.com/dp/B0G1JP2GYG"
+    }
+   ]
+  },
+  {
+   "id": "surv-food-street-food-ru",
+   "num": 1,
+   "lang": "ru",
+   "title": "Английский для путешествий: как заказать еду и уличную еду",
+   "summary": "Софи и Джеймс разбирают 8 главных британских фраз для заказа еды в кафе и на уличных рынках. Как не звучать грубо, спросить цену и состав блюда, попросить счёт — на примерах из реальных поездок Тони. Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU",
+   "audio": "podcast/surv-food-street-food-ru.mp3",
+   "length": "3 min",
+   "date": "2026-12-08",
+   "phrases": null,
+   "lesson": null,
+   "feed": "ru",
+   "series": "english",
+   "cover": "podcast/covers/surv-food-street-food-ru.svg",
+   "sources": [
+    {
+     "id": "Li-HhuTgVzQ",
+     "title": "Li-HhuTgVzQ",
+     "url": "https://youtu.be/Li-HhuTgVzQ"
+    },
+    {
+     "id": "RIvwiFgvwpA",
+     "title": "Checking out the local area around where I will be staying",
+     "url": "https://youtu.be/RIvwiFgvwpA"
+    },
+    {
+     "id": "YXgFRYXKOzU",
+     "title": "YXgFRYXKOzU",
+     "url": "https://youtu.be/YXgFRYXKOzU"
+    }
+   ]
   }
  ],
  "feeds": {
@@ -376,6 +430,11 @@
   "books": {
    "title": "Talking Books with T Roberts",
    "url": "https://ilearnenglishhere.academy/podcast/books.xml",
+   "spotify": null
+  },
+  "ru": {
+   "title": "I Learn English Here — Британский английский по-русски",
+   "url": "https://ilearnenglishhere.academy/podcast/feed-ru.xml",
    "spotify": null
   }
  }

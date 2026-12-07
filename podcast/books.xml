@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel><title>Talking Books with T Roberts</title><link>https://ilearnenglishhere.academy/podcast.html</link>
+<atom:link href="https://ilearnenglishhere.academy/podcast/books.xml" rel="self" type="application/rss+xml"/>
+<language>en</language><copyright>© 2026 Online Business Awareness</copyright>
+<description>Easy conversations about the ideas in T Roberts&#x27; books: plant-based living, men&#x27;s self-development, a Khmer woman&#x27;s story, music income, biochar and more. General discussion only, not medical, legal or financial advice. Presenter voices are AI-generated (Google Gemini) from the author&#x27;s own books. Find the books on Amazon: https://www.amazon.com/stores/T-Roberts/author/B0CTG9VHWF</description>
+<itunes:author>Tony Roberts</itunes:author><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<itunes:image href="https://ilearnenglishhere.academy/podcast/cover-books.jpg"/><itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
+<itunes:owner><itunes:name>Tony Roberts</itunes:name><itunes:email>tkz.roberts@gmail.com</itunes:email></itunes:owner>
+<item><title>Mastering One Discipline Habit with T Roberts</title><guid isPermaLink="false">ileh-book-2</guid>
+<link>https://ilearnenglishhere.academy/podcast.html#book-2</link><pubDate>Tue, 08 Dec 2026 07:00:00 +0700</pubDate>
+<description>Sophie and James explore the core discipline habits in T Roberts&#x27; book, Men&#x27;s Health Vol. 1. Discover how inner discipline shapes energy, style, and true independence. Original videos: Book on Amazon: Men&#x27;s Health Vol. 1: The Foundation of Independent Manhood: https://www.amazon.com/dp/B0G1JP2GYG Get the book on Amazon (T Roberts): https://www.amazon.com/stores/T-Roberts/author/B0CTG9VHWF · Free English lessons: https://ilearnenglishhere.academy</description>
+<enclosure url="https://ilearnenglishhere.academy/podcast/book-2.mp3" length="2543414" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/book-2-3000.jpg"/>
+<itunes:duration>317</itunes:duration><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>

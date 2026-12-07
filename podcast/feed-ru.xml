@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel><title>I Learn English Here — Британский английский по-русски</title><link>https://ilearnenglishhere.academy/podcast.html</link>
+<atom:link href="https://ilearnenglishhere.academy/podcast/feed-ru.xml" rel="self" type="application/rss+xml"/>
+<language>ru</language><copyright>© 2026 Online Business Awareness</copyright>
+<description>Бесплатный подкаст английского языка от Тони, британского преподавателя из Бирмингема. Настоящие британские фразы для путешествий и жизни, с объяснениями на русском. Голоса ведущих созданы ИИ (Google Gemini) на основе уроков и видео Тони. Бесплатные уроки: https://ilearnenglishhere.academy</description>
+<itunes:author>Tony Roberts</itunes:author><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<itunes:image href="https://ilearnenglishhere.academy/podcast/cover-ru.jpg"/><itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+<itunes:owner><itunes:name>Tony Roberts</itunes:name><itunes:email>tkz.roberts@gmail.com</itunes:email></itunes:owner>
+<item><title>Английский для путешествий: как заказать еду и уличную еду</title><guid isPermaLink="false">ileh-surv-food-street-food-ru</guid>
+<link>https://ilearnenglishhere.academy/podcast.html#surv-food-street-food-ru</link><pubDate>Tue, 08 Dec 2026 07:00:00 +0700</pubDate>
+<description>Софи и Джеймс разбирают 8 главных британских фраз для заказа еды в кафе и на уличных рынках. Как не звучать грубо, спросить цену и состав блюда, попросить счёт — на примерах из реальных поездок Тони. Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU Бесплатные уроки: https://ilearnenglishhere.academy</description>
+<enclosure url="https://ilearnenglishhere.academy/podcast/surv-food-street-food-ru.mp3" length="1883756" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/surv-food-street-food-ru-3000.jpg"/>
+<itunes:duration>235</itunes:duration><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>
