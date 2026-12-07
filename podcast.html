@@ -123,7 +123,7 @@
       return '<article class="ep" id="'+esc(e.id)+'"><div class="top"><img class="cov" src="'+esc(cov)+'" alt="'+esc(e.title)+' cover" width="300" height="300" loading="lazy"><div>'+
         '<div class="meta">'+esc(LANGS[e.lang]||e.lang)+' · Episode '+esc(e.num)+' · '+esc(e.length||'')+'</div>'+
         '<h2>'+esc(e.title)+'</h2><p>'+esc(e.summary||'')+'</p></div></div>'+
-        '<audio controls preload="none" src="'+esc(e.audio)+'"></audio>'+
+        '<audio controls preload="none" data-ep="'+esc(e.id)+'" data-lang="'+esc(e.lang||'')+'" data-series="'+esc(e.series||'')+'" src="'+esc(e.audio)+'"></audio>'+
         (chips?'<div><b>Phrases in this episode</b> <span class="meta">(tap to see the meaning)</span></div><div class="chips">'+chips+'</div>':'')+
         '<div class="acts">'+(e.lesson?'<a class="btn btn-primary" href="'+esc(e.lesson)+'">Practise this lesson →</a>':'')+
         '<button type="button" class="btn" data-share="'+esc(e.id)+'">📤 Share</button></div></article>';

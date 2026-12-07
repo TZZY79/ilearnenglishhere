@@ -135,6 +135,42 @@
     errN++; push('err', (e.message + '').slice(0, 90) + ' :' + (e.lineno || ''), (e.filename || '').split('/').pop(), 0, '');
   });
 
+  /* ---- podcast listening (8 Dec 2026): what people really hear, per episode ---- */
+  var AU = [], MS = [10, 25, 50, 75, 90, 100];
+  function aInfo(a) {
+    for (var i = 0; i < AU.length; i++) if (AU[i].a === a) return AU[i];
+    var src = a.currentSrc || a.src || '', d = a.dataset || {};
+    var s = { a: a, id: d.ep || (src.split('/').pop() || '').replace(/\.(mp3|m4a|ogg)(\?.*)?$/i, '').slice(0, 80), lang: d.lang || '', ser: d.series || '',
+              src: src, heard: {}, n: 0, ms: {}, started: 0, sentN: -1, last: -1, ended: 0 };
+    AU.push(s); return s;
+  }
+  function aDur(a) { return isFinite(a.duration) && a.duration > 0 ? Math.round(a.duration) : 0; }
+  function aSum(s, why) {
+    if (!s.started || s.n === s.sentN) return; s.sentN = s.n;
+    var dur = aDur(s.a), pct = dur ? Math.min(100, Math.round(s.n / dur * 100)) : 0;
+    push('alisten', s.id, s.src, s.n, 'dur=' + dur + ';pct=' + pct + ';pos=' + Math.round(s.a.currentTime || 0) + ';lang=' + s.lang + ';ser=' + s.ser + ';end=' + s.ended + ';why=' + why);
+  }
+  D.addEventListener('play', function (e) {
+    var a = e.target; if (!a || a.tagName !== 'AUDIO') return;
+    var s = aInfo(a);
+    if (!s.started) { s.started = 1; push('aplay', s.id, s.src, aDur(a), 'lang=' + s.lang + ';ser=' + s.ser); flush(); }
+  }, true);
+  D.addEventListener('timeupdate', function (e) {
+    var a = e.target; if (!a || a.tagName !== 'AUDIO' || a.paused || a.seeking) return;
+    var s = aInfo(a), t = Math.floor(a.currentTime || 0);
+    if (t === s.last) return; s.last = t;
+    if (!s.heard[t]) { s.heard[t] = 1; s.n++; }
+    var dur = aDur(a); if (!dur) return;
+    var pct = s.n / dur * 100;
+    for (var i = 0; i < MS.length; i++) if (pct >= MS[i] - (MS[i] === 100 ? 2 : 0) && !s.ms[MS[i]]) { s.ms[MS[i]] = 1; push('aprog', s.id, s.src, MS[i], 'lang=' + s.lang + ';ser=' + s.ser); }
+    if (s.n % 60 === 0) aSum(s, 'min');
+  }, true);
+  D.addEventListener('pause', function (e) { var a = e.target; if (a && a.tagName === 'AUDIO') { aSum(aInfo(a), 'pause'); flush(); } }, true);
+  D.addEventListener('ended', function (e) { var a = e.target; if (a && a.tagName === 'AUDIO') { var s = aInfo(a); s.ended = 1; aSum(s, 'end'); flush(); } }, true);
+  function aLeave() { for (var i = 0; i < AU.length; i++) aSum(AU[i], 'leave'); flush(); }
+  D.addEventListener('visibilitychange', function () { if (D.visibilityState === 'hidden') aLeave(); });
+  W.addEventListener('pagehide', aLeave);
+
   /* ---- for your own lesson code: obaTrack('quiz finished', 85) ---- */
   W.obaTrack = function (name, value) { push('custom', name, '', Number(value) || 0, ''); };
 
