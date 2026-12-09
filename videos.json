@@ -1,17 +1,36 @@
 {
- "updated": "2026-12-08T22:51:35Z",
- "count": 52,
- "filtered_for_family_safety": 0,
+ "updated": "2026-12-09T11:23:47Z",
+ "count": 53,
+ "filtered_for_family_safety": 4,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
  "log": [
-  "previous library: 50",
+  "previous library: 52",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
   "site shorts (released): 18"
  ],
  "videos": [
+  {
+   "uid": "youtube:ywnOKJReMXo",
+   "src": "youtube",
+   "vid": "ywnOKJReMXo",
+   "url": "https://www.youtube.com/watch?v=ywnOKJReMXo",
+   "title": "Nha Trang Things to Do: Top 5 for Your First Visit",
+   "desc": "Going to Nha Trang, Vietnam? 5 things to do:\n\n1. The beach - the main city beach runs for about 6 km along Tran Phu Street.\n2. Island hopping in Nha Trang Bay - boat trips to swim and snorkel.\n3. Po Nagar Cham Towers - Hindu temples built by the Cham people more than 1,000 years ago.\n4. Long Son Pagoda and its giant white Buddha on the hill.\n5. A mud bath - a local favourite for a lazy afternoon.\n",
+   "date": "2026-12-09",
+   "thumb": "https://i2.ytimg.com/vi/ywnOKJReMXo/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "family_safe": true,
+   "lang": "en",
+   "tags": [
+    "travel"
+   ],
+   "added": "2026-12-09"
+  },
   {
    "uid": "file:assets/social/2026-12-09_zh_dodgy.mp4",
    "src": "file",
@@ -162,6 +181,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -177,7 +197,7 @@
    "vid": "GYrfTX4jW9w",
    "url": "https://www.youtube.com/watch?v=GYrfTX4jW9w",
    "title": "Not Angkor Wat: Inside a Real Working Pagoda in Cambodia",
-   "desc": "Full video: https://youtu.be/nhK3R4aB3Y0\n\nEveryone goes to Angkor Wat - but Cambodia's local pagodas are living temples. A walk through a working wat: golden walls around the grounds, the vihara (main prayer hall), stupas that often hold the ashes of local families, and a gate decorated with Buddhist flags. A wat is also a monastery, where monks live and study.\n\nAngkor Wat or a quiet local pagoda?",
+   "desc": "Full video: https://youtu.be/nhK3R4aB3Y0\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nEveryone goes to Angkor Wat - but Cambodia's local pagodas are living temples. A walk through a working wat: golden walls around the grounds, the vihara (main prayer hall), stupas that often hold the ashes of local families, and a gate decor",
    "date": "2026-12-07",
    "thumb": "https://i4.ytimg.com/vi/GYrfTX4jW9w/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -238,7 +258,7 @@
    "vid": "bcBu04xped8",
    "url": "https://www.youtube.com/watch?v=bcBu04xped8",
    "title": "Where to Eat Near Sagrada Familia: Walk One Street Back",
-   "desc": "Full video: https://youtu.be/KLwZZWzAy1Q\n\nLooking for restaurants near Sagrada Familia? A quick walk past the tapas bars, empanada spots and cafes just around the corner.\n\nTips:\n- Walk one street away from the main crowds.\n- Menus are posted outside - compare before you sit down.\n- Lunch in Spain is late, around 2-4 pm.\n- Summer is busy, so book ahead if you are a group.\n\nWhere would you eat? Tell",
+   "desc": "Full video: https://youtu.be/KLwZZWzAy1Q\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nLooking for restaurants near Sagrada Familia? A quick walk past the tapas bars, empanada spots and cafes just around the corner.\n\nTips:\n- Walk one street away from the main crowds.\n- Menus are posted outside - compare before you sit down.\n- ",
    "date": "2026-12-06",
    "thumb": "https://i3.ytimg.com/vi/bcBu04xped8/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -264,6 +284,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -283,6 +304,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -303,6 +325,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -360,7 +383,7 @@
    "vid": "rM5-djt2_pk",
    "url": "https://www.youtube.com/watch?v=rM5-djt2_pk",
    "title": "Siem Reap Walking Tour: Real Streets Beyond the Temples",
-   "desc": "Full video: https://youtu.be/x5Vr8n5bsYg\n\nA walk through everyday Siem Reap, Cambodia - quiet side streets near the guesthouses, new buildings going up, and the busy main road full of shops, cafes and tuk tuks.\n\nTips: agree the tuk tuk price before you get in, and carry some US dollars - they are used almost everywhere in Cambodia, with Cambodian riel for small change.\n\nWould you walk it or take a",
+   "desc": "Full video: https://youtu.be/x5Vr8n5bsYg\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nA walk through everyday Siem Reap, Cambodia - quiet side streets near the guesthouses, new buildings going up, and the busy main road full of shops, cafes and tuk tuks.\n\nTips: agree the tuk tuk price before you get in, and carry some US doll",
    "date": "2026-12-05",
    "thumb": "https://i3.ytimg.com/vi/rM5-djt2_pk/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -387,7 +410,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel"
@@ -406,6 +428,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -477,7 +500,7 @@
    "vid": "dMpj_-xSWME",
    "url": "https://www.youtube.com/watch?v=dMpj_-xSWME",
    "title": "Is Nha Trang Worth Visiting? Mountains, Sea and a 7 km City Beach",
-   "desc": "Nha Trang, Vietnam, in three photos from my stay (March 2025): mountains behind the city, streets that end at the sea, and sea views from the window.\n\nThe city beach runs about 7 km along Tran Phu Street (Vietnam Tourism figure).\n\nWould you visit Nha Trang? Tell us in the comments.\n\nBeach Life playlist: https://www.youtube.com/playlist?list=PLTjAXauYVVxo\nPlan your trip: https://backpackerdirectory",
+   "desc": "Nha Trang, Vietnam, in three photos from my stay (March 2025): mountains behind the city, streets that end at the sea, and sea views from the window.\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nThe city beach runs about 7 km along Tran Phu Street (Vietnam Tourism figure).\n\nWould you visit Nha Trang? Tell us in the comments.\n",
    "date": "2026-12-04",
    "thumb": "https://i1.ytimg.com/vi/dMpj_-xSWME/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -485,6 +508,7 @@
    "short": true,
    "lang": "en",
    "tags": [
+    "british culture",
     "travel"
    ],
    "added": "2026-12-06"
@@ -501,7 +525,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -521,6 +544,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -840,6 +864,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -860,6 +885,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
@@ -879,6 +905,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -920,6 +947,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -959,7 +987,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -998,6 +1025,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "food"
