@@ -462,6 +462,69 @@
      "url": "https://youtu.be/YXgFRYXKOzU"
     }
    ]
+  },
+  {
+   "id": "guide-barcelona-metro-trains",
+   "num": 7,
+   "lang": "en",
+   "title": "Barcelona Metro, Trains & Buses: Know Before You Go",
+   "summary": "Sophie and James breakdown Tony's practical advice for navigating Barcelona's metro, train, and bus stations. Learn key safety tips, ticket hacks, and real lessons from Tony's journey. Original videos: ok0hCtd27Vo: https://youtu.be/ok0hCtd27Vo · Comprehensive Guide to Barcelona Sants Station: Navigating Trains, Metro & Bus Services: https://youtu.be/BnrhfuMNa1o · Full review of Barcelona Nord bus station and where & how to stay safe - Top tips & Advice: https://youtu.be/sOmfjRGDhas · UvXeB-oJ_gI: https://youtu.be/UvXeB-oJ_gI · louis vuitton cup 2024 fan village review - bogatell beach - Boat sailing racing #Sailing: https://youtu.be/B7YwE0zC8Vg · Where to Wait at Barcelona Nord? A place to wait for the bus or train - free things to do: https://youtu.be/P5mb6ghaZHw",
+   "audio": "podcast/guide-barcelona-metro-trains.mp3",
+   "length": "6 min",
+   "date": "2026-12-09",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "guide",
+   "cover": "podcast/covers/guide-barcelona-metro-trains.svg",
+   "sources": [
+    {
+     "id": "ok0hCtd27Vo",
+     "title": "ok0hCtd27Vo",
+     "url": "https://youtu.be/ok0hCtd27Vo"
+    },
+    {
+     "id": "BnrhfuMNa1o",
+     "title": "Comprehensive Guide to Barcelona Sants Station: Navigating Trains, Metro & Bus Services",
+     "url": "https://youtu.be/BnrhfuMNa1o"
+    },
+    {
+     "id": "sOmfjRGDhas",
+     "title": "Full review of Barcelona Nord bus station and where & how to stay safe - Top tips & Advice",
+     "url": "https://youtu.be/sOmfjRGDhas"
+    },
+    {
+     "id": "UvXeB-oJ_gI",
+     "title": "UvXeB-oJ_gI",
+     "url": "https://youtu.be/UvXeB-oJ_gI"
+    },
+    {
+     "id": "B7YwE0zC8Vg",
+     "title": "louis vuitton cup 2024 fan village review - bogatell beach - Boat sailing racing #Sailing",
+     "url": "https://youtu.be/B7YwE0zC8Vg"
+    },
+    {
+     "id": "P5mb6ghaZHw",
+     "title": "Where to Wait at Barcelona Nord? A place to wait for the bus or train - free things to do",
+     "url": "https://youtu.be/P5mb6ghaZHw"
+    }
+   ]
+  },
+  {
+   "id": "ru-02-diary-kids",
+   "num": 2,
+   "lang": "ru",
+   "title": "Помогите ребенку с английским: личный дневник и эмоции на английском",
+   "summary": "Разбираем, как помочь ребенку четверокласснику вести личный дневник на английском языке. Простые игровые механики и ключевые фразы для работы дома.",
+   "audio": "podcast/ru-02-diary-kids.mp3",
+   "length": "4 min",
+   "date": "2026-12-09",
+   "phrases": null,
+   "lesson": null,
+   "feed": "ru",
+   "series": "english",
+   "cover": "podcast/covers/ru-02-diary-kids.svg",
+   "sources": []
   }
  ],
  "feeds": {
