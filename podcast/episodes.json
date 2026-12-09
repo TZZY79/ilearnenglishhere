@@ -679,6 +679,22 @@
    "series": "english",
    "cover": "podcast/covers/zh-02-quantifiers-kids.svg",
    "sources": []
+  },
+  {
+   "id": "ru-03-quantifiers-kids",
+   "num": 3,
+   "lang": "ru",
+   "title": "Помогите ребёнку с английским: исчисляемые и неисчисляемые слова",
+   "summary": "Разбираем главные ошибки четвероклассников при использовании слов many, much, a few и a little. Простые кулинарные игры и домашние фразы для родителей.",
+   "audio": "podcast/ru-03-quantifiers-kids.mp3",
+   "length": "4 min",
+   "date": "2026-12-10",
+   "phrases": null,
+   "lesson": null,
+   "feed": "ru",
+   "series": "english",
+   "cover": "podcast/covers/ru-03-quantifiers-kids.svg",
+   "sources": []
   }
  ],
  "feeds": {
