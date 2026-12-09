@@ -663,6 +663,22 @@
    "series": "english",
    "cover": "podcast/covers/hi-02-quantifiers-kids.svg",
    "sources": []
+  },
+  {
+   "id": "zh-02-quantifiers-kids",
+   "num": 2,
+   "lang": "zh",
+   "title": "帮助孩子学英语：搞定 countables 和 uncountables（可数与不可数名词数量词）",
+   "summary": "家长如何在家里帮9-10岁孩子分清 many、much、a few 和 a little？本期节目通过温馨有趣的亲子烘焙与日常游戏，教你轻松掌握英语可数与不可数名词数量词的用法！",
+   "audio": "podcast/zh-02-quantifiers-kids.mp3",
+   "length": "4 min",
+   "date": "2026-12-10",
+   "phrases": null,
+   "lesson": null,
+   "feed": "zh",
+   "series": "english",
+   "cover": "podcast/covers/zh-02-quantifiers-kids.svg",
+   "sources": []
   }
  ],
  "feeds": {
