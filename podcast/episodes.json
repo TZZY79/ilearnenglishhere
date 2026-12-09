@@ -525,6 +525,38 @@
    "series": "english",
    "cover": "podcast/covers/ru-02-diary-kids.svg",
    "sources": []
+  },
+  {
+   "id": "surv-food-street-food-zh",
+   "num": 1,
+   "lang": "zh",
+   "title": "海外点餐别再说Give me！跟Tony学地道英式礼貌点餐",
+   "summary": "在海外餐厅或街头小吃摊点餐时，直接说 Give me 会显得非常失礼。本期节目结合英国英语老师 Tony 在巴塞罗那、清迈和河内的真实旅行经历，教你三种地道又礼貌的英式点餐表达。 Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU",
+   "audio": "podcast/surv-food-street-food-zh.mp3",
+   "length": "4 min",
+   "date": "2026-12-09",
+   "phrases": null,
+   "lesson": null,
+   "feed": "zh",
+   "series": "english",
+   "cover": "podcast/covers/surv-food-street-food-zh.svg",
+   "sources": [
+    {
+     "id": "Li-HhuTgVzQ",
+     "title": "Li-HhuTgVzQ",
+     "url": "https://youtu.be/Li-HhuTgVzQ"
+    },
+    {
+     "id": "RIvwiFgvwpA",
+     "title": "Checking out the local area around where I will be staying",
+     "url": "https://youtu.be/RIvwiFgvwpA"
+    },
+    {
+     "id": "YXgFRYXKOzU",
+     "title": "YXgFRYXKOzU",
+     "url": "https://youtu.be/YXgFRYXKOzU"
+    }
+   ]
   }
  ],
  "feeds": {
@@ -551,6 +583,11 @@
   "hi": {
    "title": "I Learn English Here — ब्रिटिश इंग्लिश हिंदी में",
    "url": "https://ilearnenglishhere.academy/podcast/feed-hi.xml",
+   "spotify": null
+  },
+  "zh": {
+   "title": "I Learn English Here — 地道英式英语",
+   "url": "https://ilearnenglishhere.academy/podcast/feed-zh.xml",
    "spotify": null
   }
  }

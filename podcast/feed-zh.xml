@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel><title>I Learn English Here — 地道英式英语</title><link>https://ilearnenglishhere.academy/podcast.html</link>
+<atom:link href="https://ilearnenglishhere.academy/podcast/feed-zh.xml" rel="self" type="application/rss+xml"/>
+<language>zh</language><copyright>© 2026 Online Business Awareness</copyright>
+<description>来自伯明翰的英国英语老师 Tony 的免费英语播客。用中文讲解旅行和日常生活中真正好用的英式英语表达。主持人的声音由 AI（Google Gemini）生成，内容来自 Tony 的课程和视频。免费课程：https://ilearnenglishhere.academy</description>
+<itunes:author>Tony Roberts</itunes:author><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<itunes:image href="https://ilearnenglishhere.academy/podcast/cover-zh.jpg"/><itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+<itunes:owner><itunes:name>Tony Roberts</itunes:name><itunes:email>tkz.roberts@gmail.com</itunes:email></itunes:owner>
+<item><title>海外点餐别再说Give me！跟Tony学地道英式礼貌点餐</title><guid isPermaLink="false">ileh-surv-food-street-food-zh</guid>
+<link>https://ilearnenglishhere.academy/podcast.html#surv-food-street-food-zh</link><pubDate>Wed, 09 Dec 2026 07:00:00 +0700</pubDate>
+<description>在海外餐厅或街头小吃摊点餐时，直接说 Give me 会显得非常失礼。本期节目结合英国英语老师 Tony 在巴塞罗那、清迈和河内的真实旅行经历，教你三种地道又礼貌的英式点餐表达。 Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU 免费英语课程：https://ilearnenglishhere.academy</description>
+<enclosure url="https://ilearnenglishhere.academy/podcast/surv-food-street-food-zh.mp3" length="2260994" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/surv-food-street-food-zh-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/surv-food-street-food-zh.vtt" type="text/vtt" language="zh" rel="captions"/>
+<itunes:duration>282</itunes:duration><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>
