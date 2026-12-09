@@ -573,6 +573,38 @@
    "series": "english",
    "cover": "podcast/covers/es-07-quantifiers-kids.svg",
    "sources": []
+  },
+  {
+   "id": "surv-food-street-food-pt",
+   "num": 1,
+   "lang": "pt",
+   "title": "Como pedir comida em inglês sem parecer rude: dicas do Tony",
+   "summary": "Neste episódio de I Learn English Here, Sophie e James ensinam o inglês prático para pedir comida e explorar street food no exterior. Aprenda frases essenciais inspiradas nas viagens de Tony por Barcelona, Chiang Mai e Hanói. Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU",
+   "audio": "podcast/surv-food-street-food-pt.mp3",
+   "length": "3 min",
+   "date": "2026-12-10",
+   "phrases": null,
+   "lesson": null,
+   "feed": "pt",
+   "series": "english",
+   "cover": "podcast/covers/surv-food-street-food-pt.svg",
+   "sources": [
+    {
+     "id": "Li-HhuTgVzQ",
+     "title": "Li-HhuTgVzQ",
+     "url": "https://youtu.be/Li-HhuTgVzQ"
+    },
+    {
+     "id": "RIvwiFgvwpA",
+     "title": "Checking out the local area around where I will be staying",
+     "url": "https://youtu.be/RIvwiFgvwpA"
+    },
+    {
+     "id": "YXgFRYXKOzU",
+     "title": "YXgFRYXKOzU",
+     "url": "https://youtu.be/YXgFRYXKOzU"
+    }
+   ]
   }
  ],
  "feeds": {
@@ -604,6 +636,11 @@
   "zh": {
    "title": "I Learn English Here — 地道英式英语",
    "url": "https://ilearnenglishhere.academy/podcast/feed-zh.xml",
+   "spotify": null
+  },
+  "pt": {
+   "title": "I Learn English Here — Português",
+   "url": "https://ilearnenglishhere.academy/podcast/feed-pt.xml",
    "spotify": null
   }
  }
