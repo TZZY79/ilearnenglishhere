@@ -753,6 +753,22 @@
    "series": "english",
    "cover": "podcast/covers/pt-02-quantifiers-kids.svg",
    "sources": []
+  },
+  {
+   "id": "ru-04-dinosaurs-fossils-kids",
+   "num": 4,
+   "lang": "ru",
+   "title": "Помогите ребенку с английским: Главная мысль текста и детали",
+   "summary": "Разбираем с родителями, как научить ребенка 9-10 лет отличать главную мысль текста от второстепенных деталей на английском языке. Веселые домашние игры и практические фразы для занятий.",
+   "audio": "podcast/ru-04-dinosaurs-fossils-kids.mp3",
+   "length": "5 min",
+   "date": "2026-12-11",
+   "phrases": null,
+   "lesson": null,
+   "feed": "ru",
+   "series": "english",
+   "cover": "podcast/covers/ru-04-dinosaurs-fossils-kids.svg",
+   "sources": []
   }
  ],
  "feeds": {
