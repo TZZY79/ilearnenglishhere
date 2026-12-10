@@ -769,6 +769,22 @@
    "series": "english",
    "cover": "podcast/covers/ru-04-dinosaurs-fossils-kids.svg",
    "sources": []
+  },
+  {
+   "id": "hi-03-diary-kids",
+   "num": 3,
+   "lang": "hi",
+   "title": "Help your child with English: अपने बच्चे को English में Diary लिखना सिखाएं",
+   "summary": "इस episode में जानें कि कैसे आप घर पर अपने 9-10 साल के बच्चे को Daily Diary writing सिखा सकते हैं। जानिए Diary entry के सही structure और vocabulary के आसान तरीके।",
+   "audio": "podcast/hi-03-diary-kids.mp3",
+   "length": "4 min",
+   "date": "2026-12-11",
+   "phrases": null,
+   "lesson": null,
+   "feed": "hi",
+   "series": "english",
+   "cover": "podcast/covers/hi-03-diary-kids.svg",
+   "sources": []
   }
  ],
  "feeds": {
