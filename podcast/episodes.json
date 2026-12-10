@@ -695,6 +695,48 @@
    "series": "english",
    "cover": "podcast/covers/ru-03-quantifiers-kids.svg",
    "sources": []
+  },
+  {
+   "id": "guide-barcelona-stays-hostels",
+   "num": 9,
+   "lang": "en",
+   "title": "Barcelona Stays & Real Rent Costs Exposed: Backpacker TT",
+   "summary": "Sophie and James break down Tony's real-life experiences staying and renting in Barcelona. From €800 studio flats and unlicensed room rentals to the practicalities of staying out by the iconic W Hotel, here is Tony's honest guide to Barcelona accommodation. Original videos: Full review of Barcelona Nord bus station and where & how to stay safe - Top tips & Advice: https://youtu.be/sOmfjRGDhas · My thoughts on living in Barcelona for 10 years - Is moving to Spain worth it? #expat: https://youtu.be/ut_pZTrKbjw · yqdj3hgbrHU: https://youtu.be/yqdj3hgbrHU · LuXqvn2u5n0: https://youtu.be/LuXqvn2u5n0 · What is there to do around the W Hotel Barcelona? Is the W Hotel far from Plaça Catalunya?: https://youtu.be/zFed0Y-7RdI",
+   "audio": "podcast/guide-barcelona-stays-hostels.mp3",
+   "length": "3 min",
+   "date": "2026-12-11",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "guide",
+   "cover": "podcast/covers/guide-barcelona-stays-hostels.svg",
+   "sources": [
+    {
+     "id": "sOmfjRGDhas",
+     "title": "Full review of Barcelona Nord bus station and where & how to stay safe - Top tips & Advice",
+     "url": "https://youtu.be/sOmfjRGDhas"
+    },
+    {
+     "id": "ut_pZTrKbjw",
+     "title": "My thoughts on living in Barcelona for 10 years - Is moving to Spain worth it? #expat",
+     "url": "https://youtu.be/ut_pZTrKbjw"
+    },
+    {
+     "id": "yqdj3hgbrHU",
+     "title": "yqdj3hgbrHU",
+     "url": "https://youtu.be/yqdj3hgbrHU"
+    },
+    {
+     "id": "LuXqvn2u5n0",
+     "title": "LuXqvn2u5n0",
+     "url": "https://youtu.be/LuXqvn2u5n0"
+    },
+    {
+     "id": "zFed0Y-7RdI",
+     "title": "What is there to do around the W Hotel Barcelona? Is the W Hotel far from Plaça Catalunya?",
+     "url": "https://youtu.be/zFed0Y-7RdI"
+    }
+   ]
   }
  ],
  "feeds": {
