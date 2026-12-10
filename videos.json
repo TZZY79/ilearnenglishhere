@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T03:03:03Z",
- "count": 58,
+ "updated": "2026-12-10T20:39:51Z",
+ "count": 63,
  "filtered_for_family_safety": 3,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -9,9 +9,110 @@
   "previous library: 58",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 21"
+  "site shorts (released): 23"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-11_zh_telly.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-11_zh_telly.mp4",
+   "file": "assets/social/2026-12-11_zh_telly.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-11_zh_telly.mp4",
+   "title": "“Telly” — British English in 30 seconds",
+   "word": "Telly",
+   "date": "2026-12-11",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-11"
+  },
+  {
+   "uid": "file:assets/social/2026-12-11_es_telly.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-11_es_telly.mp4",
+   "file": "assets/social/2026-12-11_es_telly.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-11_es_telly.mp4",
+   "title": "“Telly” — British English in 30 seconds",
+   "word": "Telly",
+   "desc": "🇬🇧 Inglés británico en 30 segundos: Telly = la tele. \"What's on the telly tonight?\" = ¿Qué hay en la tele esta noche? ¿Lo sabías? Escríbelo en los comentarios 👇 ❤️ Like 🔁 comparte ⭐ guarda. Aprender inglés gratis con profe británico, clases gratis en el perfil 🎬 Más vídeos gratis en tu idioma: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-11",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "vocabulary"
+   ],
+   "added": "2026-12-11"
+  },
+  {
+   "uid": "youtube:w1rrz2EzqaM",
+   "src": "youtube",
+   "vid": "w1rrz2EzqaM",
+   "url": "https://www.youtube.com/watch?v=w1rrz2EzqaM",
+   "title": "Cost of Living in Cambodia: Phnom Penh Monthly Budget",
+   "desc": "How much does it cost to live in Phnom Penh, Cambodia? A simple monthly budget (rough 2026 prices - they vary by area and lifestyle):\n\n- 1-bedroom apartment outside the centre: around $300-500 a month\n- Local street food: about $2-3 a meal\n- Coffee: around $2\n- Short tuk-tuk ride on PassApp or Grab: often $1-3\n- Most prices are in US dollars; small change comes in Cambodian riel (about 4,000 riel ",
+   "date": "2026-12-10",
+   "thumb": "https://i4.ytimg.com/vi/w1rrz2EzqaM/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "british culture",
+    "food",
+    "money",
+    "travel"
+   ],
+   "added": "2026-12-11"
+  },
+  {
+   "uid": "youtube:cw_XYccOvOg",
+   "src": "youtube",
+   "vid": "cw_XYccOvOg",
+   "url": "https://www.youtube.com/watch?v=cw_XYccOvOg",
+   "title": "Ordering Food in English: 5 Easy Phrases",
+   "desc": "Hungry at a street food stall or food court? 5 easy English phrases for ordering food:\n\n1. \"Can I have this one, please?\" - point and say \"this one\".\n2. \"Not too spicy, please.\"\n3. \"Is it vegetarian?\"\n4. \"To take away, please.\" - British English; in American English: \"to go\".\n5. \"How much is it?\"\n\nAnd when your food arrives: \"Thank you, it looks delicious!\"\n\nWhich phrase will you use first? Write ",
+   "date": "2026-12-10",
+   "thumb": "https://i4.ytimg.com/vi/cw_XYccOvOg/hqdefault.jpg",
+   "channel": "I Learn English Here",
+   "kind": "learn",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "british culture",
+    "food",
+    "travel",
+    "vocabulary"
+   ],
+   "added": "2026-12-11"
+  },
+  {
+   "uid": "youtube:8yNzKVIPwik",
+   "src": "youtube",
+   "vid": "8yNzKVIPwik",
+   "url": "https://www.youtube.com/watch?v=8yNzKVIPwik",
+   "title": "Angkor Jungle Temple: Feels Like Tomb Raider (Angkor Pass Prices)",
+   "desc": "Full video: https://youtu.be/JQnky7WhkmI\n\nAngkor isn't just Angkor Wat: it's a huge park of temple ruins near Siem Reap, Cambodia. A walk through one of the jungle temples: giant trees, fallen stones everywhere and carved figures in the stone. Stay on the paths and don't climb on the ruins.\n\nAngkor Pass (2026): $37 for 1 day, $62 for 3 days, $72 for 7 days. Tip: go early - most temples open at 6 a",
+   "date": "2026-12-10",
+   "thumb": "https://i1.ytimg.com/vi/8yNzKVIPwik/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "money",
+    "travel"
+   ],
+   "added": "2026-12-11"
+  },
   {
    "uid": "file:assets/social/2026-12-10_zh_grub_s.mp4",
    "src": "file",
@@ -123,7 +224,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -206,6 +306,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -385,7 +486,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -405,6 +505,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -425,7 +526,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -528,7 +628,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -645,7 +744,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -846,7 +944,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -966,7 +1063,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -987,7 +1083,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
@@ -1007,7 +1102,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1049,7 +1143,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -1070,7 +1163,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1090,7 +1182,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
