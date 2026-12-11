@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T22:45:14Z",
- "count": 63,
+ "updated": "2026-12-11T15:07:51Z",
+ "count": 67,
  "filtered_for_family_safety": 3,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -12,6 +12,85 @@
   "site shorts (released): 23"
  ],
  "videos": [
+  {
+   "uid": "youtube:gU27rovE3zg",
+   "src": "youtube",
+   "vid": "gU27rovE3zg",
+   "url": "https://www.youtube.com/watch?v=gU27rovE3zg",
+   "title": "Laos to Vietnam Border Crossing at Lao Bao: How It Works",
+   "desc": "Crossing from Laos into Vietnam by land? Lao Bao (Dansavanh on the Lao side) is one of the most popular Laos-Vietnam border crossings. It links Savannakhet in Laos with Hue and Da Nang in Vietnam - the bus takes about 10-11 hours.\n\nHow it works:\n1. Get stamped out of Laos at Dansavanh\n2. Cross over and get stamped into Vietnam at Lao Bao\n3. Lao Bao accepts the Vietnam e-visa - apply online before ",
+   "date": "2026-12-11",
+   "thumb": "https://i4.ytimg.com/vi/gU27rovE3zg/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "travel"
+   ],
+   "added": "2026-12-11"
+  },
+  {
+   "uid": "youtube:SikBohyrUzw",
+   "src": "youtube",
+   "vid": "SikBohyrUzw",
+   "url": "https://www.youtube.com/watch?v=SikBohyrUzw",
+   "title": "Bangkok to Chiang Mai Night Train: The Part Nobody Posts",
+   "desc": "Taking the night train from Bangkok to Chiang Mai? The sleeper takes about 12-13 hours. Everyone posts the bunk beds - nobody posts arriving early and waiting with your bags at the station for the city to wake up.\n\n2nd class air-con sleeper berth: from about 770 baht (2025 fares; lower berths cost a little more but give you more space and the window).\n\nTip: book ahead in high season and keep snack",
+   "date": "2026-12-11",
+   "thumb": "https://i4.ytimg.com/vi/SikBohyrUzw/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "british culture",
+    "money",
+    "travel"
+   ],
+   "added": "2026-12-11"
+  },
+  {
+   "uid": "youtube:Na4l_ktMl1g",
+   "src": "youtube",
+   "vid": "Na4l_ktMl1g",
+   "url": "https://www.youtube.com/watch?v=Na4l_ktMl1g",
+   "title": "Bargaining in English: 5 Easy Phrases for Markets",
+   "desc": "Shopping at a market? 5 easy English phrases for bargaining (haggling) politely:\n\n1. \"How much is this?\"\n2. \"That's a bit expensive.\" - \"a bit\" makes it softer and more polite.\n3. \"Can you do a better price?\" - you may also hear \"What's your best price?\"\n4. \"What if I buy two?\"\n5. \"OK, I'll take it.\"\n\nAnd always smile and say: \"Thank you very much!\"\n\nWhich phrase will you try first? Write it in En",
+   "date": "2026-12-11",
+   "thumb": "https://i3.ytimg.com/vi/Na4l_ktMl1g/hqdefault.jpg",
+   "channel": "I Learn English Here",
+   "kind": "learn",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "money",
+    "travel",
+    "vocabulary"
+   ],
+   "added": "2026-12-11"
+  },
+  {
+   "uid": "youtube:JdyHWhUm8J8",
+   "src": "youtube",
+   "vid": "JdyHWhUm8J8",
+   "url": "https://www.youtube.com/watch?v=JdyHWhUm8J8",
+   "title": "Ho Chi Minh City Street Food Prices: What Things Cost",
+   "desc": "How much is street food in Ho Chi Minh City (Saigon)? Typical prices at local stalls, checked December 2026:\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nFresh fruit cup: 15,000-30,000 dong (about $0.60-1.20)\nBanh mi: 25,000-40,000 dong\nPho or noodle soup: 40,000-70,000 dong\nIced milk coffee (ca phe sua da): 20,000-35,000 don",
+   "date": "2026-12-11",
+   "thumb": "https://i3.ytimg.com/vi/JdyHWhUm8J8/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "british culture",
+    "food",
+    "money",
+    "travel"
+   ],
+   "added": "2026-12-11"
+  },
   {
    "uid": "file:assets/social/2026-12-11_zh_telly.mp4",
    "src": "file",
@@ -85,6 +164,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -100,7 +180,7 @@
    "vid": "8yNzKVIPwik",
    "url": "https://www.youtube.com/watch?v=8yNzKVIPwik",
    "title": "Angkor Jungle Temple: Feels Like Tomb Raider (Angkor Pass Prices)",
-   "desc": "Full video: https://youtu.be/JQnky7WhkmI\n\nAngkor isn't just Angkor Wat: it's a huge park of temple ruins near Siem Reap, Cambodia. A walk through one of the jungle temples: giant trees, fallen stones everywhere and carved figures in the stone. Stay on the paths and don't climb on the ruins.\n\nAngkor Pass (2026): $37 for 1 day, $62 for 3 days, $72 for 7 days. Tip: go early - most temples open at 6 a",
+   "desc": "Full video: https://youtu.be/JQnky7WhkmI\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nAngkor isn't just Angkor Wat: it's a huge park of temple ruins near Siem Reap, Cambodia. A walk through one of the jungle temples: giant trees, fallen stones everywhere and carved figures in the stone. Stay on the paths and don't climb on th",
    "date": "2026-12-10",
    "thumb": "https://i1.ytimg.com/vi/8yNzKVIPwik/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -108,6 +188,7 @@
    "short": true,
    "lang": "en",
    "tags": [
+    "british culture",
     "money",
     "travel"
    ],
@@ -180,7 +261,7 @@
    "vid": "ywnOKJReMXo",
    "url": "https://www.youtube.com/watch?v=ywnOKJReMXo",
    "title": "Nha Trang Things to Do: Top 5 for Your First Visit",
-   "desc": "Going to Nha Trang, Vietnam? 5 things to do:\n\n1. The beach - the main city beach runs for about 6 km along Tran Phu Street.\n2. Island hopping in Nha Trang Bay - boat trips to swim and snorkel.\n3. Po Nagar Cham Towers - Hindu temples built by the Cham people more than 1,000 years ago.\n4. Long Son Pagoda and its giant white Buddha on the hill.\n5. A mud bath - a local favourite for a lazy afternoon.\n",
+   "desc": "Going to Nha Trang, Vietnam? 5 things to do:\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\n1. The beach - the main city beach runs for about 6 km along Tran Phu Street.\n2. Island hopping in Nha Trang Bay - boat trips to swim and snorkel.\n3. Po Nagar Cham Towers - Hindu temples built by the Cham people more than 1,000 years ago",
    "date": "2026-12-09",
    "thumb": "https://i2.ytimg.com/vi/ywnOKJReMXo/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -188,6 +269,7 @@
    "short": true,
    "lang": "en",
    "tags": [
+    "british culture",
     "travel"
    ],
    "added": "2026-12-09"
@@ -218,7 +300,7 @@
    "vid": "567p0qacUg4",
    "url": "https://www.youtube.com/watch?v=567p0qacUg4",
    "title": "Budget Guesthouse in Bangkok: What You Really Get",
-   "desc": "Full video: https://youtu.be/m7nCyhemhEY\n\nLooking for a cheap guesthouse in Bangkok? A quick walk through a small budget guesthouse down a side street (soi): cafe tables and a tea and coffee corner on the ground floor, simple rooms off narrow corridors, no lift (lots of stairs), and a rooftop where you can dry your laundry.\n\nTips: check whether the bathroom is private or shared before you book, an",
+   "desc": "Full video: https://youtu.be/m7nCyhemhEY\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nLooking for a cheap guesthouse in Bangkok? A quick walk through a small budget guesthouse down a side street (soi): cafe tables and a tea and coffee corner on the ground floor, simple rooms off narrow corridors, no lift (lots of stairs), and",
    "date": "2026-12-09",
    "thumb": "https://i2.ytimg.com/vi/567p0qacUg4/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -300,7 +382,7 @@
    "vid": "oI3b623mIlo",
    "url": "https://www.youtube.com/watch?v=oI3b623mIlo",
    "title": "Hanoi Old Quarter: 3 Things to Know Before You Go",
-   "desc": "Hanoi Old Quarter in 3 facts:\n\n1. Street vendors in conical hats (non la) still walk the old streets.\n2. The Old Quarter is known as the \"36 streets\" - many names start with \"Hang\" (= goods/wares), because each street once sold one trade.\n3. On Friday to Sunday evenings the streets around Hoan Kiem Lake become a traffic-free walking street.\n\nPhotos from the Old Quarter, Hanoi, Vietnam (June 2025).",
+   "desc": "Hanoi Old Quarter in 3 facts:\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\n1. Street vendors in conical hats (non la) still walk the old streets.\n2. The Old Quarter is known as the \"36 streets\" - many names start with \"Hang\" (= goods/wares), because each street once sold one trade.\n3. On Friday to Sunday evenings the streets ",
    "date": "2026-12-08",
    "thumb": "https://i4.ytimg.com/vi/oI3b623mIlo/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -498,7 +580,7 @@
    "vid": "D1Xqa65lFxw",
    "url": "https://www.youtube.com/watch?v=D1Xqa65lFxw",
    "title": "Vientiane to Hanoi by Bus: What to Expect at the Border",
-   "desc": "Taking the bus from Vientiane (Laos) to Hanoi (Vietnam)? What to expect:\n\n- An overnight sleeper bus with rest stops on the way\n- The bus reaches the Nam Phao (Laos) - Cau Treo (Vietnam) border in the early hours and waits for it to open, often around 7am\n- 22-25 hours in total, with tickets from about $30\n- Sort out your Vietnam e-visa before you go\n\nPhotos from my own trip in June 2025.\n\nWould y",
+   "desc": "Taking the bus from Vientiane (Laos) to Hanoi (Vietnam)? What to expect:\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\n- An overnight sleeper bus with rest stops on the way\n- The bus reaches the Nam Phao (Laos) - Cau Treo (Vietnam) border in the early hours and waits for it to open, often around 7am\n- 22-25 hours in total, wit",
    "date": "2026-12-06",
    "thumb": "https://i1.ytimg.com/vi/D1Xqa65lFxw/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -507,7 +589,6 @@
    "lang": "en",
    "tags": [
     "british culture",
-    "money",
     "travel"
    ],
    "added": "2026-12-06"
