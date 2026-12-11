@@ -886,6 +886,22 @@
    "series": "english",
    "cover": "podcast/covers/pt-03-diary-kids.svg",
    "sources": []
+  },
+  {
+   "id": "zh-04-dinosaurs-fossils-kids",
+   "num": 4,
+   "lang": "zh",
+   "title": "帮助孩子学英语：如何找出英语文章的“主旨大意”与“细节支持”",
+   "summary": "很多四年级孩子阅读英语短文时，常常分不清什么是“主旨大意”（Main Idea），什么是“细节支持”（Supporting Details）。本期节目专为家长设计，教你如何用简单的家庭小游戏，帮孩子轻松学会总结文章核心思想。",
+   "audio": "podcast/zh-04-dinosaurs-fossils-kids.mp3",
+   "length": "5 min",
+   "date": "2026-12-12",
+   "phrases": null,
+   "lesson": null,
+   "feed": "zh",
+   "series": "english",
+   "cover": "podcast/covers/zh-04-dinosaurs-fossils-kids.svg",
+   "sources": []
   }
  ],
  "feeds": {
