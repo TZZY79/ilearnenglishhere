@@ -854,6 +854,22 @@
      "url": "https://youtu.be/1PqkoJI2hHY"
     }
    ]
+  },
+  {
+   "id": "zh-03-diary-kids",
+   "num": 3,
+   "lang": "zh",
+   "title": "帮助孩子学英语：如何用英文写日记（Diary Entries）与表达情感",
+   "summary": "本期节目专为家长设计，教你如何引导9-10岁的孩子用英文写日记并记录日常与心情。通过简单的家庭互动游戏，让孩子轻松掌握日记的格式与核心词汇。",
+   "audio": "podcast/zh-03-diary-kids.mp3",
+   "length": "3 min",
+   "date": "2026-12-12",
+   "phrases": null,
+   "lesson": null,
+   "feed": "zh",
+   "series": "english",
+   "cover": "podcast/covers/zh-03-diary-kids.svg",
+   "sources": []
   }
  ],
  "feeds": {
