@@ -1,17 +1,75 @@
 {
- "updated": "2026-12-11T15:07:51Z",
- "count": 67,
+ "updated": "2026-12-11T20:39:44Z",
+ "count": 70,
  "filtered_for_family_safety": 3,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
  "log": [
-  "previous library: 63",
+  "previous library: 67",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 23"
+  "site shorts (released): 26"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-12_zh_mobile.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-12_zh_mobile.mp4",
+   "file": "assets/social/2026-12-12_zh_mobile.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-12_zh_mobile.mp4",
+   "title": "“Mobile” — British English in 30 seconds",
+   "word": "Mobile",
+   "date": "2026-12-12",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-12"
+  },
+  {
+   "uid": "file:assets/social/2026-12-12_ru_mobile.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-12_ru_mobile.mp4",
+   "file": "assets/social/2026-12-12_ru_mobile.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-12_ru_mobile.mp4",
+   "title": "“Mobile” — British English in 30 seconds",
+   "word": "Mobile",
+   "desc": "🇬🇧 Британский английский за 30 секунд: Mobile = мобильный телефон. \"I left my mobile at home.\" = Я забыл мобильный дома. Знали? Напишите в комментариях 👇 ❤️ лайк 🔁 поделись ⭐ сохрани. Учить английский бесплатно с британским учителем, бесплатные уроки в профиле 🎬 Больше бесплатных видео на вашем языке: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-12",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "ru",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-12"
+  },
+  {
+   "uid": "file:assets/social/2026-12-12_es_mobile.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-12_es_mobile.mp4",
+   "file": "assets/social/2026-12-12_es_mobile.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-12_es_mobile.mp4",
+   "title": "“Mobile” — British English in 30 seconds",
+   "word": "Mobile",
+   "date": "2026-12-12",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-12"
+  },
   {
    "uid": "youtube:gU27rovE3zg",
    "src": "youtube",
@@ -24,6 +82,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel"
@@ -164,7 +223,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -486,6 +544,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1023,6 +1082,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1181,6 +1241,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
