@@ -870,6 +870,22 @@
    "series": "english",
    "cover": "podcast/covers/zh-03-diary-kids.svg",
    "sources": []
+  },
+  {
+   "id": "pt-03-diary-kids",
+   "num": 3,
+   "lang": "pt",
+   "title": "Ajude seu filho com o inglês: Escrevendo um diário em inglês",
+   "summary": "Neste episódio de I Learn English Here, descubra como transformar o hábito de escrever um diário em um jogo divertido em inglês para seu filho. Aprenda os termos essenciais como 'diary entry', 'private' e 'feelings' para praticar em casa.",
+   "audio": "podcast/pt-03-diary-kids.mp3",
+   "length": "4 min",
+   "date": "2026-12-12",
+   "phrases": null,
+   "lesson": null,
+   "feed": "pt",
+   "series": "english",
+   "cover": "podcast/covers/pt-03-diary-kids.svg",
+   "sources": []
   }
  ],
  "feeds": {
