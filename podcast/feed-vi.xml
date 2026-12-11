@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel><title>I Learn English Here — Tiếng Việt</title><link>https://ilearnenglishhere.academy/podcast.html</link>
+<atom:link href="https://ilearnenglishhere.academy/podcast/feed-vi.xml" rel="self" type="application/rss+xml"/>
+<language>vi</language><copyright>© 2026 Online Business Awareness</copyright>
+<description>Podcast học tiếng Anh miễn phí cùng Tony, giáo viên người Anh đến từ Birmingham. Tiếng Anh kiểu Anh thực tế cho du lịch và cuộc sống hằng ngày, giải thích bằng tiếng Việt. Giọng của người dẫn chương trình được tạo bằng AI (Google Gemini) từ bài học và video của Tony. Bài học miễn phí: https://ilearnenglishhere.academy</description>
+<itunes:author>Tony Roberts</itunes:author><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<itunes:image href="https://ilearnenglishhere.academy/podcast/cover-vi.jpg"/><itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+<itunes:owner><itunes:name>Tony Roberts</itunes:name><itunes:email>tkz.roberts@gmail.com</itunes:email></itunes:owner>
+<item><title>Travel Survival English: Gọi đồ ăn lịch sự cùng thầy Tony</title><guid isPermaLink="false">ileh-surv-food-street-food-vi</guid>
+<link>https://ilearnenglishhere.academy/podcast.html#surv-food-street-food-vi</link><pubDate>Sat, 12 Dec 2026 07:00:00 +0700</pubDate>
+<description>Cùng Sophie và James học cách gọi đồ ăn và mua sắm lịch sự bằng tiếng Anh chuẩn Anh qua những trải nghiệm thực tế của thầy Tony tại Hà Nội, Chiang Mai và Barcelona. Khám phá các mẫu câu quan trọng để tránh lỗi giao tiếp cộc lốc khi đi du lịch. Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU Bài học tiếng Anh miễn phí: https://ilearnenglishhere.academy</description>
+<enclosure url="https://ilearnenglishhere.academy/podcast/surv-food-street-food-vi.mp3" length="2081671" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/surv-food-street-food-vi-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/surv-food-street-food-vi.vtt" type="text/vtt" language="vi" rel="captions"/>
+<itunes:duration>260</itunes:duration><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>

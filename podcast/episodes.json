@@ -785,6 +785,38 @@
    "series": "english",
    "cover": "podcast/covers/hi-03-diary-kids.svg",
    "sources": []
+  },
+  {
+   "id": "surv-food-street-food-vi",
+   "num": 1,
+   "lang": "vi",
+   "title": "Travel Survival English: Gọi đồ ăn lịch sự cùng thầy Tony",
+   "summary": "Cùng Sophie và James học cách gọi đồ ăn và mua sắm lịch sự bằng tiếng Anh chuẩn Anh qua những trải nghiệm thực tế của thầy Tony tại Hà Nội, Chiang Mai và Barcelona. Khám phá các mẫu câu quan trọng để tránh lỗi giao tiếp cộc lốc khi đi du lịch. Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU",
+   "audio": "podcast/surv-food-street-food-vi.mp3",
+   "length": "4 min",
+   "date": "2026-12-12",
+   "phrases": null,
+   "lesson": null,
+   "feed": "vi",
+   "series": "english",
+   "cover": "podcast/covers/surv-food-street-food-vi.svg",
+   "sources": [
+    {
+     "id": "Li-HhuTgVzQ",
+     "title": "Li-HhuTgVzQ",
+     "url": "https://youtu.be/Li-HhuTgVzQ"
+    },
+    {
+     "id": "RIvwiFgvwpA",
+     "title": "Checking out the local area around where I will be staying",
+     "url": "https://youtu.be/RIvwiFgvwpA"
+    },
+    {
+     "id": "YXgFRYXKOzU",
+     "title": "YXgFRYXKOzU",
+     "url": "https://youtu.be/YXgFRYXKOzU"
+    }
+   ]
   }
  ],
  "feeds": {
@@ -821,6 +853,11 @@
   "pt": {
    "title": "I Learn English Here — Português",
    "url": "https://ilearnenglishhere.academy/podcast/feed-pt.xml",
+   "spotify": null
+  },
+  "vi": {
+   "title": "I Learn English Here — Tiếng Việt",
+   "url": "https://ilearnenglishhere.academy/podcast/feed-vi.xml",
    "spotify": null
   }
  }
