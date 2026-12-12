@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T20:39:44Z",
+ "updated": "2026-12-12T09:36:24Z",
  "count": 70,
- "filtered_for_family_safety": 3,
+ "filtered_for_family_safety": 4,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
  "log": [
-  "previous library: 67",
+  "previous library: 70",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
   "site shorts (released): 26"
@@ -76,15 +76,16 @@
    "vid": "gU27rovE3zg",
    "url": "https://www.youtube.com/watch?v=gU27rovE3zg",
    "title": "Laos to Vietnam Border Crossing at Lao Bao: How It Works",
-   "desc": "Crossing from Laos into Vietnam by land? Lao Bao (Dansavanh on the Lao side) is one of the most popular Laos-Vietnam border crossings. It links Savannakhet in Laos with Hue and Da Nang in Vietnam - the bus takes about 10-11 hours.\n\nHow it works:\n1. Get stamped out of Laos at Dansavanh\n2. Cross over and get stamped into Vietnam at Lao Bao\n3. Lao Bao accepts the Vietnam e-visa - apply online before ",
+   "desc": "Crossing from Laos into Vietnam by land? Lao Bao (Dansavanh on the Lao side) is one of the most popular Laos-Vietnam border crossings. It links Savannakhet in Laos with Hue and Da Nang in Vietnam - the bus takes about 10-11 hours.\n\n🎧 Podcast: Hanoi Street Walking — hostels, money & street rules → https://ilearnenglishhere.academy/podcast.html#wt-01-hanoi-walking-talking\n\n🇬🇧 Learn English free with",
    "date": "2026-12-11",
    "thumb": "https://i4.ytimg.com/vi/gU27rovE3zg/hqdefault.jpg",
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
+    "british culture",
+    "money",
     "travel"
    ],
    "added": "2026-12-11"
@@ -95,7 +96,7 @@
    "vid": "SikBohyrUzw",
    "url": "https://www.youtube.com/watch?v=SikBohyrUzw",
    "title": "Bangkok to Chiang Mai Night Train: The Part Nobody Posts",
-   "desc": "Taking the night train from Bangkok to Chiang Mai? The sleeper takes about 12-13 hours. Everyone posts the bunk beds - nobody posts arriving early and waiting with your bags at the station for the city to wake up.\n\n2nd class air-con sleeper berth: from about 770 baht (2025 fares; lower berths cost a little more but give you more space and the window).\n\nTip: book ahead in high season and keep snack",
+   "desc": "Taking the night train from Bangkok to Chiang Mai? The sleeper takes about 12-13 hours. Everyone posts the bunk beds - nobody posts arriving early and waiting with your bags at the station for the city to wake up.\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\n2nd class air-con sleeper berth: from about 770 baht (2025 fares; lo",
    "date": "2026-12-11",
    "thumb": "https://i4.ytimg.com/vi/SikBohyrUzw/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -544,7 +545,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1082,7 +1082,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1241,7 +1240,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
