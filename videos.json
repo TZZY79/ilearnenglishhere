@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T09:36:24Z",
- "count": 70,
- "filtered_for_family_safety": 4,
+ "updated": "2026-12-13T04:28:16Z",
+ "count": 75,
+ "filtered_for_family_safety": 3,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
@@ -9,9 +9,106 @@
   "previous library: 70",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 26"
+  "site shorts (released): 27"
  ],
  "videos": [
+  {
+   "uid": "youtube:HxMcBEYRagA",
+   "src": "youtube",
+   "vid": "HxMcBEYRagA",
+   "url": "https://www.youtube.com/watch?v=HxMcBEYRagA",
+   "title": "Moving to Barcelona? 10 Years In, My Honest Advice: Learn the Language",
+   "desc": "Full video: https://youtu.be/ut_pZTrKbjw\n\nIs moving to Spain worth it? After 10 years in Barcelona: if you're willing to learn the language, come - if not, it's going to be difficult. Barcelona speaks Catalan and Spanish. The upside: fresher food and a whole lifestyle. The downside: rent and deposits - an average room in Barcelona now costs about EUR 662 a month (Idealista data, Nov 2026).\n\nWould ",
+   "date": "2026-12-13",
+   "thumb": "https://i1.ytimg.com/vi/HxMcBEYRagA/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "food",
+    "money",
+    "travel"
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "uid": "file:assets/social/2026-12-13_hi_flat.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-13_hi_flat.mp4",
+   "file": "assets/social/2026-12-13_hi_flat.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-13_hi_flat.mp4",
+   "title": "“Flat” — British English in 30 seconds",
+   "word": "Flat",
+   "desc": "🇬🇧 30 सेकंड में ब्रिटिश इंग्लिश: Flat = फ़्लैट, अपार्टमेंट। \"I live in a small flat.\" = मैं एक छोटे फ़्लैट में रहता हूँ। कमेंट में लिखो 👇 ❤️ लाइक 🔁 शेयर ⭐ सेव करो। ब्रिटिश टीचर के साथ मुफ़्त में अंग्रेज़ी सीखें, फ्री क्लास प्रोफ़ाइल में 🎬 आपकी भाषा में और मुफ़्त वीडियो: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-13",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "hi",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "uid": "youtube:OTPTg-xk_ik",
+   "src": "youtube",
+   "vid": "OTPTg-xk_ik",
+   "url": "https://www.youtube.com/watch?v=OTPTg-xk_ik",
+   "title": "Visiting a Temple in English: 5 Useful Phrases",
+   "desc": "Visiting a temple in Thailand or anywhere in Asia? 5 useful English phrases:\n\n1. \"Can I take photos here?\"\n2. \"Do I need to take my shoes off?\"\n3. \"Do I need to cover my shoulders?\"\n4. \"Is there an entrance fee?\"\n5. \"What time does it close?\"\n\nAnd when you leave: \"Thank you, it's beautiful!\"\n\nWhich phrase will you use first? Write it in English in the comments.\n\n(Filmed at a temple in Bangkok, Tha",
+   "date": "2026-12-12",
+   "thumb": "https://i4.ytimg.com/vi/OTPTg-xk_ik/hqdefault.jpg",
+   "channel": "I Learn English Here",
+   "kind": "learn",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "travel",
+    "vocabulary"
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "uid": "youtube:FiZP51pihZo",
+   "src": "youtube",
+   "vid": "FiZP51pihZo",
+   "url": "https://www.youtube.com/watch?v=FiZP51pihZo",
+   "title": "Best Time to Visit Angkor Wat: Go Early (Here's Why)",
+   "desc": "Best time of day to visit Angkor Wat? Early. Angkor Wat opens at 5:00 AM - the earliest temple in the Angkor park - and after sunrise most people head off for breakfast, so stay on and walk the galleries while they're quiet.\n\nMidday is the hottest part of the day: bring water and cover your shoulders and knees for the temples.\n\n1-day Angkor Pass: US$37 (3-day $62, 7-day $72 - 2026 prices).\n\nSunris",
+   "date": "2026-12-12",
+   "thumb": "https://i3.ytimg.com/vi/FiZP51pihZo/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "food",
+    "money",
+    "travel"
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "uid": "youtube:DUpSJJmyCas",
+   "src": "youtube",
+   "vid": "DUpSJJmyCas",
+   "url": "https://www.youtube.com/watch?v=DUpSJJmyCas",
+   "title": "Bangkok MRT Ticket: It's a Token (First-Timer Mistake)",
+   "desc": "Full video: https://youtu.be/THfq-XS98wg\n\nFirst time on the Bangkok MRT and can't find your ticket? A single-journey ticket on the MRT isn't paper - it's a small black plastic TOKEN from the machine.\n\nHow it works:\n1. Buy a single-journey token at the machine (or the counter)\n2. Tap the token on the gate going in\n3. Drop it into the slot at the exit gate going out\n4. Changing lines (Blue, Purple..",
+   "date": "2026-12-12",
+   "thumb": "https://i1.ytimg.com/vi/DUpSJJmyCas/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "travel"
+   ],
+   "added": "2026-12-13"
+  },
   {
    "uid": "file:assets/social/2026-12-12_zh_mobile.mp4",
    "src": "file",
