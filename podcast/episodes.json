@@ -902,6 +902,22 @@
    "series": "english",
    "cover": "podcast/covers/zh-04-dinosaurs-fossils-kids.svg",
    "sources": []
+  },
+  {
+   "id": "hi-04-dinosaurs-fossils-kids",
+   "num": 4,
+   "lang": "hi",
+   "title": "Help your child with English: मुख्य विचार और सहायक विवरण की पहचान करना",
+   "summary": "यह एपिसोड माता-पिता को सिखाता है कि वे अपने 9-10 साल के बच्चों को अंग्रेजी पैराग्राफ में मुख्य विचार (Main Idea) और सहायक विवरण (Supporting Details) की पहचान करना कैसे सिखाएं। घर पर खेलने के लिए आसान खेल और उपयोग की जाने वाली अंग्रेजी वाक्यांश भी शामिल हैं।",
+   "audio": "podcast/hi-04-dinosaurs-fossils-kids.mp3",
+   "length": "3 min",
+   "date": "2026-12-13",
+   "phrases": null,
+   "lesson": null,
+   "feed": "hi",
+   "series": "english",
+   "cover": "podcast/covers/hi-04-dinosaurs-fossils-kids.svg",
+   "sources": []
   }
  ],
  "feeds": {
