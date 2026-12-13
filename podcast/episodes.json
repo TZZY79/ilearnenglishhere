@@ -918,6 +918,33 @@
    "series": "english",
    "cover": "podcast/covers/hi-04-dinosaurs-fossils-kids.svg",
    "sources": []
+  },
+  {
+   "id": "guide-barcelona-scooters-getting-around",
+   "num": 11,
+   "lang": "en",
+   "title": "Skateparks, Scooter Rides and Navigating the Metro",
+   "summary": "Sophie and James breakdown Tony's trip to a beachside skatepark after a scheduling mix-up, plus his practical guide to using city metro machines. A warm discussion on travel flexibility and feeling welcome anywhere. Original videos: ok0hCtd27Vo: https://youtu.be/ok0hCtd27Vo · Hanging out at a really cool skatepark near the beach - Skatepark Mar BellaSkate Club BCN - Review: https://youtu.be/SjC2PAHh_44",
+   "audio": "podcast/guide-barcelona-scooters-getting-around.mp3",
+   "length": "5 min",
+   "date": "2026-12-13",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "guide",
+   "cover": "podcast/covers/guide-barcelona-scooters-getting-around.svg",
+   "sources": [
+    {
+     "id": "ok0hCtd27Vo",
+     "title": "ok0hCtd27Vo",
+     "url": "https://youtu.be/ok0hCtd27Vo"
+    },
+    {
+     "id": "SjC2PAHh_44",
+     "title": "Hanging out at a really cool skatepark near the beach - Skatepark Mar BellaSkate Club BCN - Review",
+     "url": "https://youtu.be/SjC2PAHh_44"
+    }
+   ]
   }
  ],
  "feeds": {
