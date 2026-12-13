@@ -1,17 +1,36 @@
 {
- "updated": "2026-12-13T04:28:16Z",
- "count": 75,
- "filtered_for_family_safety": 3,
+ "updated": "2026-12-13T11:40:49Z",
+ "count": 78,
+ "filtered_for_family_safety": 2,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
  "log": [
-  "previous library: 70",
+  "previous library: 75",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 27"
+  "site shorts (released): 29"
  ],
  "videos": [
+  {
+   "uid": "youtube:yeRVE7qYrCU",
+   "src": "youtube",
+   "vid": "yeRVE7qYrCU",
+   "url": "https://www.youtube.com/watch?v=yeRVE7qYrCU",
+   "title": "Hanoi Airport to Old Quarter: Bus 86, Bus 17, Taxi or Grab? (Prices)",
+   "desc": "How to get from Noi Bai Airport to the Hanoi Old Quarter without overpaying. It's about 30 km - plan on 45 minutes to an hour by road.\n\nCheapest: city bus 17 - 9,000 VND to Long Bien bus station, about 1 km from the Old Quarter.\nEasiest on a budget: express bus 86 - 45,000 VND, cash on board, every 20-30 minutes until about 9-10 PM.\nMetered taxi: roughly 300,000-400,000 VND.\nGrab and other ride ap",
+   "date": "2026-12-13",
+   "thumb": "https://i2.ytimg.com/vi/yeRVE7qYrCU/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "money",
+    "travel"
+   ],
+   "added": "2026-12-13"
+  },
   {
    "uid": "youtube:HxMcBEYRagA",
    "src": "youtube",
@@ -33,6 +52,25 @@
    "added": "2026-12-13"
   },
   {
+   "uid": "file:assets/social/2026-12-13_zh_flat.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-13_zh_flat.mp4",
+   "file": "assets/social/2026-12-13_zh_flat.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-13_zh_flat.mp4",
+   "title": "“Flat” — British English in 30 seconds",
+   "word": "Flat",
+   "date": "2026-12-13",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-13"
+  },
+  {
    "uid": "file:assets/social/2026-12-13_hi_flat.mp4",
    "src": "file",
    "vid": "assets/social/2026-12-13_hi_flat.mp4",
@@ -46,6 +84,25 @@
    "kind": "learn",
    "short": true,
    "lang": "hi",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "uid": "file:assets/social/2026-12-13_es_flat.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-13_es_flat.mp4",
+   "file": "assets/social/2026-12-13_es_flat.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-13_es_flat.mp4",
+   "title": "“Flat” — British English in 30 seconds",
+   "word": "Flat",
+   "date": "2026-12-13",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
    "lesson": "real-england.html",
    "tags": [
     "british culture"
@@ -77,7 +134,7 @@
    "vid": "FiZP51pihZo",
    "url": "https://www.youtube.com/watch?v=FiZP51pihZo",
    "title": "Best Time to Visit Angkor Wat: Go Early (Here's Why)",
-   "desc": "Best time of day to visit Angkor Wat? Early. Angkor Wat opens at 5:00 AM - the earliest temple in the Angkor park - and after sunrise most people head off for breakfast, so stay on and walk the galleries while they're quiet.\n\nMidday is the hottest part of the day: bring water and cover your shoulders and knees for the temples.\n\n1-day Angkor Pass: US$37 (3-day $62, 7-day $72 - 2026 prices).\n\nSunris",
+   "desc": "Best time of day to visit Angkor Wat? Early. Angkor Wat opens at 5:00 AM - the earliest temple in the Angkor park - and after sunrise most people head off for breakfast, so stay on and walk the galleries while they're quiet.\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nMidday is the hottest part of the day: bring water and co",
    "date": "2026-12-12",
    "thumb": "https://i3.ytimg.com/vi/FiZP51pihZo/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -85,8 +142,8 @@
    "short": true,
    "lang": "en",
    "tags": [
+    "british culture",
     "food",
-    "money",
     "travel"
    ],
    "added": "2026-12-13"
@@ -97,7 +154,7 @@
    "vid": "DUpSJJmyCas",
    "url": "https://www.youtube.com/watch?v=DUpSJJmyCas",
    "title": "Bangkok MRT Ticket: It's a Token (First-Timer Mistake)",
-   "desc": "Full video: https://youtu.be/THfq-XS98wg\n\nFirst time on the Bangkok MRT and can't find your ticket? A single-journey ticket on the MRT isn't paper - it's a small black plastic TOKEN from the machine.\n\nHow it works:\n1. Buy a single-journey token at the machine (or the counter)\n2. Tap the token on the gate going in\n3. Drop it into the slot at the exit gate going out\n4. Changing lines (Blue, Purple..",
+   "desc": "Full video: https://youtu.be/THfq-XS98wg\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nFirst time on the Bangkok MRT and can't find your ticket? A single-journey ticket on the MRT isn't paper - it's a small black plastic TOKEN from the machine.\n\nHow it works:\n1. Buy a single-journey token at the machine (or the counter)\n2. Tap",
    "date": "2026-12-12",
    "thumb": "https://i1.ytimg.com/vi/DUpSJJmyCas/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -105,6 +162,7 @@
    "short": true,
    "lang": "en",
    "tags": [
+    "british culture",
     "travel"
    ],
    "added": "2026-12-13"
@@ -233,7 +291,7 @@
    "vid": "JdyHWhUm8J8",
    "url": "https://www.youtube.com/watch?v=JdyHWhUm8J8",
    "title": "Ho Chi Minh City Street Food Prices: What Things Cost",
-   "desc": "How much is street food in Ho Chi Minh City (Saigon)? Typical prices at local stalls, checked December 2026:\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nFresh fruit cup: 15,000-30,000 dong (about $0.60-1.20)\nBanh mi: 25,000-40,000 dong\nPho or noodle soup: 40,000-70,000 dong\nIced milk coffee (ca phe sua da): 20,000-35,000 don",
+   "desc": "How much is street food in Ho Chi Minh City (Saigon)? Typical prices at local stalls, checked December 2026:\n\n🎧 Podcast: Teaching in Saigon — my first days → https://ilearnenglishhere.academy/podcast.html#ta-01-first-days-saigon\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nFresh fruit cup: 15,000-30,000 dong (about $0.60-1.20",
    "date": "2026-12-11",
    "thumb": "https://i3.ytimg.com/vi/JdyHWhUm8J8/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -417,7 +475,7 @@
    "vid": "ywnOKJReMXo",
    "url": "https://www.youtube.com/watch?v=ywnOKJReMXo",
    "title": "Nha Trang Things to Do: Top 5 for Your First Visit",
-   "desc": "Going to Nha Trang, Vietnam? 5 things to do:\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\n1. The beach - the main city beach runs for about 6 km along Tran Phu Street.\n2. Island hopping in Nha Trang Bay - boat trips to swim and snorkel.\n3. Po Nagar Cham Towers - Hindu temples built by the Cham people more than 1,000 years ago",
+   "desc": "Going to Nha Trang, Vietnam? 5 things to do:\n\n🎧 Podcast: Hanoi Street Walking — hostels, money & street rules → https://ilearnenglishhere.academy/podcast.html#wt-01-hanoi-walking-talking\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\n1. The beach - the main city beach runs for about 6 km along Tran Phu Street.\n2. Island hopping",
    "date": "2026-12-09",
    "thumb": "https://i2.ytimg.com/vi/ywnOKJReMXo/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -426,6 +484,7 @@
    "lang": "en",
    "tags": [
     "british culture",
+    "money",
     "travel"
    ],
    "added": "2026-12-09"
@@ -863,6 +922,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
