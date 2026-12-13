@@ -977,6 +977,38 @@
    "series": "english",
    "cover": "podcast/covers/pt-04-dinosaurs-fossils-kids.svg",
    "sources": []
+  },
+  {
+   "id": "surv-food-street-food-th",
+   "num": 1,
+   "lang": "th",
+   "title": "สั่งอาหารเป็นภาษาอังกฤษ: 8 ประโยคเอาตัวรอดสำหรับสตรีทฟู้ด",
+   "summary": "เรียน 8 ประโยคภาษาอังกฤษแบบบริติชสำหรับสั่งอาหาร ถามราคา ขอเผ็ดน้อย และเช็คบิล จากเรื่องจริงในวิดีโอการเดินทางของ Tony ที่เชียงใหม่ ฮานอย และบาร์เซโลนา อธิบายเป็นภาษาไทย พูดช้าๆ ให้ฝึกตาม Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU",
+   "audio": "podcast/surv-food-street-food-th.mp3",
+   "length": "3 min",
+   "date": "2026-12-14",
+   "phrases": null,
+   "lesson": null,
+   "feed": "th",
+   "series": "english",
+   "cover": "podcast/covers/surv-food-street-food-th.svg",
+   "sources": [
+    {
+     "id": "Li-HhuTgVzQ",
+     "title": "Li-HhuTgVzQ",
+     "url": "https://youtu.be/Li-HhuTgVzQ"
+    },
+    {
+     "id": "RIvwiFgvwpA",
+     "title": "Checking out the local area around where I will be staying",
+     "url": "https://youtu.be/RIvwiFgvwpA"
+    },
+    {
+     "id": "YXgFRYXKOzU",
+     "title": "YXgFRYXKOzU",
+     "url": "https://youtu.be/YXgFRYXKOzU"
+    }
+   ]
   }
  ],
  "feeds": {
@@ -1018,6 +1050,11 @@
   "vi": {
    "title": "I Learn English Here — Tiếng Việt",
    "url": "https://ilearnenglishhere.academy/podcast/feed-vi.xml",
+   "spotify": null
+  },
+  "th": {
+   "title": "I Learn English Here — ภาษาไทย",
+   "url": "https://ilearnenglishhere.academy/podcast/feed-th.xml",
    "spotify": null
   }
  }
