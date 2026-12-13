@@ -961,6 +961,22 @@
    "series": "english",
    "cover": "podcast/covers/ru-05-removing-fossils-kids.svg",
    "sources": []
+  },
+  {
+   "id": "pt-04-dinosaurs-fossils-kids",
+   "num": 4,
+   "lang": "pt",
+   "title": "Ajude seu filho com inglês: Como achar a ideia principal de um texto",
+   "summary": "Neste episódio, Sophie e James mostram como ensinar as crianças de 9 a 10 anos a identificar a ideia principal em textos em inglês. Aprenda um jogo divertido de detetive para praticar em casa com a família!",
+   "audio": "podcast/pt-04-dinosaurs-fossils-kids.mp3",
+   "length": "4 min",
+   "date": "2026-12-13",
+   "phrases": null,
+   "lesson": null,
+   "feed": "pt",
+   "series": "english",
+   "cover": "podcast/covers/pt-04-dinosaurs-fossils-kids.svg",
+   "sources": []
   }
  ],
  "feeds": {
