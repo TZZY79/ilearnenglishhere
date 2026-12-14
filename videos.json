@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T21:38:20Z",
- "count": 81,
+ "updated": "2026-12-14T14:07:14Z",
+ "count": 84,
  "filtered_for_family_safety": 2,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -12,6 +12,65 @@
   "site shorts (released): 31"
  ],
  "videos": [
+  {
+   "uid": "youtube:tZkdtDX73tA",
+   "src": "youtube",
+   "vid": "tZkdtDX73tA",
+   "url": "https://www.youtube.com/watch?v=tZkdtDX73tA",
+   "title": "Where to Buy Groceries in Vietnam? Inside a WinMart Supermarket (Ho Chi Minh City)",
+   "desc": "Full video: https://youtu.be/EayftJYGuJc\n\nNew to Vietnam and need groceries? WinMart is the everyday supermarket you'll see all over the country - in June 2026 the chain opened its 5,000th WinMart+ store (The Investor, 26 Jun 2026). This one in Ho Chi Minh City is open 6am-10pm.\n\nPrices are on every shelf, so no haggling: fresh veg and fruit, eggs, snacks and all the little daily bits.\n\nSupermarke",
+   "date": "2026-12-14",
+   "thumb": "https://i1.ytimg.com/vi/tZkdtDX73tA/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "family_safe": true,
+   "lang": "en",
+   "tags": [
+    "money",
+    "travel"
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "uid": "youtube:WuIA5YmI4No",
+   "src": "youtube",
+   "vid": "WuIA5YmI4No",
+   "url": "https://www.youtube.com/watch?v=WuIA5YmI4No",
+   "title": "Bangkok to Siem Reap: Is the Border Open? Bus vs Flight (Dec 2026)",
+   "desc": "Planning Bangkok to Siem Reap by bus? Every Thailand-Cambodia land border, including Poipet / Aranyaprathet, has been closed to travellers since June 2025 - and as of December 2026 there is still no reopening date.\n\nThe easy way now: a ~1 hour flight from Bangkok to the new Siem Reap-Angkor International Airport (SAI, not the old REP).\nSAI is about 50 km from town.\nAirport shuttle bus: $8 per pers",
+   "date": "2026-12-14",
+   "thumb": "https://i4.ytimg.com/vi/WuIA5YmI4No/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "money",
+    "travel"
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "uid": "youtube:WjuTltT82Ak",
+   "src": "youtube",
+   "vid": "WjuTltT82Ak",
+   "url": "https://www.youtube.com/watch?v=WjuTltT82Ak",
+   "title": "Patuxai, Vientiane: The 'Vertical Runway' Built With Airport Cement",
+   "desc": "Patuxai, the victory arch in Vientiane, Laos - built between 1957 and 1968 with US money and cement that were meant for a new airport. That's why locals still call it the 'vertical runway'. You can climb up for a view over Vientiane and the avenue below.\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nWould you climb it? Tell us",
+   "date": "2026-12-14",
+   "thumb": "https://i4.ytimg.com/vi/WjuTltT82Ak/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "british culture",
+    "money",
+    "travel"
+   ],
+   "added": "2026-12-14"
+  },
   {
    "uid": "file:assets/social/2026-12-14_zh_holiday.mp4",
    "src": "file",
@@ -58,7 +117,7 @@
    "vid": "yeRVE7qYrCU",
    "url": "https://www.youtube.com/watch?v=yeRVE7qYrCU",
    "title": "Hanoi Airport to Old Quarter: Bus 86, Bus 17, Taxi or Grab? (Prices)",
-   "desc": "How to get from Noi Bai Airport to the Hanoi Old Quarter without overpaying. It's about 30 km - plan on 45 minutes to an hour by road.\n\nCheapest: city bus 17 - 9,000 VND to Long Bien bus station, about 1 km from the Old Quarter.\nEasiest on a budget: express bus 86 - 45,000 VND, cash on board, every 20-30 minutes until about 9-10 PM.\nMetered taxi: roughly 300,000-400,000 VND.\nGrab and other ride ap",
+   "desc": "How to get from Noi Bai Airport to the Hanoi Old Quarter without overpaying. It's about 30 km - plan on 45 minutes to an hour by road.\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nCheapest: city bus 17 - 9,000 VND to Long Bien bus station, about 1 km from the Old Quarter.\nEasiest on a budget: express bus 86 - 45,000 VND, cash",
    "date": "2026-12-13",
    "thumb": "https://i2.ytimg.com/vi/yeRVE7qYrCU/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -66,6 +125,7 @@
    "short": true,
    "lang": "en",
    "tags": [
+    "british culture",
     "money",
     "travel"
    ],
@@ -182,7 +242,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
@@ -339,7 +398,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "money",
@@ -564,7 +622,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -884,7 +941,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1184,7 +1240,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -1423,6 +1478,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
