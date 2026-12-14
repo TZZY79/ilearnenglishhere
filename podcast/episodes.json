@@ -1009,6 +1009,43 @@
      "url": "https://youtu.be/YXgFRYXKOzU"
     }
    ]
+  },
+  {
+   "id": "guide-hanoi-living-teaching",
+   "num": 12,
+   "lang": "en",
+   "title": "Hanoi Daily Life: Lake Walks, Mall Shopping & Motorbike Hunting",
+   "summary": "Sophie and James unpack Tony's real daily life in Hanoi, from navigating shopping malls for clothes to cooling down by the lakes. Hear honest travel tips, vegan living insights, and how Tony prepares for his next move. Original videos: YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU · iWOhge_ycXk: https://youtu.be/iWOhge_ycXk · hGFz36Bg4nU: https://youtu.be/hGFz36Bg4nU · Walking tour Hanoi - walking tour checking restaurants and coffeeshops around the lake #tourguide: https://youtu.be/1I_WbnXl_jI",
+   "audio": "podcast/guide-hanoi-living-teaching.mp3",
+   "length": "5 min",
+   "date": "2026-12-15",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "guide",
+   "cover": "podcast/covers/guide-hanoi-living-teaching.svg",
+   "sources": [
+    {
+     "id": "YXgFRYXKOzU",
+     "title": "YXgFRYXKOzU",
+     "url": "https://youtu.be/YXgFRYXKOzU"
+    },
+    {
+     "id": "iWOhge_ycXk",
+     "title": "iWOhge_ycXk",
+     "url": "https://youtu.be/iWOhge_ycXk"
+    },
+    {
+     "id": "hGFz36Bg4nU",
+     "title": "hGFz36Bg4nU",
+     "url": "https://youtu.be/hGFz36Bg4nU"
+    },
+    {
+     "id": "1I_WbnXl_jI",
+     "title": "Walking tour Hanoi - walking tour checking restaurants and coffeeshops around the lake #tourguide",
+     "url": "https://youtu.be/1I_WbnXl_jI"
+    }
+   ]
   }
  ],
  "feeds": {
