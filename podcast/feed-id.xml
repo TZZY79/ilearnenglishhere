@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel><title>I Learn English Here — Bahasa Indonesia</title><link>https://ilearnenglishhere.academy/podcast.html</link>
+<atom:link href="https://ilearnenglishhere.academy/podcast/feed-id.xml" rel="self" type="application/rss+xml"/>
+<language>id</language><copyright>© 2026 Online Business Awareness</copyright>
+<description>Podcast belajar bahasa Inggris gratis bersama Tony, guru asal Birmingham, Inggris. Bahasa Inggris British yang praktis untuk traveling dan kehidupan sehari-hari, dijelaskan dalam Bahasa Indonesia. Suara pembawa acara dibuat dengan AI (Google Gemini) berdasarkan pelajaran dan video Tony. Pelajaran gratis: https://ilearnenglishhere.academy</description>
+<itunes:author>Tony Roberts</itunes:author><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<itunes:image href="https://ilearnenglishhere.academy/podcast/cover-id.jpg"/><itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+<itunes:owner><itunes:name>Tony Roberts</itunes:name><itunes:email>tkz.roberts@gmail.com</itunes:email></itunes:owner>
+<item><title>Pesan Makanan dalam Bahasa Inggris: 8 Frasa Survival untuk Street Food</title><guid isPermaLink="false">ileh-surv-food-street-food-id</guid>
+<link>https://ilearnenglishhere.academy/podcast.html#surv-food-street-food-id</link><pubDate>Wed, 16 Dec 2026 07:00:00 +0700</pubDate>
+<description>Belajar 8 frasa bahasa Inggris British untuk memesan makanan, bertanya harga, minta tidak terlalu pedas dan minta bill - dari kisah nyata dalam video perjalanan Tony di Chiang Mai, Hanoi dan Barcelona. Dijelaskan dalam Bahasa Indonesia, diucapkan pelan untuk ditirukan. Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU Pelajaran bahasa Inggris gratis: https://ilearnenglishhere.academy</description>
+<enclosure url="https://ilearnenglishhere.academy/podcast/surv-food-street-food-id.mp3" length="2729863" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/surv-food-street-food-id-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/surv-food-street-food-id.vtt" type="text/vtt" language="id" rel="captions"/>
+<itunes:duration>341</itunes:duration><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>

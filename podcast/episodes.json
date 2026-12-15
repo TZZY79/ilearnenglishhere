@@ -1062,6 +1062,38 @@
    "series": "english",
    "cover": "podcast/covers/hi-05-removing-fossils-kids.svg",
    "sources": []
+  },
+  {
+   "id": "surv-food-street-food-id",
+   "num": 1,
+   "lang": "id",
+   "title": "Pesan Makanan dalam Bahasa Inggris: 8 Frasa Survival untuk Street Food",
+   "summary": "Belajar 8 frasa bahasa Inggris British untuk memesan makanan, bertanya harga, minta tidak terlalu pedas dan minta bill - dari kisah nyata dalam video perjalanan Tony di Chiang Mai, Hanoi dan Barcelona. Dijelaskan dalam Bahasa Indonesia, diucapkan pelan untuk ditirukan. Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU",
+   "audio": "podcast/surv-food-street-food-id.mp3",
+   "length": "5 min",
+   "date": "2026-12-16",
+   "phrases": null,
+   "lesson": null,
+   "feed": "id",
+   "series": "english",
+   "cover": "podcast/covers/surv-food-street-food-id.svg",
+   "sources": [
+    {
+     "id": "Li-HhuTgVzQ",
+     "title": "Li-HhuTgVzQ",
+     "url": "https://youtu.be/Li-HhuTgVzQ"
+    },
+    {
+     "id": "RIvwiFgvwpA",
+     "title": "Checking out the local area around where I will be staying",
+     "url": "https://youtu.be/RIvwiFgvwpA"
+    },
+    {
+     "id": "YXgFRYXKOzU",
+     "title": "YXgFRYXKOzU",
+     "url": "https://youtu.be/YXgFRYXKOzU"
+    }
+   ]
   }
  ],
  "feeds": {
@@ -1108,6 +1140,11 @@
   "th": {
    "title": "I Learn English Here — ภาษาไทย",
    "url": "https://ilearnenglishhere.academy/podcast/feed-th.xml",
+   "spotify": null
+  },
+  "id": {
+   "title": "I Learn English Here — Bahasa Indonesia",
+   "url": "https://ilearnenglishhere.academy/podcast/feed-id.xml",
    "spotify": null
   }
  }
