@@ -1,17 +1,75 @@
 {
- "updated": "2026-12-15T13:57:45Z",
- "count": 89,
+ "updated": "2026-12-15T23:22:51Z",
+ "count": 93,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
  "log": [
-  "previous library: 87",
+  "previous library: 89",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 33"
+  "site shorts (released): 36"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-16_zh_brolly.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-16_zh_brolly.mp4",
+   "file": "assets/social/2026-12-16_zh_brolly.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-16_zh_brolly.mp4",
+   "title": "“Brolly” — British English in 30 seconds",
+   "word": "Brolly",
+   "date": "2026-12-16",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "uid": "file:assets/social/2026-12-16_ru_jumper.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-16_ru_jumper.mp4",
+   "file": "assets/social/2026-12-16_ru_jumper.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-16_ru_jumper.mp4",
+   "title": "“Jumper” — British English in 30 seconds",
+   "word": "Jumper",
+   "desc": "🇬🇧 Британский английский за 30 секунд: Jumper = свитер. \"Wear a jumper, it's cold.\" = Надень свитер, холодно. Знали? Напишите в комментариях 👇 ❤️ лайк 🔁 поделись ⭐ сохрани. Учить английский бесплатно с британским учителем, бесплатные уроки в профиле 🎬 Больше бесплатных видео на вашем языке: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-16",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "ru",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "uid": "file:assets/social/2026-12-16_es_brolly.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-16_es_brolly.mp4",
+   "file": "assets/social/2026-12-16_es_brolly.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-16_es_brolly.mp4",
+   "title": "“Brolly” — British English in 30 seconds",
+   "word": "Brolly",
+   "date": "2026-12-16",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-16"
+  },
   {
    "uid": "youtube:z7SKiWhUJVY",
    "src": "youtube",
@@ -24,7 +82,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "es",
    "tags": [
     "british culture",
@@ -45,7 +102,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -53,6 +109,25 @@
     "travel"
    ],
    "added": "2026-12-15"
+  },
+  {
+   "uid": "youtube:F_LD1gDVfUs",
+   "src": "youtube",
+   "vid": "F_LD1gDVfUs",
+   "url": "https://www.youtube.com/watch?v=F_LD1gDVfUs",
+   "title": "Renting a Bike in English: 5 Phrases You'll Really Use",
+   "desc": "Renting a bicycle on your trip? 5 English phrases you'll really use:\n\n1. \"Can I rent a bicycle for the day?\"\n2. \"How much is it per day?\"\n3. \"Do I need to leave a deposit?\"\n4. \"Is a lock included?\"\n5. \"What time do I need to bring it back?\"\n\nTop tip: check the brakes and the tyres before you ride away.\n\nWhich phrase do you need most? Write it in English in the comments.\n\n(Filmed at a bike rental s",
+   "date": "2026-12-15",
+   "thumb": "https://i3.ytimg.com/vi/F_LD1gDVfUs/hqdefault.jpg",
+   "channel": "I Learn English Here",
+   "kind": "learn",
+   "short": true,
+   "family_safe": true,
+   "lang": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "added": "2026-12-16"
   },
   {
    "uid": "file:assets/social/2026-12-15_zh_trainers.mp4",
@@ -108,7 +183,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -128,7 +202,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -148,7 +221,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -169,7 +241,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
@@ -229,7 +300,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -250,7 +320,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -272,7 +341,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -351,7 +419,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
@@ -371,7 +438,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -392,7 +458,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -470,7 +535,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -491,7 +555,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -512,7 +575,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "money",
@@ -533,7 +595,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -595,6 +656,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -616,7 +678,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -638,7 +699,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -740,7 +800,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -920,7 +979,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1061,7 +1119,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1164,7 +1221,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1281,7 +1337,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1363,7 +1418,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -1483,7 +1537,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1624,6 +1677,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
@@ -1643,7 +1697,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
