@@ -1167,6 +1167,48 @@
    "series": "english",
    "cover": "podcast/covers/zh-05-removing-fossils-kids.svg",
    "sources": []
+  },
+  {
+   "id": "guide-pai-living-teaching",
+   "num": 14,
+   "lang": "en",
+   "title": "Living in Pai: Motorbike Troubles, High Season Prices & Hostel Life",
+   "summary": "Sophie and James take a close look at Tony's daily life in Pai, Thailand. From high-season resort prices to rental bike battery failures and cooking at the hostel, here is what Tony really experienced. Original videos: W-7-jIfI8ns: https://youtu.be/W-7-jIfI8ns · CKD7KpLaSZ8: https://youtu.be/CKD7KpLaSZ8 · Trying to understand Pai #groceries: https://youtu.be/R4iyuLxTzOg · PhzQ0LKYAEM: https://youtu.be/PhzQ0LKYAEM · pDNS6M1XaXQ: https://youtu.be/pDNS6M1XaXQ",
+   "audio": "podcast/guide-pai-living-teaching.mp3",
+   "length": "4 min",
+   "date": "2026-12-17",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "guide",
+   "cover": "podcast/covers/guide-pai-living-teaching.svg",
+   "sources": [
+    {
+     "id": "W-7-jIfI8ns",
+     "title": "W-7-jIfI8ns",
+     "url": "https://youtu.be/W-7-jIfI8ns"
+    },
+    {
+     "id": "CKD7KpLaSZ8",
+     "title": "CKD7KpLaSZ8",
+     "url": "https://youtu.be/CKD7KpLaSZ8"
+    },
+    {
+     "id": "R4iyuLxTzOg",
+     "title": "Trying to understand Pai #groceries",
+     "url": "https://youtu.be/R4iyuLxTzOg"
+    },
+    {
+     "id": "PhzQ0LKYAEM",
+     "title": "PhzQ0LKYAEM",
+     "url": "https://youtu.be/PhzQ0LKYAEM"
+    },
+    {
+     "id": "pDNS6M1XaXQ",
+     "title": "pDNS6M1XaXQ",
+     "url": "https://youtu.be/pDNS6M1XaXQ"
+    }
+   ]
   }
  ],
  "feeds": {
