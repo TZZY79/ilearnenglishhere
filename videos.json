@@ -1,17 +1,37 @@
 {
- "updated": "2026-12-15T23:22:51Z",
- "count": 93,
+ "updated": "2026-12-16T08:35:24Z",
+ "count": 94,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
  "log": [
-  "previous library: 89",
+  "previous library: 93",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
   "site shorts (released): 36"
  ],
  "videos": [
+  {
+   "uid": "youtube:wy6QOVdScZQ",
+   "src": "youtube",
+   "vid": "wy6QOVdScZQ",
+   "url": "https://www.youtube.com/watch?v=wy6QOVdScZQ",
+   "title": "Chiang Mai Red Truck (Songthaew): How to Ride + Price (2026)",
+   "desc": "Chiang Mai's red trucks (songthaew / rot daeng) are shared taxis: about 30 baht for a ride in the city, more at night.\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nHow to ride: wave one down, tell the driver where you're going, hop in the back if he nods, press the buzzer to stop, pay when you get off.\nShared ride = other sto",
+   "date": "2026-12-16",
+   "thumb": "https://i4.ytimg.com/vi/wy6QOVdScZQ/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "british culture",
+    "money",
+    "travel"
+   ],
+   "added": "2026-12-16"
+  },
   {
    "uid": "file:assets/social/2026-12-16_zh_brolly.mp4",
    "src": "file",
@@ -96,7 +116,7 @@
    "vid": "SQlfHlUqv2E",
    "url": "https://www.youtube.com/watch?v=SQlfHlUqv2E",
    "title": "Angkor Wat After Sunrise: 3 Things Most People Miss (2026)",
-   "desc": "Most people leave Angkor Wat straight after sunrise. Here is what they miss:\n\n1. The bas-relief galleries - about 800 m of carved stories around the central temple.\n2. Bakan, the upper level - opens 7:30am, very steep stairs, shoulders and knees must be covered.\n3. The quiet grounds once the sunrise crowd leaves for breakfast.\n\n1-day Angkor Pass: $37 (3 days $62, 7 days $72 - 2026 prices). Angkor ",
+   "desc": "Most people leave Angkor Wat straight after sunrise. Here is what they miss:\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\n1. The bas-relief galleries - about 800 m of carved stories around the central temple.\n2. Bakan, the upper level - opens 7:30am, very steep stairs, shoulders and knees must be covered.\n3. The quiet grounds",
    "date": "2026-12-15",
    "thumb": "https://i4.ytimg.com/vi/SQlfHlUqv2E/hqdefault.jpg",
    "channel": "Backpacker TT",
@@ -104,8 +124,7 @@
    "short": true,
    "lang": "en",
    "tags": [
-    "food",
-    "money",
+    "british culture",
     "travel"
    ],
    "added": "2026-12-15"
@@ -122,7 +141,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "vocabulary"
@@ -202,6 +220,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -555,6 +574,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -699,6 +719,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1677,7 +1698,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
