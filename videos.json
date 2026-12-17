@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T13:06:36Z",
- "count": 99,
+ "updated": "2026-12-17T22:06:39Z",
+ "count": 101,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -9,9 +9,48 @@
   "previous library: 99",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 39"
+  "site shorts (released): 40"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-18_zh_chips.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-18_zh_chips.mp4",
+   "file": "assets/social/2026-12-18_zh_chips.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-18_zh_chips.mp4",
+   "title": "“Chips” — British English in 30 seconds",
+   "word": "Chips",
+   "desc": "🇬🇧 30秒学地道英式英语：Chips = 薯条。\"Fish and chips, please.\" = 请来一份炸鱼薯条。 你学会了吗？评论区告诉我 👇 ❤️ 点赞 🔁 分享 ⭐ 收藏！免费学英语，英国老师Tony，主页有免费课程 🎬 更多免费视频（你的语言）：ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-18",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "uid": "youtube:luWIuDwEyb8",
+   "src": "youtube",
+   "vid": "luWIuDwEyb8",
+   "url": "https://www.youtube.com/watch?v=luWIuDwEyb8",
+   "title": "Buying a SIM Card in English: 5 Easy Travel Phrases #shorts",
+   "desc": "Buying a SIM card in English - 5 easy phrases for travel:\n1. Do you have a tourist SIM card?\n2. How much data is included?\n3. How many days does it last?\n4. Do you need my passport?\n5. Can you set it up for me, please?\n\nFilmed at a street SIM stall in Siem Reap, Cambodia. Which phrase will you use first? Comment!\n\nFree English lessons: https://ilearnenglishhere.academy\nNarration: AI voice\n\nOrigina",
+   "date": "2026-12-17",
+   "thumb": "https://i1.ytimg.com/vi/luWIuDwEyb8/hqdefault.jpg",
+   "channel": "I Learn English Here",
+   "kind": "learn",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "travel",
+    "vocabulary"
+   ],
+   "added": "2026-12-18"
+  },
   {
    "uid": "file:assets/social/2026-12-17_zh_jumper.mp4",
    "src": "file",
@@ -82,6 +121,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -201,7 +241,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "es",
    "tags": [
     "british culture",
@@ -1537,6 +1576,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
