@@ -1209,6 +1209,38 @@
      "url": "https://youtu.be/pDNS6M1XaXQ"
     }
    ]
+  },
+  {
+   "id": "surv-food-street-food-ja",
+   "num": 1,
+   "lang": "ja",
+   "title": "英語で屋台メシを注文しよう：海外で使えるサバイバル英語フレーズ8選",
+   "summary": "海外の屋台やお店で注文する、値段を聞く、辛さを控えめにしてもらう、お会計を頼む――そんな場面で使えるイギリス英語のフレーズを8つ。トニーがチェンマイ、ハノイ、バルセロナで撮った旅の動画の場面とあわせて、日本語でわかりやすく解説します。英語はゆっくり2回ずつ。 Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU",
+   "audio": "podcast/surv-food-street-food-ja.mp3",
+   "length": "4 min",
+   "date": "2026-12-18",
+   "phrases": null,
+   "lesson": null,
+   "feed": "ja",
+   "series": "english",
+   "cover": "podcast/covers/surv-food-street-food-ja.svg",
+   "sources": [
+    {
+     "id": "Li-HhuTgVzQ",
+     "title": "Li-HhuTgVzQ",
+     "url": "https://youtu.be/Li-HhuTgVzQ"
+    },
+    {
+     "id": "RIvwiFgvwpA",
+     "title": "Checking out the local area around where I will be staying",
+     "url": "https://youtu.be/RIvwiFgvwpA"
+    },
+    {
+     "id": "YXgFRYXKOzU",
+     "title": "YXgFRYXKOzU",
+     "url": "https://youtu.be/YXgFRYXKOzU"
+    }
+   ]
   }
  ],
  "feeds": {
@@ -1220,7 +1252,7 @@
   "travel": {
    "title": "Backpacker TT — Travel Stories, Guides & Debates",
    "url": "https://ilearnenglishhere.academy/podcast/backpacker-tt.xml",
-   "spotify": "https://open.spotify.com/show/7xu86YHb0PXZBNYpWhXh4o"
+   "spotify": null
   },
   "books": {
    "title": "Talking Books with T Roberts",
@@ -1230,27 +1262,27 @@
   "ru": {
    "title": "I Learn English Here — Британский английский по-русски",
    "url": "https://ilearnenglishhere.academy/podcast/feed-ru.xml",
-   "spotify": "https://open.spotify.com/show/3Nx3RMBNZ7mHeL4SlEpo9C"
+   "spotify": null
   },
   "hi": {
    "title": "I Learn English Here — ब्रिटिश इंग्लिश हिंदी में",
    "url": "https://ilearnenglishhere.academy/podcast/feed-hi.xml",
-   "spotify": "https://open.spotify.com/show/3b5QkqiEkE4DQjSzRCLdbt"
+   "spotify": null
   },
   "zh": {
    "title": "I Learn English Here — 地道英式英语",
    "url": "https://ilearnenglishhere.academy/podcast/feed-zh.xml",
-   "spotify": "https://open.spotify.com/show/7KGndcWgrhixietPFU1jPw"
+   "spotify": null
   },
   "pt": {
    "title": "I Learn English Here — Português",
    "url": "https://ilearnenglishhere.academy/podcast/feed-pt.xml",
-   "spotify": "https://open.spotify.com/show/7rY2yaSClKorJSMdxcIIIF"
+   "spotify": null
   },
   "vi": {
    "title": "I Learn English Here — Tiếng Việt",
    "url": "https://ilearnenglishhere.academy/podcast/feed-vi.xml",
-   "spotify": "https://open.spotify.com/show/0nBZSZyAUcTmcdlhJM08Hg"
+   "spotify": null
   },
   "th": {
    "title": "I Learn English Here — ภาษาไทย",
@@ -1260,6 +1292,11 @@
   "id": {
    "title": "I Learn English Here — Bahasa Indonesia",
    "url": "https://ilearnenglishhere.academy/podcast/feed-id.xml",
+   "spotify": null
+  },
+  "ja": {
+   "title": "I Learn English Here — 日本語",
+   "url": "https://ilearnenglishhere.academy/podcast/feed-ja.xml",
    "spotify": null
   }
  }

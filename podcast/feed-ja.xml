@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel><title>I Learn English Here — 日本語</title><link>https://ilearnenglishhere.academy/podcast.html</link>
+<atom:link href="https://ilearnenglishhere.academy/podcast/feed-ja.xml" rel="self" type="application/rss+xml"/>
+<language>ja</language><copyright>© 2026 Online Business Awareness</copyright>
+<description>イギリス・バーミンガム出身の英語教師トニーと学ぶ、無料の英語ポッドキャスト。旅行や日常生活で本当に使えるイギリス英語を、日本語でわかりやすく解説します。司会の声はトニーのレッスンと動画をもとに AI（Google Gemini）で作成しています。無料レッスン: https://ilearnenglishhere.academy</description>
+<itunes:author>Tony Roberts</itunes:author><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<itunes:image href="https://ilearnenglishhere.academy/podcast/cover-ja.jpg"/><itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+<itunes:owner><itunes:name>Tony Roberts</itunes:name><itunes:email>tkz.roberts@gmail.com</itunes:email></itunes:owner>
+<item><title>英語で屋台メシを注文しよう：海外で使えるサバイバル英語フレーズ8選</title><guid isPermaLink="false">ileh-surv-food-street-food-ja</guid>
+<link>https://ilearnenglishhere.academy/podcast.html#surv-food-street-food-ja</link><pubDate>Fri, 18 Dec 2026 07:00:00 +0700</pubDate>
+<description>海外の屋台やお店で注文する、値段を聞く、辛さを控えめにしてもらう、お会計を頼む――そんな場面で使えるイギリス英語のフレーズを8つ。トニーがチェンマイ、ハノイ、バルセロナで撮った旅の動画の場面とあわせて、日本語でわかりやすく解説します。英語はゆっくり2回ずつ。 Original videos: Li-HhuTgVzQ: https://youtu.be/Li-HhuTgVzQ · Checking out the local area around where I will be staying: https://youtu.be/RIvwiFgvwpA · YXgFRYXKOzU: https://youtu.be/YXgFRYXKOzU 無料の英語レッスン: https://ilearnenglishhere.academy</description>
+<enclosure url="https://ilearnenglishhere.academy/podcast/surv-food-street-food-ja.mp3" length="2145826" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/surv-food-street-food-ja-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/surv-food-street-food-ja.vtt" type="text/vtt" language="ja" rel="captions"/>
+<itunes:duration>268</itunes:duration><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>
