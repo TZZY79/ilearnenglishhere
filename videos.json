@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T12:47:07Z",
- "count": 102,
+ "updated": "2026-12-18T22:00:21Z",
+ "count": 103,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -9,9 +9,30 @@
   "previous library: 102",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 41"
+  "site shorts (released): 42"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-19_es_crisps.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-19_es_crisps.mp4",
+   "file": "assets/social/2026-12-19_es_crisps.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-19_es_crisps.mp4",
+   "title": "“Crisps” — British English in 30 seconds",
+   "word": "Crisps",
+   "desc": "🇬🇧 Inglés británico en 30 segundos: Crisps = papas fritas de bolsa. \"A packet of crisps, please.\" = Una bolsa de papas fritas, por favor. ¿Lo sabías? Escríbelo en los comentarios 👇 ❤️ Like 🔁 comparte ⭐ guarda. Aprender inglés gratis con profe británico, clases gratis en el perfil 🎬 Más vídeos gratis en tu idioma: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-19",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "vocabulary"
+   ],
+   "added": "2026-12-19"
+  },
   {
    "uid": "file:assets/social/2026-12-18_zh_chips.mp4",
    "src": "file",
@@ -182,7 +203,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1596,7 +1616,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -1716,6 +1735,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
