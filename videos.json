@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:24:48Z",
+ "updated": "2026-12-18T12:47:07Z",
  "count": 102,
  "filtered_for_family_safety": 1,
  "excluded": {
@@ -176,14 +176,16 @@
    "vid": "m6KznV8KmTc",
    "url": "https://www.youtube.com/watch?v=m6KznV8KmTc",
    "title": "Cambodia SIM Card for Tourists: What You Need #shorts",
-   "desc": "Cambodia SIM card for tourists - what you need, shown at a street SIM stall in Siem Reap.\n\n1. Tourist SIM packages: about $5-10 for plenty of data (prices checked Dec 2026, they change)\n2. Bring your passport - SIM cards in Cambodia are registered to your ID\n3. Main networks: Smart, Cellcard, Metfone\nAirport counters are handy, town shops are often cheaper.\n\nAirport or town - where did you buy you",
+   "desc": "Cambodia SIM card for tourists - what you need, shown at a street SIM stall in Siem Reap.\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\n1. Tourist SIM packages: about $5-10 for plenty of data (prices checked Dec 2026, they change)\n2. Bring your passport - SIM cards in Cambodia are registered to your ID\n3. Main networks: Smart,",
    "date": "2026-12-16",
    "thumb": "https://i2.ytimg.com/vi/m6KznV8KmTc/hqdefault.jpg",
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
+    "british culture",
     "money",
     "travel"
    ],
@@ -475,7 +477,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -771,7 +772,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1157,7 +1157,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1597,6 +1596,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
