@@ -1,17 +1,37 @@
 {
- "updated": "2026-12-19T12:09:04Z",
- "count": 104,
+ "updated": "2026-12-19T17:06:42Z",
+ "count": 105,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
  "log": [
-  "previous library: 103",
+  "previous library: 104",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 42"
+  "site shorts (released): 43"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-20_ru_car-park.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-20_ru_car-park.mp4",
+   "file": "assets/social/2026-12-20_ru_car-park.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-20_ru_car-park.mp4",
+   "title": "“Car park” — British English in 30 seconds",
+   "word": "Car park",
+   "desc": "🇬🇧 Британский английский за 30 секунд: Car park = парковка. \"Meet me in the car park.\" = Встретимся на парковке. Знали? Напишите в комментариях 👇 ❤️ лайк 🔁 поделись ⭐ сохрани. Учить английский бесплатно с британским учителем, бесплатные уроки в профиле 🎬 Больше бесплатных видео на вашем языке: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-20",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "ru",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-20"
+  },
   {
    "uid": "youtube:YyhFQzybO1k",
    "src": "youtube",
@@ -340,6 +360,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "vocabulary"
@@ -419,6 +440,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -517,6 +539,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1018,6 +1041,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
