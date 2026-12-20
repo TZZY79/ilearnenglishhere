@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T12:18:06Z",
- "count": 105,
+ "updated": "2026-12-20T21:37:56Z",
+ "count": 106,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -9,9 +9,29 @@
   "previous library: 105",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 43"
+  "site shorts (released): 44"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-21_hi_petrol.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-21_hi_petrol.mp4",
+   "file": "assets/social/2026-12-21_hi_petrol.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-21_hi_petrol.mp4",
+   "title": "“Petrol” — British English in 30 seconds",
+   "word": "Petrol",
+   "desc": "🇬🇧 30 सेकंड में ब्रिटिश इंग्लिश: Petrol = पेट्रोल। \"I need to buy petrol.\" = मुझे पेट्रोल खरीदना है। कमेंट में लिखो 👇 ❤️ लाइक 🔁 शेयर ⭐ सेव करो। ब्रिटिश टीचर के साथ मुफ़्त में अंग्रेज़ी सीखें, फ्री क्लास प्रोफ़ाइल में 🎬 आपकी भाषा में और मुफ़्त वीडियो: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-21",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "hi",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-21"
+  },
   {
    "uid": "file:assets/social/2026-12-20_ru_car-park.mp4",
    "src": "file",
@@ -124,7 +144,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
@@ -222,6 +241,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -558,7 +578,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -658,6 +677,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
