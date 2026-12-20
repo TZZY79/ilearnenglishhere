@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:01:15Z",
+ "updated": "2026-12-20T12:18:06Z",
  "count": 105,
  "filtered_for_family_safety": 1,
  "excluded": {
@@ -124,6 +124,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
@@ -201,7 +202,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -558,6 +558,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -813,7 +814,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "money",
@@ -917,7 +917,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1041,7 +1040,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
