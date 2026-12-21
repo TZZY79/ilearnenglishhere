@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:41:44Z",
+ "updated": "2026-12-21T15:23:09Z",
  "count": 106,
  "filtered_for_family_safety": 1,
  "excluded": {
@@ -144,7 +144,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
@@ -222,7 +221,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -461,7 +459,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -481,7 +478,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -581,7 +577,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -817,7 +812,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -941,6 +935,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1064,7 +1059,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1683,6 +1677,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
