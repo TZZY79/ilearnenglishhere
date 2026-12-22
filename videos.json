@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T15:23:09Z",
- "count": 106,
+ "updated": "2026-12-22T00:37:32Z",
+ "count": 107,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -9,9 +9,29 @@
   "previous library: 106",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 44"
+  "site shorts (released): 45"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-22_zh_lift.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-22_zh_lift.mp4",
+   "file": "assets/social/2026-12-22_zh_lift.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-22_zh_lift.mp4",
+   "title": "“Lift” — British English in 30 seconds",
+   "word": "Lift",
+   "desc": "🇬🇧 30秒学地道英式英语：Lift = 电梯。\"Take the lift to the third floor.\" = 坐电梯到三楼。 你学会了吗？评论区告诉我 👇 ❤️ 点赞 🔁 分享 ⭐ 收藏！免费学英语，英国老师Tony，主页有免费课程 🎬 更多免费视频（你的语言）：ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-22",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-22"
+  },
   {
    "uid": "file:assets/social/2026-12-21_hi_petrol.mp4",
    "src": "file",
@@ -64,6 +84,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -380,6 +401,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "vocabulary"
@@ -557,6 +579,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -792,6 +815,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -935,7 +959,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1059,6 +1082,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1677,7 +1701,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
