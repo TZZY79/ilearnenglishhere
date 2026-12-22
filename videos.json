@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T14:01:58Z",
- "count": 107,
+ "updated": "2026-12-22T23:08:11Z",
+ "count": 108,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -9,9 +9,30 @@
   "previous library: 107",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 45"
+  "site shorts (released): 46"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-23_es_bin.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-23_es_bin.mp4",
+   "file": "assets/social/2026-12-23_es_bin.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-23_es_bin.mp4",
+   "title": "“Bin” — British English in 30 seconds",
+   "word": "Bin",
+   "desc": "🇬🇧 Inglés británico en 30 segundos: Bin = el cubo de basura. \"Put it in the bin.\" = Tíralo a la basura. ¿Lo sabías? Escríbelo en los comentarios 👇 ❤️ Like 🔁 comparte ⭐ guarda. Aprender inglés gratis con profe británico, clases gratis en el perfil 🎬 Más vídeos gratis en tu idioma: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-23",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "vocabulary"
+   ],
+   "added": "2026-12-23"
+  },
   {
    "uid": "file:assets/social/2026-12-22_zh_lift.mp4",
    "src": "file",
@@ -241,6 +262,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -618,7 +640,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -697,7 +718,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
@@ -874,6 +894,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1617,6 +1638,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
