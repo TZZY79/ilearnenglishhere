@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:01:23Z",
+ "updated": "2026-12-23T13:49:58Z",
  "count": 108,
  "filtered_for_family_safety": 1,
  "excluded": {
@@ -7,7 +7,7 @@
  },
  "log": [
   "previous library: 108",
-  "YouTube FAILED learningisfreehere HTTP Error 503: Service Unavailable",
+  "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
   "site shorts (released): 46"
  ],
@@ -282,6 +282,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -756,6 +757,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1636,7 +1638,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
