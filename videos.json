@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T13:49:58Z",
- "count": 108,
+ "updated": "2026-12-23T22:57:55Z",
+ "count": 109,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -9,9 +9,29 @@
   "previous library: 108",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 46"
+  "site shorts (released): 47"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-24_ru_post.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-24_ru_post.mp4",
+   "file": "assets/social/2026-12-24_ru_post.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-24_ru_post.mp4",
+   "title": "“Post” — British English in 30 seconds",
+   "word": "Post",
+   "desc": "🇬🇧 Британский английский за 30 секунд: Post = почта. \"Has the post come yet?\" = Почта уже пришла? Знали? Напишите в комментариях 👇 ❤️ лайк 🔁 поделись ⭐ сохрани. Учить английский бесплатно с британским учителем, бесплатные уроки в профиле 🎬 Больше бесплатных видео на вашем языке: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-24",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "ru",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-24"
+  },
   {
    "uid": "file:assets/social/2026-12-23_es_bin.mp4",
    "src": "file",
@@ -282,7 +302,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -501,6 +520,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -757,7 +777,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -895,6 +914,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
