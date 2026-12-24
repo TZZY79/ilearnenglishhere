@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T13:54:17Z",
- "count": 109,
+ "updated": "2026-12-24T22:56:31Z",
+ "count": 110,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -9,9 +9,30 @@
   "previous library: 109",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 47"
+  "site shorts (released): 48"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-25_hi_cheers-mate.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-25_hi_cheers-mate.mp4",
+   "file": "assets/social/2026-12-25_hi_cheers-mate.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-25_hi_cheers-mate.mp4",
+   "title": "“Cheers mate” — British English in 30 seconds",
+   "word": "Cheers mate",
+   "desc": "🇬🇧 30 सेकंड में ब्रिटिश इंग्लिश: Cheers, mate = धन्यवाद, दोस्त। \"Cheers, mate, you're a star.\" = धन्यवाद दोस्त, तुम कमाल हो। कमेंट में लिखो 👇 ❤️ लाइक 🔁 शेयर ⭐ सेव करो। ब्रिटिश टीचर के साथ मुफ़्त में अंग्रेज़ी सीखें, फ्री क्लास प्रोफ़ाइल में 🎬 आपकी भाषा में और मुफ़्त वीडियो: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-25",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "hi",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "slang"
+   ],
+   "added": "2026-12-25"
+  },
   {
    "uid": "file:assets/social/2026-12-24_ru_post.mp4",
    "src": "file",
@@ -125,6 +146,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -205,6 +227,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "travel",
@@ -402,6 +425,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "es",
    "tags": [
     "british culture",
@@ -873,6 +897,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1119,6 +1144,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1298,6 +1324,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
