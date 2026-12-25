@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T13:48:14Z",
- "count": 110,
+ "updated": "2026-12-25T22:56:26Z",
+ "count": 111,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -9,9 +9,29 @@
   "previous library: 110",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 48"
+  "site shorts (released): 49"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-26_zh_uni.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-26_zh_uni.mp4",
+   "file": "assets/social/2026-12-26_zh_uni.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-26_zh_uni.mp4",
+   "title": "“Uni” — British English in 30 seconds",
+   "word": "Uni",
+   "desc": "🇬🇧 30秒学地道英式英语：Uni = 大学（口语）。\"She's at uni in Manchester.\" = 她在曼彻斯特上大学。 你学会了吗？评论区告诉我 👇 ❤️ 点赞 🔁 分享 ⭐ 收藏！免费学英语，英国老师Tony，主页有免费课程 🎬 更多免费视频（你的语言）：ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-26",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-26"
+  },
   {
    "uid": "file:assets/social/2026-12-25_hi_cheers-mate.mp4",
    "src": "file",
@@ -303,6 +323,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -462,7 +483,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "vocabulary"
@@ -523,6 +543,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -542,7 +563,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -779,6 +799,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -916,7 +937,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "money",
@@ -1020,6 +1040,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1564,7 +1585,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
