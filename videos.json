@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T13:17:55Z",
- "count": 112,
+ "updated": "2026-12-27T22:17:43Z",
+ "count": 113,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
@@ -9,9 +9,30 @@
   "previous library: 112",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 50"
+  "site shorts (released): 51"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-28_ru_gap-year.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-28_ru_gap-year.mp4",
+   "file": "assets/social/2026-12-28_ru_gap-year.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-28_ru_gap-year.mp4",
+   "title": "“Gap year” — British English in 30 seconds",
+   "word": "Gap year",
+   "desc": "🇬🇧 Британский английский за 30 секунд: Gap year = год перерыва. \"I travelled Asia on my gap year.\" = Я путешествовал по Азии в свой год перерыва. Знали? Напишите в комментариях 👇 ❤️ лайк 🔁 поделись ⭐ сохрани. Учить английский бесплатно с британским учителем, бесплатные уроки в профиле 🎬 Больше бесплатных видео на вашем языке: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-28",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "ru",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture",
+    "travel"
+   ],
+   "added": "2026-12-28"
+  },
   {
    "uid": "file:assets/social/2026-12-27_es_revise.mp4",
    "src": "file",
@@ -721,6 +742,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -935,6 +957,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1360,6 +1383,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
