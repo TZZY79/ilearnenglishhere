@@ -1,17 +1,37 @@
 {
- "updated": "2026-12-27T22:17:43Z",
- "count": 113,
- "filtered_for_family_safety": 0,
+ "updated": "2026-12-28T22:29:24Z",
+ "count": 114,
+ "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
  "log": [
-  "previous library: 112",
+  "previous library: 113",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 51"
+  "site shorts (released): 52"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2026-12-29_hi_youre-a-star.mp4",
+   "src": "file",
+   "vid": "assets/social/2026-12-29_hi_youre-a-star.mp4",
+   "file": "assets/social/2026-12-29_hi_youre-a-star.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2026-12-29_hi_youre-a-star.mp4",
+   "title": "“Youre a star” — British English in 30 seconds",
+   "word": "Youre a star",
+   "desc": "🇬🇧 30 सेकंड में ब्रिटिश इंग्लिश: You're a star = तुम बहुत अच्छे हो। \"Thanks for helping, you're a star!\" = मदद के लिए धन्यवाद, तुम कमाल हो! कमेंट में लिखो 👇 ❤️ लाइक 🔁 शेयर ⭐ सेव करो। ब्रिटिश टीचर के साथ मुफ़्त में अंग्रेज़ी सीखें, फ्री क्लास प्रोफ़ाइल में 🎬 आपकी भाषा में और मुफ़्त वीडियो: ilearnenglishhere.academy/cinema.html",
+   "date": "2026-12-29",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "hi",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2026-12-29"
+  },
   {
    "uid": "file:assets/social/2026-12-28_ru_gap-year.mp4",
    "src": "file",
@@ -485,6 +505,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "es",
    "tags": [
     "british culture",
@@ -742,7 +763,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "food",
@@ -840,6 +860,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -937,6 +958,7 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -957,7 +979,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1383,7 +1404,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1524,6 +1544,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1626,6 +1647,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
