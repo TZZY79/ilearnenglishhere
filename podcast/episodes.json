@@ -1299,6 +1299,38 @@
    "series": "english",
    "cover": "podcast/covers/pt-05-removing-fossils-kids.svg",
    "sources": []
+  },
+  {
+   "id": "guide-bangkok-living-teaching",
+   "num": 16,
+   "lang": "en",
+   "title": "Living in Bangkok: Khao San Road, Real Prices and Getting Around",
+   "summary": "Sophie and James break down Tony's honest first two weeks living opposite Khao San Road in Bangkok: 10-baht rice, river boat prices, bus tips and why he never haggles over food. Original videos: PC5m6ltaQX0: https://youtu.be/PC5m6ltaQX0 · Going for lunch at a restaurant in Thailand Bangkok: https://youtu.be/lFnTTedZ7wU · Thoughts and tips after staying next to Khoasan road for my first 2 weeks in Bangkok: https://youtu.be/Z60HQFMLcHY",
+   "audio": "podcast/guide-bangkok-living-teaching.mp3",
+   "length": "6 min",
+   "date": "2027-01-01",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "guide",
+   "cover": "podcast/covers/guide-bangkok-living-teaching.svg",
+   "sources": [
+    {
+     "id": "PC5m6ltaQX0",
+     "title": "PC5m6ltaQX0",
+     "url": "https://youtu.be/PC5m6ltaQX0"
+    },
+    {
+     "id": "lFnTTedZ7wU",
+     "title": "Going for lunch at a restaurant in Thailand Bangkok",
+     "url": "https://youtu.be/lFnTTedZ7wU"
+    },
+    {
+     "id": "Z60HQFMLcHY",
+     "title": "Thoughts and tips after staying next to Khoasan road for my first 2 weeks in Bangkok",
+     "url": "https://youtu.be/Z60HQFMLcHY"
+    }
+   ]
   }
  ],
  "feeds": {
