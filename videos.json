@@ -1,17 +1,36 @@
 {
- "updated": "2026-12-31T19:51:34Z",
- "count": 117,
+ "updated": "2026-12-31T23:23:43Z",
+ "count": 119,
  "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
  "log": [
-  "previous library: 116",
+  "previous library: 117",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 55"
+  "site shorts (released): 57"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2027-01-01_zh_star.mp4",
+   "src": "file",
+   "vid": "assets/social/2027-01-01_zh_star.mp4",
+   "file": "assets/social/2027-01-01_zh_star.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2027-01-01_zh_star.mp4",
+   "title": "“Star” — British English in 30 seconds",
+   "word": "Star",
+   "date": "2027-01-01",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2027-01-01"
+  },
   {
    "uid": "file:assets/social/2027-01-01_ru_having-a-laugh.mp4",
    "src": "file",
@@ -26,6 +45,25 @@
    "kind": "learn",
    "short": true,
    "lang": "ru",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "uid": "file:assets/social/2027-01-01_es_star.mp4",
+   "src": "file",
+   "vid": "assets/social/2027-01-01_es_star.mp4",
+   "file": "assets/social/2027-01-01_es_star.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2027-01-01_es_star.mp4",
+   "title": "“Star” — British English in 30 seconds",
+   "word": "Star",
+   "date": "2027-01-01",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
    "lesson": "real-england.html",
    "tags": [
     "british culture"
@@ -1058,7 +1096,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "money",
@@ -1162,7 +1199,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1823,6 +1859,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
