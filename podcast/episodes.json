@@ -1417,6 +1417,43 @@
      "url": "https://youtu.be/ok0hCtd27Vo"
     }
    ]
+  },
+  {
+   "id": "guide-hanoi-metro-trains",
+   "num": 17,
+   "lang": "en",
+   "title": "Hanoi on Foot & by Night Train: Tony's Honest Getting-Around Guide",
+   "summary": "Sophie and James follow Tony around Hanoi: stumbling onto the famous train tracks, a look inside a night-train carriage, an ATM hunt on foot after his UK card was declined for a SIM, and an honest chat about hostel budgets. Original videos: DJ9YVxT29bg: https://youtu.be/DJ9YVxT29bg · Walking to look for atm while talking about what's happening while I'm in Hanoi #walkingtalking: https://youtu.be/jlPNW_p4NMQ · SLj87bgaTU8: https://youtu.be/SLj87bgaTU8 · RYpnUTzy3wc: https://youtu.be/RYpnUTzy3wc",
+   "audio": "podcast/guide-hanoi-metro-trains.mp3",
+   "length": "7 min",
+   "date": "2027-01-02",
+   "phrases": null,
+   "lesson": null,
+   "feed": "travel",
+   "series": "guide",
+   "cover": "podcast/covers/guide-hanoi-metro-trains.svg",
+   "sources": [
+    {
+     "id": "DJ9YVxT29bg",
+     "title": "DJ9YVxT29bg",
+     "url": "https://youtu.be/DJ9YVxT29bg"
+    },
+    {
+     "id": "jlPNW_p4NMQ",
+     "title": "Walking to look for atm while talking about what's happening while I'm in Hanoi #walkingtalking",
+     "url": "https://youtu.be/jlPNW_p4NMQ"
+    },
+    {
+     "id": "SLj87bgaTU8",
+     "title": "SLj87bgaTU8",
+     "url": "https://youtu.be/SLj87bgaTU8"
+    },
+    {
+     "id": "RYpnUTzy3wc",
+     "title": "RYpnUTzy3wc",
+     "url": "https://youtu.be/RYpnUTzy3wc"
+    }
+   ]
   }
  ],
  "feeds": {
