@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T00:46:10Z",
- "count": 119,
- "filtered_for_family_safety": 0,
+ "updated": "2027-01-01T18:41:31Z",
+ "count": 124,
+ "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
@@ -9,9 +9,97 @@
   "previous library: 119",
   "YouTube I Learn English Here UCxiqlrvz6COHL3KAlkDj40w 15",
   "YouTube Backpacker TT UCu3Y7c7WpyZQW-47TolihZQ 15",
-  "site shorts (released): 57"
+  "site shorts (released): 60"
  ],
  "videos": [
+  {
+   "uid": "file:assets/social/2027-01-02_zh_cant-be-bothered.mp4",
+   "src": "file",
+   "vid": "assets/social/2027-01-02_zh_cant-be-bothered.mp4",
+   "file": "assets/social/2027-01-02_zh_cant-be-bothered.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2027-01-02_zh_cant-be-bothered.mp4",
+   "title": "“Cant be bothered” — British English in 30 seconds",
+   "word": "Cant be bothered",
+   "date": "2027-01-02",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "uid": "file:assets/social/2027-01-02_hi_wind-someone-up.mp4",
+   "src": "file",
+   "vid": "assets/social/2027-01-02_hi_wind-someone-up.mp4",
+   "file": "assets/social/2027-01-02_hi_wind-someone-up.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2027-01-02_hi_wind-someone-up.mp4",
+   "title": "“Wind someone up” — British English in 30 seconds",
+   "word": "Wind someone up",
+   "desc": "🇬🇧 30 सेकंड में ब्रिटिश इंग्लिश: Wind someone up = चिढ़ाना। \"Stop winding me up!\" = मुझे चिढ़ाना बंद करो! कमेंट में लिखो 👇 ❤️ लाइक 🔁 शेयर ⭐ सेव करो। ब्रिटिश टीचर के साथ मुफ़्त में अंग्रेज़ी सीखें, फ्री क्लास प्रोफ़ाइल में 🎬 आपकी भाषा में और मुफ़्त वीडियो: ilearnenglishhere.academy/cinema.html",
+   "date": "2027-01-02",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "hi",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "uid": "file:assets/social/2027-01-02_es_cant-be-bothered.mp4",
+   "src": "file",
+   "vid": "assets/social/2027-01-02_es_cant-be-bothered.mp4",
+   "file": "assets/social/2027-01-02_es_cant-be-bothered.mp4",
+   "url": "https://ilearnenglishhere.academy/assets/social/2027-01-02_es_cant-be-bothered.mp4",
+   "title": "“Cant be bothered” — British English in 30 seconds",
+   "word": "Cant be bothered",
+   "date": "2027-01-02",
+   "channel": "I Learn English Here Shorts",
+   "kind": "learn",
+   "short": true,
+   "lang": "es",
+   "lesson": "real-england.html",
+   "tags": [
+    "british culture"
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "uid": "youtube:W5HnMX64YvE",
+   "src": "youtube",
+   "vid": "W5HnMX64YvE",
+   "url": "https://www.youtube.com/watch?v=W5HnMX64YvE",
+   "title": "イギリスでお会計は \"check\" じゃなくて \"bill\" 🇬🇧 #イギリス英語 #Shorts",
+   "desc": "イギリスのレストランでお会計を頼むなら \"Could I have the bill, please?\" 🇬🇧 check ではなく bill です。\n\n🎧 続きは無料の日本語ポッドキャストで（Spotify）: https://open.spotify.com/show/3RsekTSju0omnf2znzYwIf\n📚 無料レッスン: https://ilearnenglishhere.academy/podcast.html?lang=ja&utm_source=youtube&utm_medium=shorts&utm_campaign=podcast_ja\n\n司会の声はAI（Google Gemini）、内容はイギリス・バーミンガム出身の英語教師トニーのレッスンをもとにしています。\n👍 いいね・💬 コメント・🔔 チャンネル登録で毎日イギリス英語！\n#イギリス英語 #英会話 #旅行英",
+   "date": "2027-01-01",
+   "thumb": "https://i4.ytimg.com/vi/W5HnMX64YvE/hqdefault.jpg",
+   "channel": "I Learn English Here",
+   "kind": "learn",
+   "short": true,
+   "lang": "ja",
+   "added": "2027-01-02"
+  },
+  {
+   "uid": "youtube:0Yhq0XcHbL4",
+   "src": "youtube",
+   "vid": "0Yhq0XcHbL4",
+   "url": "https://www.youtube.com/watch?v=0Yhq0XcHbL4",
+   "title": "出国点餐千万别说 \"Give me\"！🇬🇧 #英式英语 #Shorts",
+   "desc": "出国点餐，千万别说 \"Give me\"！更礼貌的说法是 \"Could I have a glass of water, please?\" 🇬🇧\n\n🎧 完整内容请听我们的免费中文英语播客: https://ilearnenglishhere.academy/podcast.html?lang=zh&utm_source=youtube&utm_medium=shorts&utm_campaign=podcast_zh\n\n主持人声音由AI（Google Gemini）生成，内容来自英国伯明翰英语老师Tony的课程。\n👍 点赞 · 💬 评论 · 🔔 订阅，每天学地道英式英语！\n#英式英语 #学英语 #旅游英语 #英语口语 #英语播客",
+   "date": "2027-01-01",
+   "thumb": "https://i1.ytimg.com/vi/0Yhq0XcHbL4/hqdefault.jpg",
+   "channel": "I Learn English Here",
+   "kind": "learn",
+   "short": true,
+   "lang": "zh",
+   "added": "2027-01-02"
+  },
   {
    "uid": "file:assets/social/2027-01-01_zh_star.mp4",
    "src": "file",
@@ -499,7 +587,7 @@
    "vid": "tPWOzsUtagw",
    "url": "https://www.youtube.com/watch?v=tPWOzsUtagw",
    "title": "Booking a Tour in English: 5 Phrases You'll Really Use",
-   "desc": "Booking a day tour abroad? 5 English phrases for the tour desk:\n\n1. What's included in the tour?\n2. What time is the pick-up?\n3. Can you pick me up from my hotel?\n4. Is lunch included?\n5. Can I pay by card?\n\nWhich phrase do you need? Comment in English!\n\nFilmed at tour desks in Chiang Mai, Thailand. Narration: AI voice.\nOriginal photos: https://1drv.ms/i/c/d24e75d841bd125e/IQCw2j6VAmJWSq2HZ3X80olA",
+   "desc": "Booking a day tour abroad? 5 English phrases for the tour desk:\n\n1. What's included in the tour?\n2. What time is the pick-up?\n3. Can you pick me up from my hotel?\n4. Is lunch included?\n5. Can I pay by card?\n\nWhich phrase do you need? Comment in English!\n\nFilmed at tour desks in Chiang Mai, Thailand. Narration: AI voice.\n\nFree podcast in 10 languages: https://ilearnenglishhere.academy/podcast.html\n",
    "date": "2026-12-16",
    "thumb": "https://i1.ytimg.com/vi/tPWOzsUtagw/hqdefault.jpg",
    "channel": "I Learn English Here",
@@ -841,7 +929,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -857,17 +944,16 @@
    "vid": "HxMcBEYRagA",
    "url": "https://www.youtube.com/watch?v=HxMcBEYRagA",
    "title": "Moving to Barcelona? 10 Years In, My Honest Advice: Learn the Language",
-   "desc": "Full video: https://youtu.be/ut_pZTrKbjw\n\nIs moving to Spain worth it? After 10 years in Barcelona: if you're willing to learn the language, come - if not, it's going to be difficult. Barcelona speaks Catalan and Spanish. The upside: fresher food and a whole lifestyle. The downside: rent and deposits - an average room in Barcelona now costs about EUR 662 a month (Idealista data, Nov 2026).\n\nWould ",
+   "desc": "Full video: https://youtu.be/ut_pZTrKbjw\n\n🇬🇧 Learn English free with me (T. Roberts, TEFL teacher) → I Learn English Here: https://ilearnenglishhere.academy/\n\nIs moving to Spain worth it? After 10 years in Barcelona: if you're willing to learn the language, come - if not, it's going to be difficult. Barcelona speaks Catalan and Spanish. The upside: fresher food and a whole lifestyle. The downside:",
    "date": "2026-12-13",
    "thumb": "https://i1.ytimg.com/vi/HxMcBEYRagA/hqdefault.jpg",
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
+    "british culture",
     "food",
-    "money",
     "travel"
    ],
    "added": "2026-12-13"
@@ -981,7 +1067,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1119,7 +1204,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -1505,7 +1589,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
