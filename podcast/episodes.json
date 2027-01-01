@@ -1331,6 +1331,70 @@
      "url": "https://youtu.be/Z60HQFMLcHY"
     }
    ]
+  },
+  {
+   "id": "site-house-en",
+   "num": 1,
+   "lang": "en",
+   "title": "Buying a Home in England — Learn English Through the Hardest Mission",
+   "summary": "Sophie and James take you inside the biggest course on I Learn English Here: a free mission where you follow two first-time buyers through buying a home in England, and do every task yourself in English. What it is, how to get the most from it, and why it was built this way. Original videos: Special Missions: https://ilearnenglishhere.academy/mission.html · Road to the Mission: https://ilearnenglishhere.academy/mission-prep.html · Mission Readiness Test: https://ilearnenglishhere.academy/mission-check.html",
+   "audio": "podcast/site-house-en.mp3",
+   "length": "5 min",
+   "date": "2027-01-01",
+   "phrases": null,
+   "lesson": null,
+   "feed": "en",
+   "series": "english",
+   "cover": "podcast/covers/site-house-en.svg",
+   "sources": [
+    {
+     "id": "mission",
+     "title": "Special Missions",
+     "url": "https://ilearnenglishhere.academy/mission.html"
+    },
+    {
+     "id": "mission-prep",
+     "title": "Road to the Mission",
+     "url": "https://ilearnenglishhere.academy/mission-prep.html"
+    },
+    {
+     "id": "mission-check",
+     "title": "Mission Readiness Test",
+     "url": "https://ilearnenglishhere.academy/mission-check.html"
+    }
+   ]
+  },
+  {
+   "id": "site-house-es",
+   "num": 8,
+   "lang": "es",
+   "title": "Comprar una casa en Inglaterra: aprende inglés con la misión más difícil",
+   "summary": "Sophie y James te llevan dentro del curso más grande de I Learn English Here: una misión gratis en la que sigues a dos compradores primerizos y haces cada tarea tú mismo, en inglés. Qué es, cómo sacarle el máximo y por qué se creó así. Original videos: Special Missions: https://ilearnenglishhere.academy/mission.html · Road to the Mission: https://ilearnenglishhere.academy/mission-prep.html · Mission Readiness Test: https://ilearnenglishhere.academy/mission-check.html",
+   "audio": "podcast/site-house-es.mp3",
+   "length": "4 min",
+   "date": "2027-01-01",
+   "phrases": null,
+   "lesson": null,
+   "feed": "es",
+   "series": "english",
+   "cover": "podcast/covers/site-house-es.svg",
+   "sources": [
+    {
+     "id": "mission",
+     "title": "Special Missions",
+     "url": "https://ilearnenglishhere.academy/mission.html"
+    },
+    {
+     "id": "mission-prep",
+     "title": "Road to the Mission",
+     "url": "https://ilearnenglishhere.academy/mission-prep.html"
+    },
+    {
+     "id": "mission-check",
+     "title": "Mission Readiness Test",
+     "url": "https://ilearnenglishhere.academy/mission-check.html"
+    }
+   ]
   }
  ],
  "feeds": {
@@ -1387,6 +1451,11 @@
   "ja": {
    "title": "I Learn English Here — 日本語",
    "url": "https://ilearnenglishhere.academy/podcast/feed-ja.xml",
+   "spotify": null
+  },
+  "en": {
+   "title": "I Learn English Here — Inside the Academy (English)",
+   "url": "https://ilearnenglishhere.academy/podcast/feed-en.xml",
    "spotify": null
   }
  }

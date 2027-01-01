@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel><title>I Learn English Here — Inside the Academy (English)</title><link>https://ilearnenglishhere.academy/podcast.html</link>
+<atom:link href="https://ilearnenglishhere.academy/podcast/feed-en.xml" rel="self" type="application/rss+xml"/>
+<language>en</language><copyright>© 2026 Online Business Awareness</copyright>
+<description>Free English podcast by Tony, a British English teacher from Birmingham. Each episode explains one part of the free website ilearnenglishhere.academy in depth: what it is, how to get the best from the lessons, and how and why it was built this way. Presenter voices are AI-generated (Google Gemini) from Tony&#x27;s own lessons. Free lessons at https://ilearnenglishhere.academy</description>
+<itunes:author>Tony Roberts</itunes:author><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<itunes:image href="https://ilearnenglishhere.academy/podcast/cover.jpg"/><itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+<itunes:owner><itunes:name>Tony Roberts</itunes:name><itunes:email>tkz.roberts@gmail.com</itunes:email></itunes:owner>
+<item><title>Buying a Home in England — Learn English Through the Hardest Mission</title><guid isPermaLink="false">ileh-site-house-en</guid>
+<link>https://ilearnenglishhere.academy/podcast.html#site-house-en</link><pubDate>Fri, 01 Jan 2027 07:00:00 +0700</pubDate>
+<description>Sophie and James take you inside the biggest course on I Learn English Here: a free mission where you follow two first-time buyers through buying a home in England, and do every task yourself in English. What it is, how to get the most from it, and why it was built this way. Original videos: Special Missions: https://ilearnenglishhere.academy/mission.html · Road to the Mission: https://ilearnenglishhere.academy/mission-prep.html · Mission Readiness Test: https://ilearnenglishhere.academy/mission-check.html Free lessons: https://ilearnenglishhere.academy</description>
+<enclosure url="https://ilearnenglishhere.academy/podcast/site-house-en.mp3" length="2552647" type="audio/mpeg"/><itunes:image href="https://ilearnenglishhere.academy/podcast/covers/site-house-en-3000.jpg"/>
+<podcast:transcript url="https://ilearnenglishhere.academy/podcast/transcripts/site-house-en.vtt" type="text/vtt" language="en" rel="captions"/>
+<itunes:duration>318</itunes:duration><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>
