@@ -1395,6 +1395,28 @@
      "url": "https://ilearnenglishhere.academy/mission-check.html"
     }
    ]
+  },
+  {
+   "id": "surv-costs-money-es",
+   "num": 9,
+   "lang": "es",
+   "title": "Inglés para viajar: dinero y precios — 8 frases británicas",
+   "summary": "Sophie y James parten de un vídeo de Tony comprando un billete de metro y enseñan 8 frases de inglés británico para preguntar precios, pagar con tarjeta, encontrar un cajero, regatear con educación, pedir cambio y pedir la cuenta. Cada frase, despacio y dos veces. Original videos: ok0hCtd27Vo: https://youtu.be/ok0hCtd27Vo",
+   "audio": "podcast/surv-costs-money-es.mp3",
+   "length": "5 min",
+   "date": "2027-01-02",
+   "phrases": null,
+   "lesson": null,
+   "feed": "es",
+   "series": "english",
+   "cover": "podcast/covers/surv-costs-money-es.svg",
+   "sources": [
+    {
+     "id": "ok0hCtd27Vo",
+     "title": "ok0hCtd27Vo",
+     "url": "https://youtu.be/ok0hCtd27Vo"
+    }
+   ]
   }
  ],
  "feeds": {
