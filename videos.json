@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T19:53:40Z",
- "count": 124,
- "filtered_for_family_safety": 0,
+ "updated": "2027-01-02T08:05:48Z",
+ "count": 125,
+ "filtered_for_family_safety": 1,
  "excluded": {
   "youtube:ruer7jiednk": "I love Ai art #modernart"
  },
@@ -12,6 +12,25 @@
   "site shorts (released): 60"
  ],
  "videos": [
+  {
+   "uid": "youtube:cu9Vkozc-LI",
+   "src": "youtube",
+   "vid": "cu9Vkozc-LI",
+   "url": "https://www.youtube.com/watch?v=cu9Vkozc-LI",
+   "title": "Brimstone Hill Fortress, St Kitts: The UNESCO Fort on Top of a Hill",
+   "desc": "That hill in St Kitts has a fortress on top. Brimstone Hill Fortress sits about 296 m (972 ft) above the Caribbean Sea.\n\n1. Building started in 1690. British engineers designed it and enslaved Africans built it.\n2. 1782: the French besieged it for about a month and the British garrison surrendered.\n3. 1783: the Treaty of Paris gave St Kitts back to Britain.\n4. 1999: UNESCO World Heritage Site.\n\nVi",
+   "date": "2027-01-02",
+   "thumb": "https://i4.ytimg.com/vi/cu9Vkozc-LI/hqdefault.jpg",
+   "channel": "Backpacker TT",
+   "kind": "travel",
+   "short": true,
+   "lang": "en",
+   "tags": [
+    "british culture",
+    "food"
+   ],
+   "added": "2027-01-02"
+  },
   {
    "uid": "file:assets/social/2027-01-02_zh_cant-be-bothered.mp4",
    "src": "file",
@@ -593,6 +612,7 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
+   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
@@ -732,7 +752,6 @@
    "channel": "I Learn English Here",
    "kind": "learn",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "vocabulary"
@@ -1048,7 +1067,6 @@
    "channel": "Backpacker TT",
    "kind": "travel",
    "short": true,
-   "family_safe": true,
    "lang": "en",
    "tags": [
     "british culture",
