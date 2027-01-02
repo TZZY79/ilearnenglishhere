@@ -3,7 +3,7 @@
    Usage: <div class="tony-courses"></div><script src="https://ilearnenglishhere.academy/assets/courses-banner.js" defer></script>
    Optional: data-first="english|vegan|men" on the div to choose which course leads. */
 (function () {
-  var FREE_PAGE = "https://cryptoizfuture.blogspot.com/p/free-courses.html";
+  var FREE_PAGE = "https://blog.ilearnenglishhere.academy/p/free-courses.html";
   var COURSES = {
     english: {
       emoji: "🇬🇧",
